@@ -1,0 +1,47 @@
+{
+  "name": {
+    "tr": "Konum",
+    "en": "Location",
+    "ar": "الموقع"
+  },
+  "status": "play",
+  "category": "655ag71saj",
+  "id": "iletisim",
+  "url": "",
+  "path": "iletisim",
+  "index": 4,
+  "icon": "call",
+  "desing": {
+    "header": [],
+    "body": [
+      "cz4327",
+      "k8mp01"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Mağaza adresi, saatler ve harita.",
+    "en": "Store address, hours and map.",
+    "ar": "عنوان المتجر والساعات والخريطة."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Konum",
+    "en": "Location",
+    "ar": "الموقع"
+  },
+  "keyword": {
+    "tr": "iletişim",
+    "en": "contact",
+    "ar": "اتصال"
+  },
+  "text": {},
+  "update": "2026-11-16T20:21:14.404Z",
+  "date": "2026-10-30"
+}

@@ -1,0 +1,54 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "Adımlık: Gaziantep’te şehir ayakkabısı mağazası; sneaker, loafer, babet ve bot. Kombin destesi, taban katmanları ve numara kartı. Demo site; içerik kurgusaldır.",
+    "en": "Adimlik: a city-shoe store in Gaziantep with trainers, loafers, flats and boots. An outfit deck, sole layers and a size card. Demo site; content is fictional.",
+    "ar": "أديملك: متجر أحذية للمدينة في غازي عنتاب؛ أحذية رياضية ولوفر وباليرينا وبوت. مجموعة إطلالات وطبقات النعل وبطاقة المقاس. موقع تجريبي؛ المحتوى افتراضي."
+  },
+  "keyword": {
+    "tr": "şehir ayakkabısı, sneaker, loafer, babet, bot, ayakkabı numarası, Gaziantep",
+    "en": "city shoes, trainers, loafers, flats, boots, shoe size, Gaziantep",
+    "ar": "أحذية المدينة، أحذية رياضية، لوفر، باليرينا، بوت، مقاس الحذاء، غازي عنتاب"
+  },
+  "category": "Kurumsal",
+  "name": "Adımlık",
+  "domain": "ayakkabi-3.webyapar.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": true,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.png",
+  "multi": false,
+  "publishMode": "static",
+  "font": {
+    "body": "nunito",
+    "heading": "poppins",
+    "ar": {
+      "body": "ibm-plex-sans-arabic",
+      "heading": "noto-kufi-arabic"
+    }
+  },
+  "colorScheme": "auto",
+  "theme_color": "#7C5CE5",
+  "seo": {
+    "noindex": true
+  },
+  "cssTokens": {
+    "--mx-radius-sm": "10px",
+    "--mx-radius-md": "16px",
+    "--mx-radius-lg": "22px",
+    "--mx-radius-xl": "30px"
+  },
+  "icon": "icon.png"
+}

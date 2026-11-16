@@ -1,0 +1,139 @@
+{
+  "data": [
+    {
+      "id": "u5qeqype92",
+      "name": {
+        "tr": "Modeller",
+        "en": "Models",
+        "ar": "الموديلات"
+      },
+      "description": {
+        "tr": "Kombin destesi ve beş katmanlı taban kesiti.",
+        "en": "The outfit deck and the five-layer sole cross-section.",
+        "ar": "مجموعة الإطلالات ومقطع النعل ذي الطبقات الخمس."
+      },
+      "path": "hizmetler",
+      "icon": "style",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "vv83g3",
+          "nfavaa",
+          "evs262"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "name": {
+        "tr": "Hikâye",
+        "en": "Story",
+        "ar": "القصة"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 1,
+      "icon": "auto_stories",
+      "desing": {
+        "header": [],
+        "body": [
+          "g7tj7r",
+          "9nui9a"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Adımlık’ın hikâyesi ve konuk yorumları (kurgusal).",
+        "en": "The Adimlik story and guest reviews (fictional).",
+        "ar": "قصة أديملك وآراء الزبائن (افتراضية)."
+      }
+    },
+    {
+      "id": "w826s8z78f",
+      "name": {
+        "tr": "Sorular",
+        "en": "FAQ",
+        "ar": "الأسئلة"
+      },
+      "description": {
+        "tr": "Numara değişimi, iç taban, paket.",
+        "en": "Size exchange, insoles, packaging.",
+        "ar": "استبدال المقاس والنعل الداخلي والتغليف."
+      },
+      "path": "sorular",
+      "icon": "help",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "y775by",
+          "evs262"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "655ag71saj",
+      "name": {
+        "tr": "Numara sor",
+        "en": "Ask a size",
+        "ar": "اسأل"
+      },
+      "description": {
+        "tr": "WhatsApp ya da e-postayla numara sorusu (demo form).",
+        "en": "Ask about a size on WhatsApp or by e-mail (demo form).",
+        "ar": "اسأل عن المقاس عبر واتساب أو البريد (نموذج تجريبي)."
+      },
+      "path": "teklif-al",
+      "icon": "straighten",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "cz4327"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "name": {
+        "tr": "Konum",
+        "en": "Location",
+        "ar": "الموقع"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "655ag71saj",
+      "url": "",
+      "index": 4,
+      "icon": "call",
+      "desing": {
+        "header": [],
+        "body": [
+          "cz4327",
+          "k8mp01"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Mağaza adresi, saatler ve harita.",
+        "en": "Store address, hours and map.",
+        "ar": "عنوان المتجر والساعات والخريطة."
+      }
+    }
+  ],
+  "desc": []
+}

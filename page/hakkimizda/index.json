@@ -1,0 +1,47 @@
+{
+  "name": {
+    "tr": "Hikâye",
+    "en": "Story",
+    "ar": "القصة"
+  },
+  "status": "play",
+  "category": "",
+  "id": "hakkimizda",
+  "url": "",
+  "path": "hakkimizda",
+  "index": 1,
+  "icon": "auto_stories",
+  "desing": {
+    "header": [],
+    "body": [
+      "g7tj7r",
+      "9nui9a"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Adımlık’ın hikâyesi ve konuk yorumları (kurgusal).",
+    "en": "The Adimlik story and guest reviews (fictional).",
+    "ar": "قصة أديملك وآراء الزبائن (افتراضية)."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Hikâye",
+    "en": "Story",
+    "ar": "القصة"
+  },
+  "keyword": {
+    "tr": "hikâye, yorum",
+    "en": "story, reviews",
+    "ar": "قصة، آراء"
+  },
+  "text": {},
+  "update": "2026-11-16T20:21:14.385Z",
+  "date": "2026-10-30"
+}
