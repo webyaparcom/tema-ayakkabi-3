@@ -1,0 +1,57 @@
+{
+  "name": "İletişim Kanal Seçici — radyo kartlarıyla e-posta / WhatsApp seç, form alanları seçime göre değişir",
+  "description": "Ortalı başlık ve kanal şeridinin altında form kartı: önce «Talebinizi nasıl iletelim?» sorusu ve iki büyük radyo kartı (e-posta · WhatsApp, değerleriyle); seçime göre e-posta alanı görünür ya da kalkar, gönder düğmesinin yazısı ve gönderim yolu (mailto · wa.me) değişir. formAction varsa ya da tek kanal varsa seçici basılmaz. iletisim-resepsiyon segmentle bir MESAJ MASASI kurar (form değil, bağlantıya metin işler); bu modül gerçek form + KANAL RADYOSU: data-gonderim/data-wa'yı canlı değiştirir, [data-kanal-alan] gizlenen alanı disabled yapıp doğrulamadan çıkarır, gönder etiketini kanala göre takas eder (kanalForm). Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+  "version": "1.0.0",
+  "icon": "alt_route",
+  "category": "contact",
+  "subCategory": "channel-picker-form",
+  "tags": [
+    "contact",
+    "form",
+    "channels",
+    "radio-cards",
+    "interactive",
+    "rtl",
+    "fabrika"
+  ],
+  "desing": {
+    "max": "1200px",
+    "bosluk": "clamp(56px, 8vw, 104px)",
+    "yuvarlak": "18px",
+    "ust": "",
+    "baslik": "",
+    "metin": "",
+    "adres": "",
+    "telefon": "",
+    "eposta": "",
+    "whatsapp": "",
+    "saat": "",
+    "haritaUrl": "",
+    "haritaGomme": "",
+    "waMesaj": "",
+    "bg": "var(--mx-site-bg, #ffffff)",
+    "text": "var(--mx-site-text, #111318)",
+    "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+    "kartBg": "var(--mx-site-surface, #f6f7f9)",
+    "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+    "accent": "var(--mx-site-primary, #2563eb)",
+    "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+    "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+    "vurguBg": "var(--mx-site-primary, #2563eb)",
+    "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+    "bgcolor": "var(--mx-site-bg, #ffffff)",
+    "color": "var(--mx-site-text, #111318)"
+  },
+  "data": [],
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "desing",
+    "alanlar": {
+      "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+      "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+      "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+      "baslik": "dil sözlüğü (kanal etiketi)"
+    }
+  }
+}

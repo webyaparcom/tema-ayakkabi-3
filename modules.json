@@ -1,0 +1,2969 @@
+{
+  "data": [
+    {
+      "name": "Demo Bandı",
+      "path": "demo-bandi",
+      "local": "header",
+      "category": "demo",
+      "id": "k8db01",
+      "desing": {
+        "tone": "info",
+        "bandBg": "",
+        "bandFg": "",
+        "ctaHref": "https://webyapar.com/temalar",
+        "ariaLabel": {
+          "tr": "Demo site uyarısı",
+          "en": "Demo site notice",
+          "ar": "تنبيه الموقع التجريبي"
+        },
+        "text": {
+          "tr": "Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz",
+          "en": "This is a demo site — the content is fictional and no payment is taken",
+          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات"
+        },
+        "ctaText": {
+          "tr": "Bu temayı iste",
+          "en": "Get this theme",
+          "ar": "اطلب هذا القالب"
+        },
+        "newTabText": {
+          "tr": "(yeni sekmede açılır)",
+          "en": "(opens in a new tab)",
+          "ar": "(يفتح في علامة تبويب جديدة)"
+        },
+        "girisHref": "",
+        "girisText": {
+          "tr": "Üye Girişi",
+          "en": "Login",
+          "ar": "تسجيل الدخول"
+        },
+        "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
+      },
+      "version": "1.0.0",
+      "icon": "info",
+      "index": 0
+    },
+    {
+      "name": "Menü 4",
+      "path": "menu-4",
+      "local": "header",
+      "category": "menu",
+      "id": "k8mn01",
+      "desing": {
+        "logo": "logo.png",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "height": "84px",
+        "background-color": "var(--mx-site-bg, #ffffff)",
+        "menubg": "",
+        "menutext": "#fff",
+        "menuhoverbg": "rgba(255,255,255,.18)"
+      },
+      "version": "1.0.0",
+      "icon": "menu",
+      "index": 1
+    },
+    {
+      "name": "Hero 2 (Ortalanmış)",
+      "path": "hero-2",
+      "local": "body",
+      "category": "hero",
+      "id": "k8hr01",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "glow1": "rgba(255,255,255,.16)",
+        "glow2": "rgba(255,255,255,.1)",
+        "btnbg": "var(--mx-site-surface, #ffffff)",
+        "btncolor": "var(--mx-site-text, #1b1b1b)",
+        "badge": {
+          "tr": "Emlak",
+          "en": "Real estate",
+          "ar": "عقارات"
+        },
+        "title": {
+          "tr": "Hayalinizdeki yeri birlikte bulalım",
+          "en": "Let's find your dream home together",
+          "ar": "لنجد معًا المكان الذي تحلم به"
+        },
+        "description": {
+          "tr": "Satılık ve kiralık seçkin portföy, şeffaf süreç, her ilanda yetki belgesi numarası.",
+          "en": "A curated sale and rental portfolio, a transparent process, a permit number on every listing.",
+          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان."
+        },
+        "btn1Text": {
+          "tr": "İlanları gör",
+          "en": "Browse listings",
+          "ar": "تصفح الإعلانات"
+        },
+        "btn1Url": "ilanlar",
+        "btn2Text": {
+          "tr": "Değerleme",
+          "en": "Valuation",
+          "ar": "التقييم"
+        },
+        "btn2Url": "iletisim"
+      },
+      "version": "1.0.0",
+      "icon": "hero",
+      "index": 2
+    },
+    {
+      "name": "İlan Filtre (Emlak İlan Listesi)",
+      "path": "ilan-filtre",
+      "local": "body",
+      "category": "page-list",
+      "id": "k8il01",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #ffffff)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "pageSize": 6,
+        "sort": "date",
+        "urlState": true,
+        "title": {
+          "tr": "Emlak İlanları",
+          "en": "Property Listings",
+          "ar": "إعلانات العقارات"
+        },
+        "subtitle": {
+          "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
+          "en": "Filter, sort and compare properties for sale and for rent.",
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+        },
+        "searchLabel": {
+          "tr": "İlan ara",
+          "en": "Search listings",
+          "ar": "ابحث في الإعلانات"
+        },
+        "searchPlaceholder": {
+          "tr": "Semt veya ilan başlığı…",
+          "en": "District or listing title…",
+          "ar": "الحي أو عنوان الإعلان…"
+        },
+        "dealGroupLabel": {
+          "tr": "İşlem türü",
+          "en": "Deal type",
+          "ar": "نوع الصفقة"
+        },
+        "dealAll": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "dealSale": {
+          "tr": "Satılık",
+          "en": "For sale",
+          "ar": "للبيع"
+        },
+        "dealRent": {
+          "tr": "Kiralık",
+          "en": "For rent",
+          "ar": "للإيجار"
+        },
+        "filtersTitle": {
+          "tr": "Filtreler",
+          "en": "Filters",
+          "ar": "التصفية"
+        },
+        "typeTitle": {
+          "tr": "Emlak türü",
+          "en": "Property type",
+          "ar": "نوع العقار"
+        },
+        "roomsTitle": {
+          "tr": "Oda sayısı",
+          "en": "Rooms",
+          "ar": "عدد الغرف"
+        },
+        "m2Title": {
+          "tr": "Alan (m²)",
+          "en": "Area (m²)",
+          "ar": "المساحة (م²)"
+        },
+        "priceTitle": {
+          "tr": "Fiyat",
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "districtTitle": {
+          "tr": "Semt",
+          "en": "District",
+          "ar": "الحي"
+        },
+        "districtAll": {
+          "tr": "Tüm semtler",
+          "en": "All districts",
+          "ar": "كل الأحياء"
+        },
+        "minLabel": {
+          "tr": "En az",
+          "en": "Min",
+          "ar": "الحد الأدنى"
+        },
+        "maxLabel": {
+          "tr": "En çok",
+          "en": "Max",
+          "ar": "الحد الأقصى"
+        },
+        "m2Unit": {
+          "tr": "m²",
+          "en": "m²",
+          "ar": "م²"
+        },
+        "sortLabel": {
+          "tr": "Sırala",
+          "en": "Sort by",
+          "ar": "ترتيب حسب"
+        },
+        "sortDate": {
+          "tr": "En yeni",
+          "en": "Newest",
+          "ar": "الأحدث"
+        },
+        "sortPrice": {
+          "tr": "Fiyat: düşükten yükseğe",
+          "en": "Price: low to high",
+          "ar": "السعر: من الأقل إلى الأعلى"
+        },
+        "sortPriceDesc": {
+          "tr": "Fiyat: yüksekten düşüğe",
+          "en": "Price: high to low",
+          "ar": "السعر: من الأعلى إلى الأقل"
+        },
+        "sortM2": {
+          "tr": "Alan: büyükten küçüğe",
+          "en": "Area: large to small",
+          "ar": "المساحة: من الأكبر إلى الأصغر"
+        },
+        "sortM2Asc": {
+          "tr": "Alan: küçükten büyüğe",
+          "en": "Area: small to large",
+          "ar": "المساحة: من الأصغر إلى الأكبر"
+        },
+        "resetFilters": {
+          "tr": "Filtreleri temizle",
+          "en": "Clear filters",
+          "ar": "مسح عوامل التصفية"
+        },
+        "resultCount": {
+          "tr": {
+            "one": "{n} ilan bulundu",
+            "other": "{n} ilan bulundu"
+          },
+          "en": {
+            "one": "{n} listing found",
+            "other": "{n} listings found"
+          },
+          "ar": {
+            "zero": "لم يتم العثور على إعلانات",
+            "one": "تم العثور على إعلان واحد",
+            "two": "تم العثور على إعلانين",
+            "few": "تم العثور على {n} إعلانات",
+            "many": "تم العثور على {n} إعلانًا",
+            "other": "تم العثور على {n} إعلان"
+          }
+        },
+        "photoCount": {
+          "tr": {
+            "one": "{n} fotoğraf",
+            "other": "{n} fotoğraf"
+          },
+          "en": {
+            "one": "{n} photo",
+            "other": "{n} photos"
+          },
+          "ar": {
+            "one": "صورة واحدة",
+            "two": "صورتان",
+            "few": "{n} صور",
+            "many": "{n} صورة",
+            "other": "{n} صورة"
+          }
+        },
+        "noResultTitle": {
+          "tr": "Sonuç bulunamadı",
+          "en": "No results found",
+          "ar": "لم يتم العثور على نتائج"
+        },
+        "noResultText": {
+          "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
+          "en": "Try loosening or clearing your filters.",
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+        },
+        "pagesLabel": {
+          "tr": "Sayfalama",
+          "en": "Pagination",
+          "ar": "التنقل بين الصفحات"
+        },
+        "prevPage": {
+          "tr": "Önceki sayfa",
+          "en": "Previous page",
+          "ar": "الصفحة السابقة"
+        },
+        "nextPage": {
+          "tr": "Sonraki sayfa",
+          "en": "Next page",
+          "ar": "الصفحة التالية"
+        },
+        "pageN": {
+          "tr": "Sayfa {n}",
+          "en": "Page {n}",
+          "ar": "الصفحة {n}"
+        },
+        "permitLabel": {
+          "tr": "Yetki belgesi no",
+          "en": "Authorization certificate no.",
+          "ar": "رقم شهادة التفويض"
+        },
+        "permitDemo": {
+          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
+          "en": "Authorization no.: sample listing (DEMO)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+        },
+        "perMonth": {
+          "tr": "/ ay",
+          "en": "/ month",
+          "ar": "/ شهريًا"
+        },
+        "details": {
+          "tr": "İlan detayı",
+          "en": "View listing",
+          "ar": "تفاصيل الإعلان"
+        },
+        "dateLabel": {
+          "tr": "İlan tarihi",
+          "en": "Listed on",
+          "ar": "تاريخ الإعلان"
+        },
+        "demoNote": {
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
+          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+        }
+      },
+      "version": "1.0.0",
+      "icon": "real_estate_agent",
+      "data": {
+        "facets": [
+          "type",
+          "rooms",
+          "m2",
+          "price",
+          "district"
+        ],
+        "typeLabels": {
+          "daire": {
+            "tr": "Daire",
+            "en": "Apartment",
+            "ar": "شقة"
+          },
+          "villa": {
+            "tr": "Villa",
+            "en": "Villa",
+            "ar": "فيلا"
+          },
+          "rezidans": {
+            "tr": "Rezidans",
+            "en": "Residence",
+            "ar": "مجمّع سكني"
+          },
+          "arsa": {
+            "tr": "Arsa",
+            "en": "Land",
+            "ar": "أرض"
+          },
+          "isyeri": {
+            "tr": "İşyeri",
+            "en": "Commercial",
+            "ar": "محل تجاري"
+          }
+        },
+        "listings": [
+          {
+            "id": "ilan-001",
+            "title": {
+              "tr": "Deniz manzaralı 3+1 daire",
+              "en": "3+1 apartment with sea view",
+              "ar": "شقة 3+1 بإطلالة بحرية"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "3+1",
+            "m2": 142,
+            "price": 6850000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Kadıköy",
+              "en": "Kadikoy",
+              "ar": "قاضي كوي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0001",
+            "url": "",
+            "date": "2026-10-24",
+            "badge": {
+              "tr": "Yeni",
+              "en": "New",
+              "ar": "جديد"
+            }
+          },
+          {
+            "id": "ilan-002",
+            "title": {
+              "tr": "Bahçe katı 2+1 kiralık daire",
+              "en": "2+1 garden-floor apartment for rent",
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 95,
+            "price": 38000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Ankara",
+              "en": "Ankara",
+              "ar": "أنقرة"
+            },
+            "district": {
+              "tr": "Çankaya",
+              "en": "Cankaya",
+              "ar": "تشانكايا"
+            },
+            "img": [],
+            "permitNo": "DEMO-06-0002",
+            "url": "",
+            "date": "2026-10-22"
+          },
+          {
+            "id": "ilan-003",
+            "title": {
+              "tr": "Havuzlu müstakil villa",
+              "en": "Detached villa with pool",
+              "ar": "فيلا مستقلة مع مسبح"
+            },
+            "deal": "sale",
+            "type": "villa",
+            "rooms": "5+2",
+            "m2": 320,
+            "price": 18900000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Muğla",
+              "en": "Mugla",
+              "ar": "موغلا"
+            },
+            "district": {
+              "tr": "Bodrum",
+              "en": "Bodrum",
+              "ar": "بودروم"
+            },
+            "img": [],
+            "permitNo": "DEMO-48-0003",
+            "url": "",
+            "date": "2026-10-18"
+          },
+          {
+            "id": "ilan-004",
+            "title": {
+              "tr": "Eşyalı 1+1 kiralık daire",
+              "en": "Furnished 1+1 apartment for rent",
+              "ar": "شقة 1+1 مفروشة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "1+1",
+            "m2": 55,
+            "price": 22500,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Karşıyaka",
+              "en": "Karsiyaka",
+              "ar": "قارشيياكا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0004",
+            "url": "",
+            "date": "2026-10-15"
+          },
+          {
+            "id": "ilan-005",
+            "title": {
+              "tr": "İmarlı satılık arsa",
+              "en": "Zoned plot for sale",
+              "ar": "أرض مخططة للبيع"
+            },
+            "deal": "sale",
+            "type": "arsa",
+            "rooms": "",
+            "m2": 600,
+            "price": 3200000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Urla",
+              "en": "Urla",
+              "ar": "أورلا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0005",
+            "url": "",
+            "date": "2026-10-11"
+          },
+          {
+            "id": "ilan-006",
+            "title": {
+              "tr": "Cadde üstü kiralık dükkân",
+              "en": "Street-front shop for rent",
+              "ar": "محل على الشارع الرئيسي للإيجار"
+            },
+            "deal": "rent",
+            "type": "isyeri",
+            "rooms": "",
+            "m2": 120,
+            "price": 65000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Şişli",
+              "en": "Sisli",
+              "ar": "شيشلي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0006",
+            "url": "",
+            "date": "2026-10-08"
+          },
+          {
+            "id": "ilan-007",
+            "title": {
+              "tr": "Site içinde 2+1 daire",
+              "en": "2+1 apartment in a gated complex",
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 100,
+            "price": 4150000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Bursa",
+              "en": "Bursa",
+              "ar": "بورصة"
+            },
+            "district": {
+              "tr": "Nilüfer",
+              "en": "Nilufer",
+              "ar": "نيلوفر"
+            },
+            "img": [],
+            "permitNo": "DEMO-16-0007",
+            "url": "",
+            "date": "2026-10-05"
+          },
+          {
+            "id": "ilan-008",
+            "title": {
+              "tr": "Merkezi konumda 1+1 rezidans",
+              "en": "1+1 residence in a central location",
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+            },
+            "deal": "sale",
+            "type": "rezidans",
+            "rooms": "1+1",
+            "m2": 70,
+            "price": 5300000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Beşiktaş",
+              "en": "Besiktas",
+              "ar": "بشيكتاش"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0008",
+            "url": "",
+            "date": "2026-10-02"
+          }
+        ]
+      },
+      "index": 3
+    },
+    {
+      "name": "İstatistik Bandı 1",
+      "path": "stats-1",
+      "local": "body",
+      "category": "stats",
+      "id": "k8st01",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "numbercolor": "#ffffff",
+        "labelcolor": "rgba(255,255,255,.88)",
+        "iconsize": "56px",
+        "iconbox": "88px",
+        "stil": ""
+      },
+      "version": "1.0.0",
+      "icon": "monitoring",
+      "data": [
+        {
+          "number": 150,
+          "suffix": "+",
+          "label": {
+            "tr": "Tamamlanan Proje",
+            "en": "Completed Projects",
+            "ar": "مشروع منجز"
+          },
+          "icon": "task_alt"
+        },
+        {
+          "number": 50,
+          "suffix": "+",
+          "label": {
+            "tr": "Mutlu Müşteri",
+            "en": "Happy Customers",
+            "ar": "عميل سعيد"
+          },
+          "icon": "sentiment_satisfied"
+        },
+        {
+          "number": 10,
+          "suffix": "+",
+          "label": {
+            "tr": "Yıllık Deneyim",
+            "en": "Years of Experience",
+            "ar": "سنوات من الخبرة"
+          },
+          "icon": "workspace_premium"
+        },
+        {
+          "number": 24,
+          "suffix": "/7",
+          "label": {
+            "tr": "Destek",
+            "en": "Support",
+            "ar": "الدعم"
+          },
+          "icon": "support_agent"
+        }
+      ],
+      "index": 4
+    },
+    {
+      "name": "Ekip 1",
+      "path": "team-1",
+      "local": "body",
+      "category": "team",
+      "id": "k8tm01",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "Ekip",
+          "en": "Team",
+          "ar": "الفريق"
+        },
+        "title": {
+          "tr": "Danışmanlarımız",
+          "en": "Our advisors",
+          "ar": "مستشارونا"
+        },
+        "description": {
+          "tr": "Alanında deneyimli ekibimiz projelerinize değer katmak için burada.",
+          "en": "Our experienced team is here to add value to your projects.",
+          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك."
+        },
+        "accentText": "#ffffff"
+      },
+      "version": "1.0.0",
+      "icon": "groups",
+      "data": [
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Kurucu / CEO",
+            "en": "Founder / CEO",
+            "ar": "المؤسس / الرئيس التنفيذي"
+          },
+          "bio": {
+            "tr": "10+ yıllık sektör deneyimi ile strateji ve yönetim.",
+            "en": "Strategy and management with 10+ years of industry experience.",
+            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع."
+          },
+          "img": ""
+        },
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Tasarım Direktörü",
+            "en": "Design Director",
+            "ar": "مدير التصميم"
+          },
+          "bio": {
+            "tr": "Marka kimliği ve kullanıcı deneyimi tasarımı.",
+            "en": "Brand identity and user experience design.",
+            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم."
+          },
+          "img": ""
+        },
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Yazılım Geliştirici",
+            "en": "Software Developer",
+            "ar": "مطوّر برمجيات"
+          },
+          "bio": {
+            "tr": "Modern web teknolojileri ile ölçeklenebilir çözümler.",
+            "en": "Scalable solutions with modern web technologies.",
+            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة."
+          },
+          "img": ""
+        }
+      ],
+      "index": 5
+    },
+    {
+      "name": "Footer 3",
+      "path": "footer-3",
+      "local": "footer",
+      "category": "footer",
+      "id": "k8ft01",
+      "desing": {
+        "showlang": true,
+        "bgcolor": "var(--mx-site-surface-2, #f1f1ee)",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "minimal_design": true,
+        "social_media": false,
+        "logo_maxh": "60px",
+        "logo_plate": false,
+        "contact_line": "auto",
+        "logoDark": "",
+        "duzen": "",
+        "slogan": "",
+        "ikinciSutun": "",
+        "iletisimNot": ""
+      },
+      "version": "1.0.0",
+      "icon": "widgets",
+      "data": [],
+      "index": 6
+    },
+    {
+      "name": "İletişim",
+      "path": "contact-3",
+      "local": "body",
+      "category": "contact",
+      "id": "k8ct01",
+      "desing": {
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "name": {
+          "tr": "Bize Ulaşın",
+          "en": "Contact Us",
+          "ar": "تواصل معنا"
+        },
+        "margin": "30px 0px 30px 0px",
+        "linkcolor": "var(--mx-site-primary, #2563eb)",
+        "stil": ""
+      },
+      "version": "1.0.0",
+      "icon": "contact_mail",
+      "data": [
+        {
+          "icon": "phone",
+          "text": "+90",
+          "url": ""
+        },
+        {
+          "icon": "email",
+          "text": ""
+        },
+        {
+          "icon": "map",
+          "text": ""
+        }
+      ],
+      "index": 7
+    },
+    {
+      "name": "Maps",
+      "path": "map-2",
+      "local": "body",
+      "category": "map",
+      "id": "k8mp01",
+      "desing": {
+        "height": "200px",
+        "opacity": "0.5",
+        "backgroundcolor": "#ffffff",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "img": "map.png",
+        "externalUrl": "",
+        "margin": "0px 0px 0px 0px"
+      },
+      "version": "1.0.0",
+      "icon": "widgets",
+      "index": 8
+    },
+    {
+      "name": "Tanıtım Modülü",
+      "path": "module-1",
+      "local": "body",
+      "category": "module",
+      "id": "k8in01",
+      "desing": {
+        "name": {
+          "tr": "Hakkımızda",
+          "en": "About us",
+          "ar": "من نحن"
+        },
+        "description": {
+          "tr": "Bu sayfa bir tema örneğidir; içerik demo üretiminde doldurulur.",
+          "en": "This page is a theme sample; its content is filled in during demo production.",
+          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي."
+        },
+        "name2": {
+          "tr": "Vizyonumuz",
+          "en": "Our Vision",
+          "ar": "رؤيتنا"
+        },
+        "spot2": {
+          "tr": "Sektörümüzde yenilikçi yaklaşımlarla öncü olmak.",
+          "en": "To lead our industry with innovative approaches.",
+          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة."
+        },
+        "icon2": "visibility",
+        "name3": {
+          "tr": "Misyonumuz",
+          "en": "Our Mission",
+          "ar": "مهمتنا"
+        },
+        "spot3": {
+          "tr": "İhtiyaç duyulan çözümleri hızlı ve şeffaf sunmak.",
+          "en": "Deliver needed solutions quickly and transparently.",
+          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية."
+        },
+        "icon3": "flag",
+        "img": "index.jpg",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "fontcolor": "var(--mx-site-text, #1b1b1b)",
+        "margintop": "20",
+        "marginbotton": "20",
+        "title": {
+          "tr": "Kurumsal",
+          "en": "Corporate",
+          "ar": "المؤسسة"
+        },
+        "stil": ""
+      },
+      "version": "1.1.0",
+      "icon": "business",
+      "index": 9
+    },
+    {
+      "name": "İlan Filtre (Emlak İlan Listesi)",
+      "path": "ilan-filtre",
+      "local": "body",
+      "category": "page-list",
+      "id": "k8il02",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #ffffff)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "pageSize": 6,
+        "sort": "date",
+        "urlState": true,
+        "title": {
+          "tr": "Emlak İlanları",
+          "en": "Property Listings",
+          "ar": "إعلانات العقارات"
+        },
+        "subtitle": {
+          "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
+          "en": "Filter, sort and compare properties for sale and for rent.",
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+        },
+        "searchLabel": {
+          "tr": "İlan ara",
+          "en": "Search listings",
+          "ar": "ابحث في الإعلانات"
+        },
+        "searchPlaceholder": {
+          "tr": "Semt veya ilan başlığı…",
+          "en": "District or listing title…",
+          "ar": "الحي أو عنوان الإعلان…"
+        },
+        "dealGroupLabel": {
+          "tr": "İşlem türü",
+          "en": "Deal type",
+          "ar": "نوع الصفقة"
+        },
+        "dealAll": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "dealSale": {
+          "tr": "Satılık",
+          "en": "For sale",
+          "ar": "للبيع"
+        },
+        "dealRent": {
+          "tr": "Kiralık",
+          "en": "For rent",
+          "ar": "للإيجار"
+        },
+        "filtersTitle": {
+          "tr": "Filtreler",
+          "en": "Filters",
+          "ar": "التصفية"
+        },
+        "typeTitle": {
+          "tr": "Emlak türü",
+          "en": "Property type",
+          "ar": "نوع العقار"
+        },
+        "roomsTitle": {
+          "tr": "Oda sayısı",
+          "en": "Rooms",
+          "ar": "عدد الغرف"
+        },
+        "m2Title": {
+          "tr": "Alan (m²)",
+          "en": "Area (m²)",
+          "ar": "المساحة (م²)"
+        },
+        "priceTitle": {
+          "tr": "Fiyat",
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "districtTitle": {
+          "tr": "Semt",
+          "en": "District",
+          "ar": "الحي"
+        },
+        "districtAll": {
+          "tr": "Tüm semtler",
+          "en": "All districts",
+          "ar": "كل الأحياء"
+        },
+        "minLabel": {
+          "tr": "En az",
+          "en": "Min",
+          "ar": "الحد الأدنى"
+        },
+        "maxLabel": {
+          "tr": "En çok",
+          "en": "Max",
+          "ar": "الحد الأقصى"
+        },
+        "m2Unit": {
+          "tr": "m²",
+          "en": "m²",
+          "ar": "م²"
+        },
+        "sortLabel": {
+          "tr": "Sırala",
+          "en": "Sort by",
+          "ar": "ترتيب حسب"
+        },
+        "sortDate": {
+          "tr": "En yeni",
+          "en": "Newest",
+          "ar": "الأحدث"
+        },
+        "sortPrice": {
+          "tr": "Fiyat: düşükten yükseğe",
+          "en": "Price: low to high",
+          "ar": "السعر: من الأقل إلى الأعلى"
+        },
+        "sortPriceDesc": {
+          "tr": "Fiyat: yüksekten düşüğe",
+          "en": "Price: high to low",
+          "ar": "السعر: من الأعلى إلى الأقل"
+        },
+        "sortM2": {
+          "tr": "Alan: büyükten küçüğe",
+          "en": "Area: large to small",
+          "ar": "المساحة: من الأكبر إلى الأصغر"
+        },
+        "sortM2Asc": {
+          "tr": "Alan: küçükten büyüğe",
+          "en": "Area: small to large",
+          "ar": "المساحة: من الأصغر إلى الأكبر"
+        },
+        "resetFilters": {
+          "tr": "Filtreleri temizle",
+          "en": "Clear filters",
+          "ar": "مسح عوامل التصفية"
+        },
+        "resultCount": {
+          "tr": {
+            "one": "{n} ilan bulundu",
+            "other": "{n} ilan bulundu"
+          },
+          "en": {
+            "one": "{n} listing found",
+            "other": "{n} listings found"
+          },
+          "ar": {
+            "zero": "لم يتم العثور على إعلانات",
+            "one": "تم العثور على إعلان واحد",
+            "two": "تم العثور على إعلانين",
+            "few": "تم العثور على {n} إعلانات",
+            "many": "تم العثور على {n} إعلانًا",
+            "other": "تم العثور على {n} إعلان"
+          }
+        },
+        "photoCount": {
+          "tr": {
+            "one": "{n} fotoğraf",
+            "other": "{n} fotoğraf"
+          },
+          "en": {
+            "one": "{n} photo",
+            "other": "{n} photos"
+          },
+          "ar": {
+            "one": "صورة واحدة",
+            "two": "صورتان",
+            "few": "{n} صور",
+            "many": "{n} صورة",
+            "other": "{n} صورة"
+          }
+        },
+        "noResultTitle": {
+          "tr": "Sonuç bulunamadı",
+          "en": "No results found",
+          "ar": "لم يتم العثور على نتائج"
+        },
+        "noResultText": {
+          "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
+          "en": "Try loosening or clearing your filters.",
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+        },
+        "pagesLabel": {
+          "tr": "Sayfalama",
+          "en": "Pagination",
+          "ar": "التنقل بين الصفحات"
+        },
+        "prevPage": {
+          "tr": "Önceki sayfa",
+          "en": "Previous page",
+          "ar": "الصفحة السابقة"
+        },
+        "nextPage": {
+          "tr": "Sonraki sayfa",
+          "en": "Next page",
+          "ar": "الصفحة التالية"
+        },
+        "pageN": {
+          "tr": "Sayfa {n}",
+          "en": "Page {n}",
+          "ar": "الصفحة {n}"
+        },
+        "permitLabel": {
+          "tr": "Yetki belgesi no",
+          "en": "Authorization certificate no.",
+          "ar": "رقم شهادة التفويض"
+        },
+        "permitDemo": {
+          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
+          "en": "Authorization no.: sample listing (DEMO)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+        },
+        "perMonth": {
+          "tr": "/ ay",
+          "en": "/ month",
+          "ar": "/ شهريًا"
+        },
+        "details": {
+          "tr": "İlan detayı",
+          "en": "View listing",
+          "ar": "تفاصيل الإعلان"
+        },
+        "dateLabel": {
+          "tr": "İlan tarihi",
+          "en": "Listed on",
+          "ar": "تاريخ الإعلان"
+        },
+        "demoNote": {
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
+          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+        }
+      },
+      "version": "1.0.0",
+      "icon": "real_estate_agent",
+      "data": {
+        "facets": [
+          "type",
+          "rooms",
+          "m2",
+          "price",
+          "district"
+        ],
+        "typeLabels": {
+          "daire": {
+            "tr": "Daire",
+            "en": "Apartment",
+            "ar": "شقة"
+          },
+          "villa": {
+            "tr": "Villa",
+            "en": "Villa",
+            "ar": "فيلا"
+          },
+          "rezidans": {
+            "tr": "Rezidans",
+            "en": "Residence",
+            "ar": "مجمّع سكني"
+          },
+          "arsa": {
+            "tr": "Arsa",
+            "en": "Land",
+            "ar": "أرض"
+          },
+          "isyeri": {
+            "tr": "İşyeri",
+            "en": "Commercial",
+            "ar": "محل تجاري"
+          }
+        },
+        "listings": [
+          {
+            "id": "ilan-001",
+            "title": {
+              "tr": "Deniz manzaralı 3+1 daire",
+              "en": "3+1 apartment with sea view",
+              "ar": "شقة 3+1 بإطلالة بحرية"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "3+1",
+            "m2": 142,
+            "price": 6850000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Kadıköy",
+              "en": "Kadikoy",
+              "ar": "قاضي كوي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0001",
+            "url": "",
+            "date": "2026-10-24",
+            "badge": {
+              "tr": "Yeni",
+              "en": "New",
+              "ar": "جديد"
+            }
+          },
+          {
+            "id": "ilan-002",
+            "title": {
+              "tr": "Bahçe katı 2+1 kiralık daire",
+              "en": "2+1 garden-floor apartment for rent",
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 95,
+            "price": 38000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Ankara",
+              "en": "Ankara",
+              "ar": "أنقرة"
+            },
+            "district": {
+              "tr": "Çankaya",
+              "en": "Cankaya",
+              "ar": "تشانكايا"
+            },
+            "img": [],
+            "permitNo": "DEMO-06-0002",
+            "url": "",
+            "date": "2026-10-22"
+          },
+          {
+            "id": "ilan-003",
+            "title": {
+              "tr": "Havuzlu müstakil villa",
+              "en": "Detached villa with pool",
+              "ar": "فيلا مستقلة مع مسبح"
+            },
+            "deal": "sale",
+            "type": "villa",
+            "rooms": "5+2",
+            "m2": 320,
+            "price": 18900000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Muğla",
+              "en": "Mugla",
+              "ar": "موغلا"
+            },
+            "district": {
+              "tr": "Bodrum",
+              "en": "Bodrum",
+              "ar": "بودروم"
+            },
+            "img": [],
+            "permitNo": "DEMO-48-0003",
+            "url": "",
+            "date": "2026-10-18"
+          },
+          {
+            "id": "ilan-004",
+            "title": {
+              "tr": "Eşyalı 1+1 kiralık daire",
+              "en": "Furnished 1+1 apartment for rent",
+              "ar": "شقة 1+1 مفروشة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "1+1",
+            "m2": 55,
+            "price": 22500,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Karşıyaka",
+              "en": "Karsiyaka",
+              "ar": "قارشيياكا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0004",
+            "url": "",
+            "date": "2026-10-15"
+          },
+          {
+            "id": "ilan-005",
+            "title": {
+              "tr": "İmarlı satılık arsa",
+              "en": "Zoned plot for sale",
+              "ar": "أرض مخططة للبيع"
+            },
+            "deal": "sale",
+            "type": "arsa",
+            "rooms": "",
+            "m2": 600,
+            "price": 3200000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Urla",
+              "en": "Urla",
+              "ar": "أورلا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0005",
+            "url": "",
+            "date": "2026-10-11"
+          },
+          {
+            "id": "ilan-006",
+            "title": {
+              "tr": "Cadde üstü kiralık dükkân",
+              "en": "Street-front shop for rent",
+              "ar": "محل على الشارع الرئيسي للإيجار"
+            },
+            "deal": "rent",
+            "type": "isyeri",
+            "rooms": "",
+            "m2": 120,
+            "price": 65000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Şişli",
+              "en": "Sisli",
+              "ar": "شيشلي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0006",
+            "url": "",
+            "date": "2026-10-08"
+          },
+          {
+            "id": "ilan-007",
+            "title": {
+              "tr": "Site içinde 2+1 daire",
+              "en": "2+1 apartment in a gated complex",
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 100,
+            "price": 4150000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Bursa",
+              "en": "Bursa",
+              "ar": "بورصة"
+            },
+            "district": {
+              "tr": "Nilüfer",
+              "en": "Nilufer",
+              "ar": "نيلوفر"
+            },
+            "img": [],
+            "permitNo": "DEMO-16-0007",
+            "url": "",
+            "date": "2026-10-05"
+          },
+          {
+            "id": "ilan-008",
+            "title": {
+              "tr": "Merkezi konumda 1+1 rezidans",
+              "en": "1+1 residence in a central location",
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+            },
+            "deal": "sale",
+            "type": "rezidans",
+            "rooms": "1+1",
+            "m2": 70,
+            "price": 5300000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Beşiktaş",
+              "en": "Besiktas",
+              "ar": "بشيكتاش"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0008",
+            "url": "",
+            "date": "2026-10-02"
+          }
+        ]
+      },
+      "index": 10
+    },
+    {
+      "name": "Demo Kredi Şeridi",
+      "description": "Demo sitelerin alt bilgisinde duran kredi şeridi: «Bu demo Webyapar tarafından hazırlanmıştır — Bu temayı iste». Marka adı çevrilmez (Latin, dir=ltr izole), bağlantı demo adına göre webyapar.com/temalar#<slug>. Üç dil (TR/EN/AR), mantıksal CSS (RTL), mobilde sarar, reduced-motion'a saygılı.",
+      "version": "1.0.0",
+      "icon": "campaign",
+      "category": "demo",
+      "tags": [
+        "demo",
+        "footer",
+        "kredi",
+        "rtl"
+      ],
+      "desing": {
+        "href": "https://webyapar.com/temalar#ayakkabi-3",
+        "brand": "Webyapar",
+        "text": {
+          "tr": "Bu demo {brand} tarafından hazırlanmıştır —",
+          "en": "This demo was prepared by {brand} —",
+          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —"
+        },
+        "ctaText": {
+          "tr": "Bu temayı iste",
+          "en": "Get this theme",
+          "ar": "اطلب هذا القالب"
+        },
+        "newTabText": {
+          "tr": "(yeni sekmede açılır)",
+          "en": "(opens in a new tab)",
+          "ar": "(يفتح في علامة تبويب جديدة)"
+        },
+        "ariaLabel": {
+          "tr": "Demo bilgisi",
+          "en": "Demo credit",
+          "ar": "معلومات العرض التجريبي"
+        }
+      },
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "5i4bap",
+      "path": "demo-kredi",
+      "local": "footer",
+      "data": [],
+      "index": 11
+    },
+    {
+      "name": "Üst Küp Çevir — üzerine gelince küp gibi dönen menü öğeleri",
+      "description": "Logo, menü, dil ve düğme tek satır; her menü öğesi iki yüzlü küçük bir küp: üzerine gelince ya da klavyeyle odaklanınca küp devrilir ve aynı sayfa adı vurgu renkli arka yüzde görünür; etkin sayfa hep arka yüzünde durur. Dar ekranda açılır liste. Hover geri bildirimi renk/çizgi değil, üç boyutlu dönüş: öğeler küp yüzleri gibi devrilir (perspektif) — oyunbaz ama düzenli, teknoloji/gençlik vitrini. Sayfalar site sayfalarından, dil seçici {{langbar}}, logo {{logo}}. Mobil menü erişilebilir (aria-expanded, Esc, odak). Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "3d_rotation",
+      "category": "menu",
+      "subCategory": "flip-cube",
+      "tags": [
+        "menu",
+        "3d",
+        "flip",
+        "cube",
+        "hover",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "0px",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "cta_ad": {
+          "tr": "Numara sor",
+          "en": "Ask a size",
+          "ar": "اسأل عن مقاس"
+        },
+        "cta_url": "teklif-al",
+        "tel": "+90 342 052 37 37",
+        "logoimg": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "44px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "logo_acik": "logo-acik.svg",
+        "logo_h": "44px",
+        "cta": {
+          "tr": "Numara sor",
+          "en": "Ask a size",
+          "ar": "اسأل عن مقاس"
+        }
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "name": "ek bağlantı adı (dil sözlüğü)",
+          "url": "iç yol ya da dış adres (dış adres yeni sekmede)"
+        }
+      },
+      "id": "unvgwe",
+      "path": "ust-kup-cevir",
+      "local": "header",
+      "index": 12
+    },
+    {
+      "name": "Yorum Hikâye Ekranı — telefon çerçevesinde ilerleme çubuklu, kendiliğinden geçen hikâyeler",
+      "description": "Üstte halkalı avatar sırası, altında telefon çerçevesi: her yorum renkli tam ekran bir «hikâye» (kişi satırı, büyük alıntı, puan); tepedeki parça çubukları dolarak sıradakine geçer, ekranın iki yarısına dokununca önceki/sonraki, üzerine gelince ya da duraklat düğmesiyle durur. Hareket azaltılmışsa kendiliğinden geçiş yok; JS yoksa tüm hikâyeler alt alta. Sosyal medya hikâye metaforu ve zamanlı otomatik geçiş: yorum-sekme-kisi / yorum-avatar-yorunge seçilene kadar bekler, burada ilerleme çubuğu süreyi gösterir ve kendiliğinden ilerler; yorum-portre-ray'in yatay rayından farklı olarak tek ekran, dokunma bölgeleriyle gezilir. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "amp_stories",
+      "category": "testimonial",
+      "subCategory": "stories",
+      "tags": [
+        "testimonial",
+        "stories",
+        "autoplay",
+        "phone",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Hikâyeler",
+          "en": "Stories",
+          "ar": "القصص"
+        },
+        "baslik": {
+          "tr": "Konuklarımız ilk haftayı anlatıyor",
+          "en": "Guests tell us about their first week",
+          "ar": "زبائننا يحكون عن أسبوعهم الأول"
+        },
+        "metin": {
+          "tr": "Ekranın sağına dokunun, sıradaki hikâyeye geçin. Kurgusal demo yorumlar.",
+          "en": "Tap the right of the screen for the next story. Fictional demo reviews.",
+          "ar": "المس يسار الشاشة للانتقال إلى القصة التالية. آراء تجريبية افتراضية."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "yildiz": "color-mix(in srgb, var(--mx-color-warning, #d97706) 78%, var(--mx-site-text, #111318))",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)",
+        "badge": {
+          "tr": "Hikâyeler",
+          "en": "Stories",
+          "ar": "القصص"
+        },
+        "title": {
+          "tr": "Konuklarımız ilk haftayı anlatıyor",
+          "en": "Guests tell us about their first week",
+          "ar": "زبائننا يحكون عن أسبوعهم الأول"
+        },
+        "description": {
+          "tr": "Kurgusal demo yorumlar.",
+          "en": "Fictional demo reviews.",
+          "ar": "آراء تجريبية افتراضية."
+        }
+      },
+      "data": [
+        {
+          "ad": "Selin Kaya",
+          "unvan": {
+            "tr": "Loafer · 38",
+            "en": "Loafers · 38",
+            "ar": "لوفر · 38"
+          },
+          "puan": 5,
+          "tarih": {
+            "tr": "3 Kasım 2026",
+            "en": "3 November 2026",
+            "ar": "3 نوفمبر 2026"
+          },
+          "kaynak": {
+            "tr": "Mağaza",
+            "en": "In store",
+            "ar": "في المتجر"
+          },
+          "metin": {
+            "tr": "Keten gömleğimi götürdüm, destede taba loaferı gösterdiler. Bir haftadır her gün onu giyiyorum.",
+            "en": "I brought my linen shirt and they showed me tan loafers from the deck. I have worn them every day for a week.",
+            "ar": "أحضرت قميص الكتان فأروني لوفر بنيًا من المجموعة. أرتديه كل يوم منذ أسبوع."
+          }
+        },
+        {
+          "ad": "Bora Kurt",
+          "unvan": {
+            "tr": "Sneaker · 43",
+            "en": "Trainers · 43",
+            "ar": "حذاء رياضي · 43"
+          },
+          "puan": 4,
+          "tarih": {
+            "tr": "21 Ekim 2026",
+            "en": "21 October 2026",
+            "ar": "21 أكتوبر 2026"
+          },
+          "kaynak": {
+            "tr": "WhatsApp",
+            "en": "WhatsApp",
+            "ar": "واتساب"
+          },
+          "metin": {
+            "tr": "Önce 44 aldım, büyük geldi; fişle ertesi gün 43’e değiştirdiler. Örgü yan kısım ilk gün biraz sıktı.",
+            "en": "I first took a 44, it was big; with the receipt they swapped it for a 43 the next day. The knit side felt a bit tight on day one.",
+            "ar": "أخذت أولًا مقاس 44 فكان كبيرًا؛ فاستبدلوه بمقاس 43 في اليوم التالي بالإيصال. ضغط الجانب المحبوك قليلًا في اليوم الأول."
+          }
+        },
+        {
+          "ad": "Ece Tan",
+          "unvan": {
+            "tr": "Babet · 37",
+            "en": "Flats · 37",
+            "ar": "باليرينا · 37"
+          },
+          "puan": 5,
+          "tarih": {
+            "tr": "9 Ekim 2026",
+            "en": "9 October 2026",
+            "ar": "9 أكتوبر 2026"
+          },
+          "kaynak": {
+            "tr": "Mağaza",
+            "en": "In store",
+            "ar": "في المتجر"
+          },
+          "metin": {
+            "tr": "Numara kartım sayesinde ikinci gelişimde hiç denemeden doğru kalıbı buldular.",
+            "en": "Thanks to my size card, on my second visit they found the right last without a fitting.",
+            "ar": "بفضل بطاقة مقاسي وجدوا القالب الصحيح في زيارتي الثانية من دون تجربة."
+          }
+        },
+        {
+          "ad": "Emre Bal",
+          "unvan": {
+            "tr": "Bot · 42",
+            "en": "Boots · 42",
+            "ar": "بوت · 42"
+          },
+          "puan": 4,
+          "tarih": {
+            "tr": "27 Eylül 2026",
+            "en": "27 September 2026",
+            "ar": "27 سبتمبر 2026"
+          },
+          "kaynak": {
+            "tr": "E-posta",
+            "en": "E-mail",
+            "ar": "البريد"
+          },
+          "metin": {
+            "tr": "Kraft kutuda plastik yoktu, bağcık yedeği de içindeydi. Süet için bakım spreyini ayrıca almak gerekiyor.",
+            "en": "The kraft box had no plastic and a spare lace inside. You need to buy the suede spray separately.",
+            "ar": "لم يكن في علبة الكرافت بلاستيك، وكان فيها رباط احتياطي. يلزم شراء بخاخ العناية بالشامواه على حدة."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "metin": "yorum metni — dil sözlüğü (zorunlu)",
+          "ad": "yorumu yapanın adı",
+          "unvan": "görev / unvan (dil sözlüğü)",
+          "firma": "firma adı",
+          "puan": "1–5 yıldız (0/boş → yıldız yok)",
+          "img": "avatar / portre görseli",
+          "logo": "firma logosu (destekleyen yerleşimde)",
+          "baslik": "yorum başlığı (destekleyen yerleşimde)",
+          "tarih": "tarih metni",
+          "kaynak": "kaynak (Google, Instagram …)"
+        }
+      },
+      "id": "9nui9a",
+      "path": "yorum-hikaye-ekran",
+      "local": "body",
+      "index": 13
+    },
+    {
+      "name": "Özellik Katman Kesiti — patlatılmış katman levhaları ve etiketleri",
+      "description": "Ürünün katmanları patlatılmış (exploded) bir kesit gibi üst üste dizilir: solda kalınlığı görünen eğik levhalar (üst yüzde özelliğin ikonu), sağda kesik çizgiyle bağlı numaralı etiketler (başlık, açıklama, bağlantı). Görünür olunca sıkışık levhalar ayrılarak açılır; bir katmanın üzerine gelince levhası öne kayar. Mobilde levhalar küçülür, etiket yanında kalır. ozellik-merkez-gorsel özellikleri bir fotoğrafın çevresine, ozellik-yapiskan-gorsel sabit görselin yanına dizer; bu modülde görsel yok — özellikler CSS ile çizilmiş eğik levhalardan bir katman kesiti olur (malzeme/taban/yalıtım katmanları), giriş hareketi levhaların ayrılması. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "layers",
+      "category": "ozellik",
+      "subCategory": "layer-section",
+      "tags": [
+        "ozellik",
+        "layers",
+        "exploded",
+        "material",
+        "css-art",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Taban kesiti",
+          "en": "Sole cross-section",
+          "ar": "مقطع النعل"
+        },
+        "baslik": {
+          "tr": "Bir şehir sneaker’ının beş katmanı",
+          "en": "Five layers of a city trainer",
+          "ar": "خمس طبقات في حذاء المدينة الرياضي"
+        },
+        "metin": {
+          "tr": "Katmanın üzerine gelin; malzemesi ve neden orada olduğu açılsın. Değerler örnek modele aittir. İçerik kurgusaldır; görseller temsilîdir.",
+          "en": "Hover over a layer to see its material and why it is there. Values belong to a sample model. Content is fictional; images are representative.",
+          "ar": "مرّر فوق الطبقة لترى مادتها وسبب وجودها. القيم لموديل نموذجي. المحتوى افتراضي والصور تمثيلية."
+        },
+        "img": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)",
+        "eyebrow": {
+          "tr": "Taban kesiti",
+          "en": "Sole cross-section",
+          "ar": "مقطع النعل"
+        },
+        "title": {
+          "tr": "Bir şehir sneaker’ının beş katmanı",
+          "en": "Five layers of a city trainer",
+          "ar": "خمس طبقات في حذاء المدينة الرياضي"
+        },
+        "description": {
+          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "en": "Content is fictional; images are representative.",
+          "ar": "المحتوى افتراضي والصور تمثيلية."
+        },
+        "ctaLabel": {
+          "tr": "Modelleri gör",
+          "en": "See the models",
+          "ar": "شاهد الموديلات"
+        },
+        "ctaUrl": "hizmetler"
+      },
+      "data": [
+        {
+          "ikon": "texture",
+          "baslik": {
+            "tr": "Saya · nubuk ve örgü",
+            "en": "Upper · nubuck and knit",
+            "ar": "الوجه · نوبوك ونسيج محبوك"
+          },
+          "metin": {
+            "tr": "Burunda nubuk, yanlarda geri dönüştürülmüş iplikten örgü; gün boyu yumuşar.",
+            "en": "Nubuck at the toe, recycled-yarn knit on the sides; it softens through the day.",
+            "ar": "نوبوك عند المقدمة ونسيج من خيوط معاد تدويرها على الجانبين؛ يلين خلال اليوم."
+          }
+        },
+        {
+          "ikon": "air",
+          "baslik": {
+            "tr": "Astar · pamuk",
+            "en": "Lining · cotton",
+            "ar": "البطانة · قطن"
+          },
+          "metin": {
+            "tr": "Nefes alan pamuk astar; topuk bölümü dikişsiz.",
+            "en": "Breathable cotton lining; seamless at the heel.",
+            "ar": "بطانة قطنية تسمح بمرور الهواء؛ بلا خياطة عند الكعب."
+          }
+        },
+        {
+          "ikon": "layers",
+          "baslik": {
+            "tr": "İç taban · mantar",
+            "en": "Insole · cork",
+            "ar": "النعل الداخلي · فلين"
+          },
+          "metin": {
+            "tr": "Çıkarılabilir; kendi iç tabanınızı takmak isterseniz yer açılır.",
+            "en": "Removable, so there is room if you prefer your own insole.",
+            "ar": "قابل للنزع؛ فيتسع المكان إن أردت استخدام نعلك الداخلي الخاص."
+          }
+        },
+        {
+          "ikon": "waves",
+          "baslik": {
+            "tr": "Ara taban · EVA",
+            "en": "Midsole · EVA",
+            "ar": "النعل الأوسط · EVA"
+          },
+          "metin": {
+            "tr": "Hafif köpük; çift başına yaklaşık 290 gram (42 numara, örnek).",
+            "en": "Light foam; about 290 grams per shoe (size 42, sample).",
+            "ar": "رغوة خفيفة؛ نحو 290 غرامًا للفردة (مقاس 42، مثال)."
+          }
+        },
+        {
+          "ikon": "grid_on",
+          "baslik": {
+            "tr": "Dış taban · kauçuk",
+            "en": "Outsole · rubber",
+            "ar": "النعل الخارجي · مطاط"
+          },
+          "metin": {
+            "tr": "Tırtıklı desen; kaldırım taşında kavrar, aşınınca mağazada değerlendirilir.",
+            "en": "A ribbed pattern that grips paving stones; worn soles are assessed in store.",
+            "ar": "نقشة مضلعة تثبت على حجارة الأرصفة؛ ويُقيَّم النعل البالي في المتجر."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "baslik": "özellik adı — dil sözlüğü (zorunlu)",
+          "metin": "açıklama — dil sözlüğü",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu (destekleyen yerleşimde; ana görsel yoksa ilk görsel)",
+          "alt": "görsel alt metni — dil sözlüğü",
+          "url": "bağlantı",
+          "linkMetin": "bağlantı yazısı (yoksa eski `ctaLabel`, o da yoksa «Devamını oku»)"
+        }
+      },
+      "id": "nfavaa",
+      "path": "ozellik-katman-kesit",
+      "local": "body",
+      "index": 14
+    },
+    {
+      "name": "SSS Pencere — soru karoları ve cevap penceresi",
+      "description": "Sorular numaralı, ikonlu büyük karolar; karoya dokununca cevap yerel <dialog> penceresinde açılır: büyük başlık, cevap, «Devamı» bağlantısı, alt çubukta önceki/sonraki ve sayaç (2 / 6). Esc, perdeye dokunma ya da kapat düğmesi (desing `kapatAd`) kapatır, odak karoya döner. JS yokken karolar alttaki cevap kartlarına çapa. sss-kart-izgara cevapları kartta açık, sss-cevir-kart yerinde örtüyle, sss-ana-detay yan panelde gösterir; bu modül sayfayı sade bir soru karosu ızgarası tutar ve cevabı modal pencerede (dialog, odak tuzağı, pencere içi önceki/sonraki gezinme) okutur. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Açılırlar yerel <details> (JS'siz). Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "open_in_new",
+      "category": "faq",
+      "subCategory": "modal-dialog",
+      "tags": [
+        "faq",
+        "modal",
+        "dialog",
+        "tiles",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Sorular",
+          "en": "Questions",
+          "ar": "الأسئلة"
+        },
+        "baslik": {
+          "tr": "Kutuyu açmadan önce",
+          "en": "Before you open the box",
+          "ar": "قبل أن تفتح العلبة"
+        },
+        "metin": {
+          "tr": "Bir karoya dokunun; yanıt pencerede açılır.",
+          "en": "Tap a tile; the answer opens in a window.",
+          "ar": "المس أي مربع؛ يُفتح الجواب في نافذة."
+        },
+        "tekAcik": "",
+        "ilkAcik": "",
+        "cta_ad": {
+          "tr": "Numara sor",
+          "en": "Ask a size",
+          "ar": "اسأل عن مقاس"
+        },
+        "cta_url": "teklif-al",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "kapatAd": {
+          "tr": "Kapat",
+          "en": "Close",
+          "ar": "إغلاق"
+        },
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)",
+        "badge": {
+          "tr": "Sorular",
+          "en": "Questions",
+          "ar": "الأسئلة"
+        },
+        "title": {
+          "tr": "Kutuyu açmadan önce",
+          "en": "Before you open the box",
+          "ar": "قبل أن تفتح العلبة"
+        },
+        "description": {
+          "tr": "Bir karoya dokunun; yanıt pencerede açılır.",
+          "en": "Tap a tile; the answer opens in a window.",
+          "ar": "المس أي مربع؛ يُفتح الجواب في نافذة."
+        }
+      },
+      "data": [
+        {
+          "ikon": "swap_horiz",
+          "soru": {
+            "tr": "Numara değişimi var mı?",
+            "en": "Can I exchange the size?",
+            "ar": "هل يمكن استبدال المقاس؟"
+          },
+          "cevap": {
+            "tr": "Giyilmemiş çift, kutusu ve fişiyle 14 gün içinde başka numarayla değişir (demo koşul).",
+            "en": "An unworn pair with its box and receipt can be swapped for another size within 14 days (demo terms).",
+            "ar": "يُستبدل الزوج غير الملبوس بعلبته وإيصاله بمقاس آخر خلال 14 يومًا (شروط تجريبية)."
+          }
+        },
+        {
+          "ikon": "straighten",
+          "soru": {
+            "tr": "Numara kartı nedir?",
+            "en": "What is the size card?",
+            "ar": "ما بطاقة المقاس؟"
+          },
+          "cevap": {
+            "tr": "İlk denemede numaranızı ve kalıp notunuzu kaydettiğimiz kısa bir not. Bugün WhatsApp’ta tutulur; uygulama kurgusaldır.",
+            "en": "A short note of your size and last from your first fitting. Today it is kept on WhatsApp; the app is fictional.",
+            "ar": "ملاحظة قصيرة بمقاسك وقالبك من أول تجربة. تُحفظ اليوم عبر واتساب؛ والتطبيق افتراضي."
+          }
+        },
+        {
+          "ikon": "style",
+          "soru": {
+            "tr": "Kombin destesi nasıl çalışır?",
+            "en": "How does the outfit deck work?",
+            "ar": "كيف تعمل مجموعة الإطلالات؟"
+          },
+          "cevap": {
+            "tr": "Her kart bir kombin; altında ona uyan ayakkabıyı yazarız. Kendi kıyafetinizi getirirseniz birlikte deneriz.",
+            "en": "Each card is an outfit with the matching shoe written below. Bring your own clothes and we try them together.",
+            "ar": "كل بطاقة إطلالة نكتب تحتها الحذاء المناسب. أحضر ملابسك ونجرّبها معًا."
+          }
+        },
+        {
+          "ikon": "layers",
+          "soru": {
+            "tr": "İç taban çıkıyor mu?",
+            "en": "Is the insole removable?",
+            "ar": "هل النعل الداخلي قابل للنزع؟"
+          },
+          "cevap": {
+            "tr": "Sneaker ve bot modellerinde evet. Ayak sağlığıyla ilgili bir ihtiyaçta uzmanınıza danışın; biz tıbbi öneri vermeyiz.",
+            "en": "Yes, on trainers and boots. For any foot-health need, ask your specialist; we do not give medical advice.",
+            "ar": "نعم في الأحذية الرياضية والبوت. لأي حاجة تتعلق بصحة القدم استشر مختصك؛ نحن لا نقدم نصائح طبية."
+          }
+        },
+        {
+          "ikon": "water_drop",
+          "soru": {
+            "tr": "Yağmurda giyilir mi?",
+            "en": "Can I wear them in the rain?",
+            "ar": "هل يمكن ارتداؤها تحت المطر؟"
+          },
+          "cevap": {
+            "tr": "Kauçuk taban ıslak taşta kavrar; nubuk ve süet için koruyucu sprey öneririz.",
+            "en": "The rubber sole grips wet stone; we recommend a protective spray for nubuck and suede.",
+            "ar": "النعل المطاطي يثبت على الحجر المبتل؛ وننصح ببخاخ واقٍ للنوبوك والشامواه."
+          }
+        },
+        {
+          "ikon": "inventory_2",
+          "soru": {
+            "tr": "Paket plastik içeriyor mu?",
+            "en": "Does the packaging contain plastic?",
+            "ar": "هل في التغليف بلاستيك؟"
+          },
+          "cevap": {
+            "tr": "Hayır; kraft kutu, kâğıt dolgu ve pamuk bağcık yedeği.",
+            "en": "No: a kraft box, paper filling and a spare cotton lace.",
+            "ar": "لا: علبة كرافت وحشوة ورقية ورباط قطني احتياطي."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu; eski `question`)",
+          "cevap": "dil sözlüğü (eski `answer`)",
+          "kategori": "grup adı, dil sözlüğü (gruplayan yerleşimde)",
+          "ikon": "Material Symbols adı (destekleyen yerleşimde)",
+          "url": "«Devamı» bağlantısı (iç slug ya da tam URL)"
+        }
+      },
+      "id": "y775by",
+      "path": "sss-pencere",
+      "local": "body",
+      "index": 15
+    },
+    {
+      "name": "İletişim Kanal Seçici — radyo kartlarıyla e-posta / WhatsApp seç, form alanları seçime göre değişir",
+      "description": "Ortalı başlık ve kanal şeridinin altında form kartı: önce «Talebinizi nasıl iletelim?» sorusu ve iki büyük radyo kartı (e-posta · WhatsApp, değerleriyle); seçime göre e-posta alanı görünür ya da kalkar, gönder düğmesinin yazısı ve gönderim yolu (mailto · wa.me) değişir. formAction varsa ya da tek kanal varsa seçici basılmaz. iletisim-resepsiyon segmentle bir MESAJ MASASI kurar (form değil, bağlantıya metin işler); bu modül gerçek form + KANAL RADYOSU: data-gonderim/data-wa'yı canlı değiştirir, [data-kanal-alan] gizlenen alanı disabled yapıp doğrulamadan çıkarır, gönder etiketini kanala göre takas eder (kanalForm). Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "alt_route",
+      "category": "contact",
+      "subCategory": "channel-picker-form",
+      "tags": [
+        "contact",
+        "form",
+        "channels",
+        "radio-cards",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Numara sor",
+          "en": "Ask a size",
+          "ar": "اسأل عن مقاس"
+        },
+        "baslik": {
+          "tr": "Numaranızı nasıl soralım?",
+          "en": "How shall we answer about your size?",
+          "ar": "كيف نجيبك عن مقاسك؟"
+        },
+        "metin": {
+          "tr": "Kanalı seçin: WhatsApp’ta yanıt aynı gün, e-postada en geç ertesi gün. Bu form demodur; veri saklanmaz.",
+          "en": "Pick a channel: same-day reply on WhatsApp, next day at the latest by e-mail. This form is a demo; no data is stored.",
+          "ar": "اختر القناة: الرد عبر واتساب في اليوم نفسه، وعبر البريد في اليوم التالي على الأكثر. هذا النموذج تجريبي؛ لا تُحفظ أي بيانات."
+        },
+        "adres": {
+          "tr": "Üniversite Bulvarı No: 27, Karataş, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "27 Universite Boulevard, Karatas, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "telefon": "+90 342 052 37 37",
+        "eposta": "numara@adimlik.example",
+        "whatsapp": "903420523737",
+        "saat": {
+          "tr": "Her gün 10:00 – 21:00",
+          "en": "Daily 10:00 – 21:00",
+          "ar": "يوميًا 10:00 – 21:00"
+        },
+        "haritaUrl": "https://www.google.com/maps/search/?api=1&query=Universite%20Bulvari%2C%20Sehitkamil%2C%20Gaziantep",
+        "haritaGomme": "",
+        "waMesaj": {
+          "tr": "Merhaba Adımlık, bir modelin numarasını sormak istiyorum.",
+          "en": "Hello Adimlik, I would like to ask about a size for a model.",
+          "ar": "مرحبًا أديملك، أودّ السؤال عن مقاس أحد الموديلات."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "gonderim": "mailto",
+        "address": {
+          "tr": "Üniversite Bulvarı No: 27, Karataş, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "27 Universite Boulevard, Karatas, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "phone": "+90 342 052 37 37",
+        "email": "numara@adimlik.example",
+        "hours": {
+          "tr": "Her gün 10:00 – 21:00",
+          "en": "Daily 10:00 – 21:00",
+          "ar": "يوميًا 10:00 – 21:00"
+        },
+        "social": [],
+        "title": {
+          "tr": "Numaranızı nasıl soralım?",
+          "en": "How shall we answer about your size?",
+          "ar": "كيف نجيبك عن مقاسك؟"
+        },
+        "description": {
+          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "en": "Content is fictional; images are representative.",
+          "ar": "المحتوى افتراضي والصور تمثيلية."
+        },
+        "panelTitle": {
+          "tr": "Adımlık",
+          "en": "Adimlik",
+          "ar": "أديملك"
+        },
+        "panelText": {
+          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "en": "Content is fictional; images are representative.",
+          "ar": "المحتوى افتراضي والصور تمثيلية."
+        },
+        "formTitle": {
+          "tr": "Numara sorusu",
+          "en": "Size question",
+          "ar": "سؤال عن المقاس"
+        },
+        "subjects": [
+          {
+            "id": "a",
+            "name": {
+              "tr": "Numara sorusu",
+              "en": "Size question",
+              "ar": "سؤال عن المقاس"
+            }
+          },
+          {
+            "id": "b",
+            "name": {
+              "tr": "Numara değişimi",
+              "en": "Size exchange",
+              "ar": "استبدال المقاس"
+            }
+          },
+          {
+            "id": "c",
+            "name": {
+              "tr": "Kombin önerisi",
+              "en": "Outfit advice",
+              "ar": "نصيحة إطلالة"
+            }
+          },
+          {
+            "id": "d",
+            "name": {
+              "tr": "Diğer",
+              "en": "Other",
+              "ar": "أخرى"
+            }
+          }
+        ],
+        "kvkkText": {
+          "tr": "Kişisel verilerimin bu talebin yanıtlanması amacıyla işlenmesine ilişkin aydınlatma metnini okudum.",
+          "en": "I have read the privacy notice on how my personal data is processed to answer this request.",
+          "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على هذا الطلب."
+        },
+        "kvkkLinkText": {
+          "tr": "Aydınlatma metni",
+          "en": "Privacy notice",
+          "ar": "إشعار الخصوصية"
+        },
+        "kvkkHref": "kisiselveriler"
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
+      },
+      "id": "cz4327",
+      "path": "iletisim-kanal-secici",
+      "local": "body",
+      "index": 16
+    },
+    {
+      "name": "Çağrı Uygulama Mağaza — süzülen telefon + mağaza rozetleri",
+      "description": "Bir yanda üst etiket, başlık, metin, yıldızlı puan satırı (desing.puan 0–5 + desing.puanAd), App Store / Google Play rozetleri (desing.appStore · googlePlay bağlantıları, rozet yazıları desing'den) ve düğmeler; öbür yanda CSS ile çizilmiş, yavaşça süzülen eğik telefon çerçevesi — ekranda görsel (img) ya da ikon. Mağaza bağlantısı yoksa rozet satırı basılmaz. cagri-polaroid / cagri-bolunmus görseli fotoğraf olarak sunar; bu modülde görsel bir cihaz çerçevesinin ekranıdır ve çağrı uygulama mağazası rozetleri + puan yıldızlarıyla kurulur — ailede mağaza rozeti ve puan iskeleti yok. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık da düğme de yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "install_mobile",
+      "category": "cta",
+      "subCategory": "app-store",
+      "tags": [
+        "cta",
+        "app",
+        "store-badges",
+        "device",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Numara kartı",
+          "en": "Size card",
+          "ar": "بطاقة المقاس"
+        },
+        "baslik": {
+          "tr": "Numara kartınız cebinizde",
+          "en": "Your size card in your pocket",
+          "ar": "بطاقة مقاسك في جيبك"
+        },
+        "metin": {
+          "tr": "İlk denemede numaranızı, kalıp notunuzu ve beğendiğiniz kombinleri kartınıza yazarız; bir sonraki gelişte kasada adınızı söylemeniz yeter. Uygulama kurgusaldır; kart bugün WhatsApp’ta tutulur.",
+          "en": "At your first fitting we note your size, last and favourite outfits on your card; next time just give your name at the till. The app is fictional; today the card lives on WhatsApp.",
+          "ar": "في أول تجربة نكتب على بطاقتك مقاسك وملاحظة القالب والإطلالات التي أعجبتك؛ وفي الزيارة التالية يكفي أن تذكر اسمك عند الصندوق. التطبيق افتراضي؛ والبطاقة اليوم عبر واتساب."
+        },
+        "btn1Text": {
+          "tr": "Kartımı aç",
+          "en": "Open my card",
+          "ar": "افتح بطاقتي"
+        },
+        "btn1Url": "teklif-al",
+        "btn2Text": {
+          "tr": "Modeller",
+          "en": "Models",
+          "ar": "الموديلات"
+        },
+        "btn2Url": "hizmetler",
+        "img": "/img/moda-kategori-3.webp",
+        "alt": {
+          "tr": "Pencere önündeki rafta pudra çanta ve krem eşarp",
+          "en": "A blush bag and a cream scarf on a shelf by the window",
+          "ar": "حقيبة وردية ووشاح كريمي على رف قرب النافذة"
+        },
+        "ikon": "smartphone",
+        "not": {
+          "tr": "Kurgusal uygulama; mağaza bağlantısı yoktur (demo).",
+          "en": "Fictional app; no store link (demo).",
+          "ar": "تطبيق افتراضي؛ لا يوجد رابط متجر (تجريبي)."
+        },
+        "number": "903420523737",
+        "numberText": "+90 342 052 37 37",
+        "waLabel": {
+          "tr": "WhatsApp’tan yaz",
+          "en": "Write on WhatsApp",
+          "ar": "راسلنا عبر واتساب"
+        },
+        "waTitle": {
+          "tr": "WhatsApp",
+          "en": "WhatsApp",
+          "ar": "واتساب"
+        },
+        "waMessage": {
+          "tr": "Merhaba Adımlık, bir modelin numarasını sormak istiyorum.",
+          "en": "Hello Adimlik, I would like to ask about a size for a model.",
+          "ar": "مرحبًا أديملك، أودّ السؤال عن مقاس أحد الموديلات."
+        },
+        "hours": {
+          "tr": "Her gün 10:00 – 21:00",
+          "en": "Daily 10:00 – 21:00",
+          "ar": "يوميًا 10:00 – 21:00"
+        },
+        "hoursLabel": {
+          "tr": "Mağaza saatleri",
+          "en": "Store hours",
+          "ar": "ساعات المتجر"
+        },
+        "bg": "var(--mx-site-text, #111318)",
+        "yaziRenk": "var(--mx-site-bg, #ffffff)",
+        "muted": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 78%, var(--mx-site-text, #111318))",
+        "kartBg": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 7%, transparent)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 18%, transparent)",
+        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 45%, var(--mx-site-bg, #ffffff))",
+        "accentText": "var(--mx-site-text, #111318)",
+        "vurguBg": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "vurguText": "var(--mx-site-text, #111318)",
+        "appStore": "",
+        "googlePlay": "",
+        "appStoreAd": "",
+        "googlePlayAd": "",
+        "magazaUst": {
+          "tr": "Yakında",
+          "en": "Coming soon",
+          "ar": "قريبًا"
+        },
+        "puan": "",
+        "puanAd": "",
+        "bgcolor": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-bg, #ffffff)",
+        "sag": "whatsapp",
+        "title": {
+          "tr": "Numara kartınız cebinizde",
+          "en": "Your size card in your pocket",
+          "ar": "بطاقة مقاسك في جيبك"
+        },
+        "btn1Label": {
+          "tr": "Numara sor",
+          "en": "Ask a size",
+          "ar": "اسأل عن مقاس"
+        },
+        "btn2Label": {
+          "tr": "Modeller",
+          "en": "Models",
+          "ar": "الموديلات"
+        },
+        "description": {
+          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "en": "Content is fictional; images are representative.",
+          "ar": "المحتوى افتراضي والصور تمثيلية."
+        }
+      },
+      "data": [
+        {
+          "ikon": "straighten",
+          "baslik": {
+            "tr": "Numara ve kalıp notu",
+            "en": "Size and last note",
+            "ar": "المقاس وملاحظة القالب"
+          },
+          "aciklama": {
+            "tr": "İlk denemede yazılır.",
+            "en": "Written at the first fitting.",
+            "ar": "تُكتب في أول تجربة."
+          }
+        },
+        {
+          "ikon": "style",
+          "baslik": {
+            "tr": "Kaydettiğiniz kombinler",
+            "en": "Your saved outfits",
+            "ar": "إطلالاتك المحفوظة"
+          },
+          "aciklama": {
+            "tr": "Desteden seçtikleriniz.",
+            "en": "The ones you picked from the deck.",
+            "ar": "ما اخترته من المجموعة."
+          }
+        },
+        {
+          "ikon": "receipt_long",
+          "baslik": {
+            "tr": "Değişim fişi",
+            "en": "Exchange receipt",
+            "ar": "إيصال الاستبدال"
+          },
+          "aciklama": {
+            "tr": "14 gün boyunca kartta.",
+            "en": "On the card for 14 days.",
+            "ar": "على البطاقة لمدة 14 يومًا."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (madde)",
+          "baslik": "dil sözlüğü (madde yazısı, zorunlu)",
+          "aciklama": "dil sözlüğü (madde alt yazısı)"
+        }
+      },
+      "id": "evs262",
+      "path": "cagri-uygulama-magaza",
+      "local": "body",
+      "index": 17
+    },
+    {
+      "name": "Alt Genişleyen Sütun — üzerine gelinen panelin açıldığı yatay akordeon",
+      "description": "Masaüstünde yan yana dar paneller: her panelin başında numara ve dikey yazılı başlık şeridi; marka paneli (logo, tanıtım, düğme, sosyal) açık başlar, imleçle ya da klavye odağıyla gelinen panel genişleyip içeriğini (sayfalar · bağlantılar · iletişim · saatler) gösterir, diğerleri şerit kalır. Telefonda paneller alt alta hep açık. Altta telif, yasal, dil, başa dön. Sütunlar sabit genişlikte durmaz, ilgiye göre büyür: flex-grow geçişi + :has ile «biri açılınca varsayılan kapanır», kapalı panel içeriği görünmez ve odak dışı kalır ama panel tabindex ile odaklanınca açılır — JS gerekmez; showroom vitrini gibi mobilya, banyo, otel ve mağaza siteleri için. Sayfalar site sayfalarından, iletişim desing → site ayarı, sosyal wmSocialBar, dil seçici {{langbar}}. Metinler dil sözlüğü / lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "view_week",
+      "category": "footer",
+      "subCategory": "expanding-panels",
+      "tags": [
+        "footer",
+        "accordion",
+        "horizontal",
+        "flex-grow",
+        "panels",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(48px, 6vw, 80px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "hakkinda": {
+          "tr": "Karataş’ta şehir ayakkabısı mağazası: kombin destesi, beş katmanlı taban, numara kartı. Kurgusal demo.",
+          "en": "A city-shoe store in Karatas: outfit deck, five-layer sole, size card. Fictional demo.",
+          "ar": "متجر أحذية للمدينة في كاراتاش: مجموعة إطلالات ونعل من خمس طبقات وبطاقة مقاس. عرض تجريبي افتراضي."
+        },
+        "tel": "+90 342 052 37 37",
+        "eposta": "numara@adimlik.example",
+        "adres": {
+          "tr": "Üniversite Bulvarı No: 27, Karataş, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "27 Universite Boulevard, Karatas, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "cta_ad": {
+          "tr": "Numara sor",
+          "en": "Ask a size",
+          "ar": "اسأل عن مقاس"
+        },
+        "cta_url": "teklif-al",
+        "rightsText": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "48px",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)",
+        "showlang": true,
+        "maxpages": 8,
+        "nlShow": true,
+        "nlGonderim": "mailto",
+        "about": {
+          "tr": "Karataş’ta şehir ayakkabısı mağazası: kombin destesi, beş katmanlı taban, numara kartı. Kurgusal demo.",
+          "en": "A city-shoe store in Karatas: outfit deck, five-layer sole, size card. Fictional demo.",
+          "ar": "متجر أحذية للمدينة في كاراتاش: مجموعة إطلالات ونعل من خمس طبقات وبطاقة مقاس. عرض تجريبي افتراضي."
+        },
+        "address": {
+          "tr": "Üniversite Bulvarı No: 27, Karataş, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "27 Universite Boulevard, Karatas, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "phone": "+90 342 052 37 37",
+        "email": "numara@adimlik.example",
+        "social": [],
+        "legal": [
+          {
+            "name": {
+              "tr": "KVKK",
+              "en": "Privacy (KVKK)",
+              "ar": "حماية البيانات"
+            },
+            "href": "kisiselveriler"
+          },
+          {
+            "name": {
+              "tr": "Gizlilik",
+              "en": "Privacy policy",
+              "ar": "سياسة الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "name": {
+              "tr": "Yasal uyarı",
+              "en": "Legal notice",
+              "ar": "إشعار قانوني"
+            },
+            "href": "yasaluyari"
+          }
+        ],
+        "nlTitle": {
+          "tr": "Haberdar olun",
+          "en": "Stay informed",
+          "ar": "ابقَ على اطلاع"
+        },
+        "nlText": {
+          "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
+        "nlKvkk": {
+          "tr": "E-postanız yalnızca duyuru göndermek için kullanılır; dilediğiniz an listeden çıkabilirsiniz.",
+          "en": "Your e-mail is used only to send announcements; you can leave the list at any time.",
+          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت."
+        },
+        "services": [
+          {
+            "name": {
+              "tr": "Kombin destesi",
+              "en": "Outfit deck",
+              "ar": "مجموعة الإطلالات"
+            },
+            "href": "hizmetler"
+          },
+          {
+            "name": {
+              "tr": "Hikâyemiz",
+              "en": "Our story",
+              "ar": "قصتنا"
+            },
+            "href": "hakkimizda"
+          },
+          {
+            "name": {
+              "tr": "Sorular",
+              "en": "Questions",
+              "ar": "الأسئلة"
+            },
+            "href": "sorular"
+          },
+          {
+            "name": {
+              "tr": "Konum",
+              "en": "Location",
+              "ar": "الموقع"
+            },
+            "href": "iletisim"
+          }
+        ],
+        "hours": [
+          {
+            "days": {
+              "tr": "Her gün",
+              "en": "Daily",
+              "ar": "يوميًا"
+            },
+            "time": "10:00 – 21:00"
+          },
+          {
+            "days": {
+              "tr": "Bayram günleri",
+              "en": "Public holidays",
+              "ar": "أيام الأعياد"
+            },
+            "time": "12:00 – 19:00"
+          }
+        ],
+        "title_services": {
+          "tr": "Hızlı bağlantılar",
+          "en": "Quick links",
+          "ar": "روابط سريعة"
+        },
+        "title_hours": {
+          "tr": "Mağaza saatleri",
+          "en": "Store hours",
+          "ar": "ساعات المتجر"
+        }
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "hakkinda": "kısa tanıtım (dil sözlüğü; yoksa setting.description)",
+          "tel": "telefon (yoksa setting.phone)",
+          "eposta": "e-posta (yoksa setting.email)",
+          "adres": "adres (dil sözlüğü; yoksa setting.address)",
+          "services": "bağlantı listesi [{ name, href }] (footer-10)",
+          "hours": "çalışma saatleri [{ days, time }]",
+          "legal": "yasal bağlantılar [{ text, href }]",
+          "social": "sosyal hesaplar [{ ad, url }] (yoksa site ayarı)",
+          "rightsText": "telif satırı (yoksa @all-rights@)",
+          "nlTitle": "bülten başlığı (bülten formu yalnız başlık/metin + alıcı e-posta varken)"
+        }
+      },
+      "id": "q7dc8y",
+      "path": "alt-genisleyen-sutun",
+      "local": "footer",
+      "index": 18
+    },
+    {
+      "name": "Galeri Deste — kaydırılıp atılan üst üste kart destesi",
+      "description": "Görseller (4:5) masada duran bir kart destesi: kartlar arkaya doğru kayarak ve hafifçe dönerek dizilir, üstteki kart sürüklenip bırakılınca ya da «sonraki» ile uçup destenin dibine geçer, «önceki» dipteki kartı geri alır. Yanda büyük sıra numarası, kategori, ad, açıklama ve düğmeler. JS yokken kartlar yatay kaydırılan bir rayda, altlarında adlarıyla. galeri-polaroid ve galeri-yigin kartları aynı anda yan yana/örtüşük gösterir, galeri-slayt ve galeri-film-serit sırayla kaydırır. Bu modül tek seferde TEK kartı öne alan fiziksel deste etkileşimidir: sürükle-bırak (pointer) ile atma, --s yığın konumuna bağlı öteleme/dönüş, dibe gönderme/geri alma ve üst kartı anlatan canlı yan panel. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "style",
+      "category": "galeri",
+      "subCategory": "swipe-deck",
+      "tags": [
+        "galeri",
+        "deck",
+        "swipe",
+        "drag",
+        "cards",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Adımlık · şehir ayakkabısı · Gaziantep",
+          "en": "Adimlik · city shoes · Gaziantep",
+          "ar": "أديملك · أحذية المدينة · غازي عنتاب"
+        },
+        "baslik": {
+          "tr": "Kombini seçin, ayakkabısı bizden",
+          "en": "Pick the outfit, we bring the shoes",
+          "ar": "اختر الإطلالة ونحن نختار الحذاء"
+        },
+        "metin": {
+          "tr": "Kartı sürükleyip atın ya da oklara dokunun: her kombinin altında ona uyan sneaker, loafer, babet ya da bot yazılı. İçerik kurgusaldır; görseller temsilîdir.",
+          "en": "Swipe a card away or tap the arrows: each outfit names the trainer, loafer, flat or boot that suits it. Content is fictional; images are representative.",
+          "ar": "اسحب البطاقة أو المس الأسهم: تحت كل إطلالة اسم الحذاء الرياضي أو اللوفر أو الباليرينا أو البوت الذي يناسبها. المحتوى افتراضي والصور تمثيلية."
+        },
+        "tumu": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)",
+        "cats": [
+          {
+            "id": "sehir",
+            "name": {
+              "tr": "Şehir",
+              "en": "City",
+              "ar": "المدينة"
+            }
+          },
+          {
+            "id": "ofis",
+            "name": {
+              "tr": "Ofis",
+              "en": "Office",
+              "ar": "المكتب"
+            }
+          },
+          {
+            "id": "davet",
+            "name": {
+              "tr": "Davet",
+              "en": "Occasion",
+              "ar": "المناسبات"
+            }
+          }
+        ]
+      },
+      "data": [
+        {
+          "kat": "sehir",
+          "img": "/img/moda-kategori-2.webp",
+          "baslik": {
+            "tr": "Kaban + kot · krem sneaker",
+            "en": "Coat + denim · cream trainers",
+            "ar": "معطف + جينز · حذاء رياضي كريمي"
+          },
+          "alt": {
+            "tr": "Askıda krem yün kaban ve kot ceket",
+            "en": "A cream wool coat and a denim jacket on hangers",
+            "ar": "معطف صوفي كريمي وجاكيت جينز على علاقات"
+          },
+          "metin": {
+            "tr": "Örgü yanlı krem sneaker; kauçuk taban.",
+            "en": "Cream trainers with knit sides; rubber sole.",
+            "ar": "حذاء رياضي كريمي بجوانب محبوكة؛ نعل مطاطي."
+          }
+        },
+        {
+          "kat": "ofis",
+          "img": "/img/moda-kategori-1.webp",
+          "baslik": {
+            "tr": "Keten + etek · taba loafer",
+            "en": "Linen + skirt · tan loafers",
+            "ar": "كتان + تنورة · لوفر بني فاتح"
+          },
+          "alt": {
+            "tr": "Askıda keten gömlek ve pudra etek",
+            "en": "A linen shirt and a blush skirt on hangers",
+            "ar": "قميص كتان وتنورة وردية على علاقات"
+          },
+          "metin": {
+            "tr": "Yumuşak burunlu taba loafer; mantar iç taban.",
+            "en": "Soft-toe tan loafers; cork insole.",
+            "ar": "لوفر بني فاتح بمقدمة لينة؛ نعل داخلي من الفلين."
+          }
+        },
+        {
+          "kat": "davet",
+          "img": "/img/moda-urun-elbise.webp",
+          "baslik": {
+            "tr": "Gül kurusu elbise · bilekten bağlı babet",
+            "en": "Dusty rose dress · ankle-strap flats",
+            "ar": "فستان وردي داكن · باليرينا بحزام الكاحل"
+          },
+          "alt": {
+            "tr": "Açık zeminde gül kurusu kısa kollu elbise",
+            "en": "A short-sleeved dusty rose dress on a light background",
+            "ar": "فستان وردي داكن بأكمام قصيرة على خلفية فاتحة"
+          },
+          "metin": {
+            "tr": "Saten bağcıklı babet; 1 cm topuk.",
+            "en": "Flats with satin ties; 1 cm heel.",
+            "ar": "باليرينا بأربطة ساتان؛ كعب 1 سم."
+          }
+        },
+        {
+          "kat": "sehir",
+          "img": "/img/moda-urun-palto.webp",
+          "baslik": {
+            "tr": "Pudra palto · süet bot",
+            "en": "Blush coat · suede boots",
+            "ar": "معطف وردي · بوت شامواه"
+          },
+          "alt": {
+            "tr": "Açık zeminde pudra renkli kruvaze palto",
+            "en": "A blush double-breasted coat on a light background",
+            "ar": "معطف وردي مزدوج الصدر على خلفية فاتحة"
+          },
+          "metin": {
+            "tr": "Bileği kısa süet bot; tırtıklı taban.",
+            "en": "Short suede ankle boots; ribbed sole.",
+            "ar": "بوت شامواه قصير عند الكاحل؛ نعل مضلع."
+          }
+        },
+        {
+          "kat": "sehir",
+          "img": "/img/moda-urun-ceket.webp",
+          "baslik": {
+            "tr": "Pembe kot ceket · beyaz sneaker",
+            "en": "Pink denim jacket · white trainers",
+            "ar": "جاكيت جينز وردي · حذاء رياضي أبيض"
+          },
+          "alt": {
+            "tr": "Açık zeminde pembe kot ceket",
+            "en": "A pink denim jacket on a light background",
+            "ar": "جاكيت جينز وردي على خلفية فاتحة"
+          },
+          "metin": {
+            "tr": "Deri beyaz sneaker; yedek bağcık kutuda.",
+            "en": "White leather trainers; spare laces in the box.",
+            "ar": "حذاء رياضي أبيض من الجلد؛ رباط احتياطي في العلبة."
+          }
+        },
+        {
+          "kat": "ofis",
+          "img": "/img/moda-urun-gomlek.webp",
+          "baslik": {
+            "tr": "Krem gömlek · makosen",
+            "en": "Cream shirt · moccasins",
+            "ar": "قميص كريمي · موكاسان"
+          },
+          "alt": {
+            "tr": "Askıda dokulu krem gömlek",
+            "en": "A textured cream shirt on a hanger",
+            "ar": "قميص كريمي محبب على علاقة"
+          },
+          "metin": {
+            "tr": "El dikişli makosen; esnek taban.",
+            "en": "Hand-stitched moccasins; flexible sole.",
+            "ar": "موكاسان مخيط يدويًا؛ نعل مرن."
+          }
+        },
+        {
+          "kat": "davet",
+          "img": "/img/moda-urun-canta.webp",
+          "baslik": {
+            "tr": "Taba çanta · aynı tonda loafer",
+            "en": "Tan bag · loafers in the same tone",
+            "ar": "حقيبة بنية فاتحة · لوفر بالدرجة نفسها"
+          },
+          "alt": {
+            "tr": "Açık zeminde taba renkli deri omuz çantası",
+            "en": "A tan leather shoulder bag on a light background",
+            "ar": "حقيبة كتف جلدية بنية فاتحة على خلفية فاتحة"
+          },
+          "metin": {
+            "tr": "Çanta ve loafer aynı deri tonunda.",
+            "en": "Bag and loafers in the same leather tone.",
+            "ar": "الحقيبة واللوفر بدرجة الجلد نفسها."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "img": "görsel yolu (boşsa yer tutucu)",
+          "baslik": "dil sözlüğü (resim adı)",
+          "alt": "dil sözlüğü (boşsa başlık)",
+          "metin": "dil sözlüğü (kısa açıklama)",
+          "kat": "kategori kimliği (desing.cats id'si)",
+          "url": "iç/dış bağlantı",
+          "w": "görsel genişliği (px, oran için)",
+          "h": "görsel yüksekliği (px)",
+          "kucuk": "küçük görsel (varsa ızgarada bu)"
+        }
+      },
+      "id": "vv83g3",
+      "path": "galeri-deste",
+      "local": "body",
+      "index": 19
+    },
+    {
+      "name": "Zaman Hikâye — bölüt şeritli, kendiliğinden ilerleyen dönem kareleri",
+      "description": "Sosyal medya hikâyesi dili: dikey (4:5) tek kare görünür, üstte her dönem için bir bölüt şeridi süreyle dolar ve kare kendiliğinden ilerler; yanda yuvarlak hikâye halkaları (görsel/ikon, yıl, başlık — görülenler soluk halka) ile atlanır, altta önceki · duraklat · sonraki ve «2 / 4» konumu. Üzerine gelince, odakta ve ekran dışındayken durur; reduced-motion'da otomatik geçiş kapalı. JS yokken tüm kareler ızgarada. zaman-sekme-yil ve zaman-kurulus-surgu da tek dönem gösterir ama kullanıcı seçene dek durur; zaman-hikaye zamanlı otomatik ilerleyen (bölüt ilerleme şeritli) dikey kare oynatıcıdır, halka avatarlarla gezilir ve duraklatılır — vitrin/mağaza markalarının hikâye dili; film-seridi/ray yatay kaydırmadır. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "amp_stories",
+      "category": "timeline",
+      "subCategory": "stories",
+      "tags": [
+        "timeline",
+        "stories",
+        "autoplay",
+        "progress",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Hikâyemiz",
+          "en": "Our story",
+          "ar": "قصتنا"
+        },
+        "baslik": {
+          "tr": "Bir tezgâhtan bir mağazaya",
+          "en": "From one counter to one store",
+          "ar": "من طاولة واحدة إلى متجر"
+        },
+        "metin": {
+          "tr": "Kareler kendiliğinden ilerler; halkaya dokunup atlayın ya da durdurun. İçerik kurgusaldır; görseller temsilîdir.",
+          "en": "Frames move on by themselves; tap a ring to jump or pause. Content is fictional; images are representative.",
+          "ar": "تتقدم اللقطات تلقائيًا؛ المس دائرة للانتقال أو الإيقاف. المحتوى افتراضي والصور تمثيلية."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "etiket": "2019",
+          "ikon": "content_cut",
+          "img": "/img/moda-atolye.webp",
+          "baslik": {
+            "tr": "Bir tezgâh, bir kalıp",
+            "en": "One counter, one last",
+            "ar": "طاولة واحدة وقالب واحد"
+          },
+          "metin": {
+            "tr": "Üniversite Bulvarı’nda küçük bir tezgâhta ilk babet kalıbı çizildi.",
+            "en": "The first flat last was drawn at a small counter on Universite Boulevard.",
+            "ar": "رُسم أول قالب باليرينا على طاولة صغيرة في جادة الجامعة."
+          }
+        },
+        {
+          "etiket": "2021",
+          "ikon": "storefront",
+          "img": "/img/moda-hero-koleksiyon.webp",
+          "baslik": {
+            "tr": "Mağaza açıldı",
+            "en": "The store opened",
+            "ar": "افتتاح المتجر"
+          },
+          "metin": {
+            "tr": "Kıyafet askısı ayakkabı rafının yanına kondu; kombinle deneme başladı.",
+            "en": "A clothes rail went up beside the shoe shelf, and outfit fittings began.",
+            "ar": "وُضعت علّاقة ملابس بجانب رف الأحذية، وبدأت التجربة مع الإطلالة."
+          }
+        },
+        {
+          "etiket": "2023",
+          "ikon": "style",
+          "img": "/img/moda-kategori-3.webp",
+          "baslik": {
+            "tr": "Kombin destesi",
+            "en": "The outfit deck",
+            "ar": "مجموعة الإطلالات"
+          },
+          "metin": {
+            "tr": "Her sezon yedi kartlık deste: her kartta bir kombin, altında bir ayakkabı.",
+            "en": "A seven-card deck each season: one outfit per card and a shoe beneath it.",
+            "ar": "مجموعة من سبع بطاقات كل موسم: إطلالة في كل بطاقة وتحتها حذاء."
+          }
+        },
+        {
+          "etiket": "2025",
+          "ikon": "inventory_2",
+          "img": "/img/moda-paket.webp",
+          "baslik": {
+            "tr": "Plastiksiz kutu",
+            "en": "Plastic-free box",
+            "ar": "علبة بلا بلاستيك"
+          },
+          "metin": {
+            "tr": "Kraft kutu, kâğıt dolgu ve pamuk bağcık yedeği.",
+            "en": "A kraft box, paper filling and a spare cotton lace.",
+            "ar": "علبة كرافت وحشوة ورقية ورباط قطني احتياطي."
+          }
+        },
+        {
+          "etiket": "2026",
+          "ikon": "smartphone",
+          "img": "/img/moda-urun-sal.webp",
+          "baslik": {
+            "tr": "Numara kartı",
+            "en": "The size card",
+            "ar": "بطاقة المقاس"
+          },
+          "metin": {
+            "tr": "Numaranız ve kalıp notunuz kartta; uygulama kurgusaldır.",
+            "en": "Your size and last note on a card; the app is fictional.",
+            "ar": "مقاسك وملاحظة القالب على بطاقة؛ والتطبيق افتراضي."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "etiket": "yıl / tarih / dönem (dil sözlüğü ya da düz metin)",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı"
+        }
+      },
+      "id": "g7tj7r",
+      "path": "zaman-hikaye",
+      "local": "body",
+      "index": 20
+    }
+  ]
+}

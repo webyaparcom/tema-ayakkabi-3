@@ -1,0 +1,41 @@
+{
+  "id": "u5qeqype92",
+  "name": {
+    "tr": "Modeller",
+    "en": "Models",
+    "ar": "الموديلات"
+  },
+  "description": {
+    "tr": "Kombin destesi ve beş katmanlı taban kesiti.",
+    "en": "The outfit deck and the five-layer sole cross-section.",
+    "ar": "مجموعة الإطلالات ومقطع النعل ذي الطبقات الخمس."
+  },
+  "keyword": {
+    "tr": "sneaker, loafer, babet, bot",
+    "en": "trainers, loafers, flats, boots",
+    "ar": "حذاء رياضي، لوفر، باليرينا، بوت"
+  },
+  "path": "hizmetler",
+  "icon": "style",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "vv83g3",
+      "nfavaa",
+      "evs262"
+    ],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Modeller",
+    "en": "Models",
+    "ar": "الموديلات"
+  },
+  "date": "2026-11-16T20:21:14.375Z",
+  "update": "2026-11-16T20:21:14.380Z"
+}

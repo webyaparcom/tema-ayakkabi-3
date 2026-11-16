@@ -1,0 +1,39 @@
+{
+  "id": "655ag71saj",
+  "name": {
+    "tr": "Numara sor",
+    "en": "Ask a size",
+    "ar": "اسأل"
+  },
+  "description": {
+    "tr": "WhatsApp ya da e-postayla numara sorusu (demo form).",
+    "en": "Ask about a size on WhatsApp or by e-mail (demo form).",
+    "ar": "اسأل عن المقاس عبر واتساب أو البريد (نموذج تجريبي)."
+  },
+  "keyword": {
+    "tr": "numara sor",
+    "en": "ask a size",
+    "ar": "اسأل عن مقاس"
+  },
+  "path": "teklif-al",
+  "icon": "straighten",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "cz4327"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Numara sor",
+    "en": "Ask a size",
+    "ar": "اسأل"
+  },
+  "date": "2026-11-16T20:21:14.394Z",
+  "update": "2026-11-16T20:21:14.398Z"
+}
