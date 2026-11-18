@@ -4,12 +4,16 @@
   "description": {
     "tr": "Adımlık: Gaziantep’te şehir ayakkabısı mağazası; sneaker, loafer, babet ve bot. Kombin destesi, taban katmanları ve numara kartı. Demo site; içerik kurgusaldır.",
     "en": "Adimlik: a city-shoe store in Gaziantep with trainers, loafers, flats and boots. An outfit deck, sole layers and a size card. Demo site; content is fictional.",
-    "ar": "أديملك: متجر أحذية للمدينة في غازي عنتاب؛ أحذية رياضية ولوفر وباليرينا وبوت. مجموعة إطلالات وطبقات النعل وبطاقة المقاس. موقع تجريبي؛ المحتوى افتراضي."
+    "ar": "أديملك: متجر أحذية للمدينة في غازي عنتاب؛ أحذية رياضية ولوفر وباليرينا وبوت. مجموعة إطلالات وطبقات النعل وبطاقة المقاس. موقع تجريبي؛ المحتوى افتراضي.",
+    "de": "Adımlık: Stadtschuhgeschäft in Gaziantep; Sneaker, Loafer, Ballerinas und Stiefel. Outfit-Kartenstapel, Sohlenschichten und Größenkarte. Demo-Website; Inhalte sind fiktiv.",
+    "ru": "Adımlık: магазин городской обуви в Газиантепе; кроссовки, лоферы, балетки и ботинки. Колода образов, слои подошвы и карточка размеров. Демо-сайт; содержание условное."
   },
   "keyword": {
     "tr": "şehir ayakkabısı, sneaker, loafer, babet, bot, ayakkabı numarası, Gaziantep",
     "en": "city shoes, trainers, loafers, flats, boots, shoe size, Gaziantep",
-    "ar": "أحذية المدينة، أحذية رياضية، لوفر، باليرينا، بوت، مقاس الحذاء، غازي عنتاب"
+    "ar": "أحذية المدينة، أحذية رياضية، لوفر، باليرينا، بوت، مقاس الحذاء، غازي عنتاب",
+    "de": "Stadtschuhe, Sneaker, Loafer, Ballerinas, Stiefel, Schuhgröße, Gaziantep",
+    "ru": "городская обувь, кроссовки, лоферы, балетки, ботинки, размер обуви, Газиантеп"
   },
   "category": "Kurumsal",
   "name": "Adımlık",
@@ -18,15 +22,27 @@
     "tr": true,
     "en": true,
     "ar": true,
-    "de": false,
-    "ru": false,
+    "de": true,
+    "ru": true,
     "es": false,
     "fr": false,
     "it": false,
     "ja": false,
     "zh": false,
     "ko": false,
-    "pt": false
+    "pt": false,
+    "fa": false,
+    "he": false,
+    "ur": false,
+    "nl": false,
+    "pl": false,
+    "uk": false,
+    "az": false,
+    "ka": false,
+    "el": false,
+    "bg": false,
+    "ro": false,
+    "hi": false
   },
   "logo": "logo.png",
   "multi": false,

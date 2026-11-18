@@ -3,17 +3,23 @@
   "name": {
     "tr": "Sorular",
     "en": "FAQ",
-    "ar": "الأسئلة"
+    "ar": "الأسئلة",
+    "de": "FAQ",
+    "ru": "FAQ"
   },
   "description": {
     "tr": "Numara değişimi, iç taban, paket.",
     "en": "Size exchange, insoles, packaging.",
-    "ar": "استبدال المقاس والنعل الداخلي والتغليف."
+    "ar": "استبدال المقاس والنعل الداخلي والتغليف.",
+    "de": "Größenwechsel, Einlegesohle, Paket.",
+    "ru": "Смена размера, стелька, посылка."
   },
   "keyword": {
     "tr": "numara değişimi, sss",
     "en": "size exchange, faq",
-    "ar": "استبدال المقاس، أسئلة"
+    "ar": "استبدال المقاس، أسئلة",
+    "de": "Nummernwechsel, FAQ",
+    "ru": "смена номера, ЧаВо"
   },
   "path": "sorular",
   "icon": "help",
@@ -33,7 +39,9 @@
   "title": {
     "tr": "Sorular",
     "en": "FAQ",
-    "ar": "الأسئلة"
+    "ar": "الأسئلة",
+    "de": "FAQ",
+    "ru": "FAQ"
   },
   "date": "2026-11-16T20:21:14.386Z",
   "update": "2026-11-16T20:21:14.391Z"

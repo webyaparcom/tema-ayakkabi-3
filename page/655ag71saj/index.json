@@ -3,17 +3,23 @@
   "name": {
     "tr": "Numara sor",
     "en": "Ask a size",
-    "ar": "اسأل"
+    "ar": "اسأل",
+    "de": "Größe fragen",
+    "ru": "Спросить размер"
   },
   "description": {
     "tr": "WhatsApp ya da e-postayla numara sorusu (demo form).",
     "en": "Ask about a size on WhatsApp or by e-mail (demo form).",
-    "ar": "اسأل عن المقاس عبر واتساب أو البريد (نموذج تجريبي)."
+    "ar": "اسأل عن المقاس عبر واتساب أو البريد (نموذج تجريبي).",
+    "de": "Nummernanfrage per WhatsApp oder E-Mail (Demo-Formular).",
+    "ru": "Запрос номера через WhatsApp или электронную почту (демо-форма)."
   },
   "keyword": {
     "tr": "numara sor",
     "en": "ask a size",
-    "ar": "اسأل عن مقاس"
+    "ar": "اسأل عن مقاس",
+    "de": "Größe fragen",
+    "ru": "спросить размер"
   },
   "path": "teklif-al",
   "icon": "straighten",
@@ -32,7 +38,9 @@
   "title": {
     "tr": "Numara sor",
     "en": "Ask a size",
-    "ar": "اسأل"
+    "ar": "اسأل",
+    "de": "Größe fragen",
+    "ru": "Спросить размер"
   },
   "date": "2026-11-16T20:21:14.394Z",
   "update": "2026-11-16T20:21:14.398Z"

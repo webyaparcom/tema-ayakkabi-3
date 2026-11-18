@@ -5,12 +5,16 @@
       "name": {
         "tr": "Modeller",
         "en": "Models",
-        "ar": "الموديلات"
+        "ar": "الموديلات",
+        "de": "Modelle",
+        "ru": "Модели"
       },
       "description": {
         "tr": "Kombin destesi ve beş katmanlı taban kesiti.",
         "en": "The outfit deck and the five-layer sole cross-section.",
-        "ar": "مجموعة الإطلالات ومقطع النعل ذي الطبقات الخمس."
+        "ar": "مجموعة الإطلالات ومقطع النعل ذي الطبقات الخمس.",
+        "de": "Das Outfit-Deck und der Querschnitt der fünfschichtigen Sohle.",
+        "ru": "Набор образов и разрез пятислойной подошвы."
       },
       "path": "hizmetler",
       "icon": "style",
@@ -31,7 +35,9 @@
       "name": {
         "tr": "Hikâye",
         "en": "Story",
-        "ar": "القصة"
+        "ar": "القصة",
+        "de": "Geschichte",
+        "ru": "История"
       },
       "status": "play",
       "id": "hakkimizda",
@@ -52,7 +58,9 @@
       "description": {
         "tr": "Adımlık’ın hikâyesi ve konuk yorumları (kurgusal).",
         "en": "The Adimlik story and guest reviews (fictional).",
-        "ar": "قصة أديملك وآراء الزبائن (افتراضية)."
+        "ar": "قصة أديملك وآراء الزبائن (افتراضية).",
+        "de": "Die Geschichte von Adimlik und Gästebewertungen (fiktiv).",
+        "ru": "История Adimlik и отзывы гостей (вымышленные)."
       }
     },
     {
@@ -60,12 +68,16 @@
       "name": {
         "tr": "Sorular",
         "en": "FAQ",
-        "ar": "الأسئلة"
+        "ar": "الأسئلة",
+        "de": "FAQ",
+        "ru": "FAQ"
       },
       "description": {
         "tr": "Numara değişimi, iç taban, paket.",
         "en": "Size exchange, insoles, packaging.",
-        "ar": "استبدال المقاس والنعل الداخلي والتغليف."
+        "ar": "استبدال المقاس والنعل الداخلي والتغليف.",
+        "de": "Größenwechsel, Einlegesohle, Paket.",
+        "ru": "Смена размера, стелька, посылка."
       },
       "path": "sorular",
       "icon": "help",
@@ -86,12 +98,16 @@
       "name": {
         "tr": "Numara sor",
         "en": "Ask a size",
-        "ar": "اسأل"
+        "ar": "اسأل",
+        "de": "Größe fragen",
+        "ru": "Спросить размер"
       },
       "description": {
         "tr": "WhatsApp ya da e-postayla numara sorusu (demo form).",
         "en": "Ask about a size on WhatsApp or by e-mail (demo form).",
-        "ar": "اسأل عن المقاس عبر واتساب أو البريد (نموذج تجريبي)."
+        "ar": "اسأل عن المقاس عبر واتساب أو البريد (نموذج تجريبي).",
+        "de": "Nummernanfrage per WhatsApp oder E-Mail (Demo-Formular).",
+        "ru": "Запрос номера через WhatsApp или электронную почту (демо-форма)."
       },
       "path": "teklif-al",
       "icon": "straighten",
@@ -110,7 +126,9 @@
       "name": {
         "tr": "Konum",
         "en": "Location",
-        "ar": "الموقع"
+        "ar": "الموقع",
+        "de": "Standort",
+        "ru": "Местоположение"
       },
       "status": "play",
       "id": "iletisim",
@@ -131,7 +149,9 @@
       "description": {
         "tr": "Mağaza adresi, saatler ve harita.",
         "en": "Store address, hours and map.",
-        "ar": "عنوان المتجر والساعات والخريطة."
+        "ar": "عنوان المتجر والساعات والخريطة.",
+        "de": "Store-Adresse, Öffnungszeiten und Karte.",
+        "ru": "Адрес магазина, часы работы и карта."
       }
     }
   ],

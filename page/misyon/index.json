@@ -3,17 +3,23 @@
   "name": {
     "tr": "Misyon",
     "en": "Mission",
-    "ar": "المهمة"
+    "ar": "المهمة",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "description": {
     "tr": "Misyonumuz",
     "en": "Our mission",
-    "ar": "مهمتنا"
+    "ar": "مهمتنا",
+    "de": "Unsere Mission",
+    "ru": "Наша миссия"
   },
   "keyword": {
     "tr": "Misyon",
     "en": "mission, our mission, corporate responsibility",
-    "ar": "الرسالة, رسالتنا, المسؤولية المؤسسية"
+    "ar": "الرسالة, رسالتنا, المسؤولية المؤسسية",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "path": "misyon",
   "icon": "flag",
@@ -29,12 +35,16 @@
   "text": {
     "tr": "<h2>Misyonumuz</h2>\n<p>Şehirde bütün gün yürüyen herkese, kombinine uyan ve numarası doğru ayakkabıyı bulmak.</p>",
     "en": "<h2>Our mission</h2>\n<p>To find everyone who walks the city all day a shoe that suits their outfit and fits the right size.</p>",
-    "ar": "<h2>مهمتنا</h2>\n<p>أن نجد لكل من يمشي في المدينة طوال اليوم حذاءً يناسب إطلالته ومقاسه.</p>"
+    "ar": "<h2>مهمتنا</h2>\n<p>أن نجد لكل من يمشي في المدينة طوال اليوم حذاءً يناسب إطلالته ومقاسه.</p>",
+    "de": "<h2>Unsere Mission</h2>\n<p>Allen, die in der Stadt den ganzen Tag unterwegs sind, den Schuh zu finden, der zu ihrem Outfit passt und die richtige Größe hat.</p>",
+    "ru": "<h2>Наша миссия</h2>\n<p>Помочь каждому, кто целый день ходит по городу, найти обувь, которая подходит к образу и имеет правильный размер.</p>"
   },
   "title": {
     "tr": "Misyon",
     "en": "Mission",
-    "ar": "المهمة"
+    "ar": "المهمة",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "date": "2026-11-16T20:21:14.219Z",
   "update": "2026-11-16T20:21:14.411Z",
