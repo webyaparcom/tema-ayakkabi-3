@@ -2,7 +2,9 @@
   "name": {
     "tr": "Hikâye",
     "en": "Story",
-    "ar": "القصة"
+    "ar": "القصة",
+    "de": "Geschichte",
+    "ru": "История"
   },
   "status": "play",
   "category": "",
@@ -23,7 +25,9 @@
   "description": {
     "tr": "Adımlık’ın hikâyesi ve konuk yorumları (kurgusal).",
     "en": "The Adimlik story and guest reviews (fictional).",
-    "ar": "قصة أديملك وآراء الزبائن (افتراضية)."
+    "ar": "قصة أديملك وآراء الزبائن (افتراضية).",
+    "de": "Die Geschichte von Adimlik und Gästebewertungen (fiktiv).",
+    "ru": "История Adimlik и отзывы гостей (вымышленные)."
   },
   "spot": {
     "tr": "",
@@ -34,12 +38,16 @@
   "title": {
     "tr": "Hikâye",
     "en": "Story",
-    "ar": "القصة"
+    "ar": "القصة",
+    "de": "Geschichte",
+    "ru": "История"
   },
   "keyword": {
     "tr": "hikâye, yorum",
     "en": "story, reviews",
-    "ar": "قصة، آراء"
+    "ar": "قصة، آراء",
+    "de": "Geschichte, Kommentar",
+    "ru": "история, комментарий"
   },
   "text": {},
   "update": "2026-11-16T20:21:14.385Z",

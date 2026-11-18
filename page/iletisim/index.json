@@ -2,7 +2,9 @@
   "name": {
     "tr": "Konum",
     "en": "Location",
-    "ar": "الموقع"
+    "ar": "الموقع",
+    "de": "Standort",
+    "ru": "Местоположение"
   },
   "status": "play",
   "category": "655ag71saj",
@@ -23,7 +25,9 @@
   "description": {
     "tr": "Mağaza adresi, saatler ve harita.",
     "en": "Store address, hours and map.",
-    "ar": "عنوان المتجر والساعات والخريطة."
+    "ar": "عنوان المتجر والساعات والخريطة.",
+    "de": "Store-Adresse, Öffnungszeiten und Karte.",
+    "ru": "Адрес магазина, часы работы и карта."
   },
   "spot": {
     "tr": "",
@@ -34,12 +38,16 @@
   "title": {
     "tr": "Konum",
     "en": "Location",
-    "ar": "الموقع"
+    "ar": "الموقع",
+    "de": "Standort",
+    "ru": "Местоположение"
   },
   "keyword": {
     "tr": "iletişim",
     "en": "contact",
-    "ar": "اتصال"
+    "ar": "اتصال",
+    "de": "Kontakt",
+    "ru": "контакты"
   },
   "text": {},
   "update": "2026-11-16T20:21:14.404Z",

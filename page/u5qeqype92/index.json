@@ -3,17 +3,23 @@
   "name": {
     "tr": "Modeller",
     "en": "Models",
-    "ar": "الموديلات"
+    "ar": "الموديلات",
+    "de": "Modelle",
+    "ru": "Модели"
   },
   "description": {
     "tr": "Kombin destesi ve beş katmanlı taban kesiti.",
     "en": "The outfit deck and the five-layer sole cross-section.",
-    "ar": "مجموعة الإطلالات ومقطع النعل ذي الطبقات الخمس."
+    "ar": "مجموعة الإطلالات ومقطع النعل ذي الطبقات الخمس.",
+    "de": "Das Outfit-Deck und der Querschnitt der fünfschichtigen Sohle.",
+    "ru": "Набор образов и разрез пятислойной подошвы."
   },
   "keyword": {
     "tr": "sneaker, loafer, babet, bot",
     "en": "trainers, loafers, flats, boots",
-    "ar": "حذاء رياضي، لوفر، باليرينا، بوت"
+    "ar": "حذاء رياضي، لوفر، باليرينا، بوت",
+    "de": "Sneaker, Loafer, Ballerina, Stiefel",
+    "ru": "кроссовки, лоферы, балетки, ботинки"
   },
   "path": "hizmetler",
   "icon": "style",
@@ -34,7 +40,9 @@
   "title": {
     "tr": "Modeller",
     "en": "Models",
-    "ar": "الموديلات"
+    "ar": "الموديلات",
+    "de": "Modelle",
+    "ru": "Модели"
   },
   "date": "2026-11-16T20:21:14.375Z",
   "update": "2026-11-16T20:21:14.380Z"

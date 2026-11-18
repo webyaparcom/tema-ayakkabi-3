@@ -14,28 +14,38 @@
         "ariaLabel": {
           "tr": "Demo site uyarısı",
           "en": "Demo site notice",
-          "ar": "تنبيه الموقع التجريبي"
+          "ar": "تنبيه الموقع التجريبي",
+          "de": "Hinweis zur Demo-Website",
+          "ru": "Предупреждение о демонстрационном сайте"
         },
         "text": {
           "tr": "Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz",
           "en": "This is a demo site — the content is fictional and no payment is taken",
-          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات"
+          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات",
+          "de": "Dies ist eine Demo-Website — die Inhalte sind fiktiv, es wird keine Zahlung entgegengenommen",
+          "ru": "Это демо-сайт — контент вымышленный, оплата не принимается"
         },
         "ctaText": {
           "tr": "Bu temayı iste",
           "en": "Get this theme",
-          "ar": "اطلب هذا القالب"
+          "ar": "اطلب هذا القالب",
+          "de": "Dieses Thema anfordern",
+          "ru": "Заказать эту тему"
         },
         "newTabText": {
           "tr": "(yeni sekmede açılır)",
           "en": "(opens in a new tab)",
-          "ar": "(يفتح في علامة تبويب جديدة)"
+          "ar": "(يفتح في علامة تبويب جديدة)",
+          "de": "(öffnet in einem neuen Tab)",
+          "ru": "(открывается в новой вкладке)"
         },
         "girisHref": "",
         "girisText": {
           "tr": "Üye Girişi",
           "en": "Login",
-          "ar": "تسجيل الدخول"
+          "ar": "تسجيل الدخول",
+          "de": "Mitglieder-Login",
+          "ru": "Вход для участников"
         },
         "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
       },
@@ -78,28 +88,38 @@
         "badge": {
           "tr": "Emlak",
           "en": "Real estate",
-          "ar": "عقارات"
+          "ar": "عقارات",
+          "de": "Immobilien",
+          "ru": "Недвижимость"
         },
         "title": {
           "tr": "Hayalinizdeki yeri birlikte bulalım",
           "en": "Let's find your dream home together",
-          "ar": "لنجد معًا المكان الذي تحلم به"
+          "ar": "لنجد معًا المكان الذي تحلم به",
+          "de": "Finden wir gemeinsam Ihren Traumort",
+          "ru": "Давайте вместе найдём место вашей мечты"
         },
         "description": {
           "tr": "Satılık ve kiralık seçkin portföy, şeffaf süreç, her ilanda yetki belgesi numarası.",
           "en": "A curated sale and rental portfolio, a transparent process, a permit number on every listing.",
-          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان."
+          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان.",
+          "de": "Ausgewählte Immobilien zum Kauf und zur Miete, transparenter Ablauf, bei jedem Inserat die Nummer der Vollmacht.",
+          "ru": "Избранный портфель недвижимости на продажу и в аренду, прозрачный процесс, номер разрешительного документа в каждом объявлении."
         },
         "btn1Text": {
           "tr": "İlanları gör",
           "en": "Browse listings",
-          "ar": "تصفح الإعلانات"
+          "ar": "تصفح الإعلانات",
+          "de": "Anzeigen durchsuchen",
+          "ru": "Просмотреть объявления"
         },
         "btn1Url": "ilanlar",
         "btn2Text": {
           "tr": "Değerleme",
           "en": "Valuation",
-          "ar": "التقييم"
+          "ar": "التقييم",
+          "de": "Bewertung",
+          "ru": "Оценка"
         },
         "btn2Url": "iletisim"
       },
@@ -129,127 +149,177 @@
         "title": {
           "tr": "Emlak İlanları",
           "en": "Property Listings",
-          "ar": "إعلانات العقارات"
+          "ar": "إعلانات العقارات",
+          "de": "Immobilienangebote",
+          "ru": "Объявления о недвижимости"
         },
         "subtitle": {
           "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
           "en": "Filter, sort and compare properties for sale and for rent.",
-          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها.",
+          "de": "Objekte zum Kauf und zur Miete filtern, sortieren und vergleichen.",
+          "ru": "Фильтруйте, сортируйте и сравнивайте объекты на продажу и в аренду."
         },
         "searchLabel": {
           "tr": "İlan ara",
           "en": "Search listings",
-          "ar": "ابحث في الإعلانات"
+          "ar": "ابحث في الإعلانات",
+          "de": "Inserate suchen",
+          "ru": "Искать объявления"
         },
         "searchPlaceholder": {
           "tr": "Semt veya ilan başlığı…",
           "en": "District or listing title…",
-          "ar": "الحي أو عنوان الإعلان…"
+          "ar": "الحي أو عنوان الإعلان…",
+          "de": "Stadtteil oder Anzeigentitel…",
+          "ru": "Район или заголовок объявления…"
         },
         "dealGroupLabel": {
           "tr": "İşlem türü",
           "en": "Deal type",
-          "ar": "نوع الصفقة"
+          "ar": "نوع الصفقة",
+          "de": "Transaktionstyp",
+          "ru": "Тип сделки"
         },
         "dealAll": {
           "tr": "Tümü",
           "en": "All",
-          "ar": "الكل"
+          "ar": "الكل",
+          "de": "Alle",
+          "ru": "Все"
         },
         "dealSale": {
           "tr": "Satılık",
           "en": "For sale",
-          "ar": "للبيع"
+          "ar": "للبيع",
+          "de": "Zu verkaufen",
+          "ru": "Продам"
         },
         "dealRent": {
           "tr": "Kiralık",
           "en": "For rent",
-          "ar": "للإيجار"
+          "ar": "للإيجار",
+          "de": "Zu vermieten",
+          "ru": "Аренда"
         },
         "filtersTitle": {
           "tr": "Filtreler",
           "en": "Filters",
-          "ar": "التصفية"
+          "ar": "التصفية",
+          "de": "Filter",
+          "ru": "Фильтры"
         },
         "typeTitle": {
           "tr": "Emlak türü",
           "en": "Property type",
-          "ar": "نوع العقار"
+          "ar": "نوع العقار",
+          "de": "Eigentumsart",
+          "ru": "Тип недвижимости"
         },
         "roomsTitle": {
           "tr": "Oda sayısı",
           "en": "Rooms",
-          "ar": "عدد الغرف"
+          "ar": "عدد الغرف",
+          "de": "Zimmerzahl",
+          "ru": "Количество комнат"
         },
         "m2Title": {
           "tr": "Alan (m²)",
           "en": "Area (m²)",
-          "ar": "المساحة (م²)"
+          "ar": "المساحة (م²)",
+          "de": "Fläche (m²)",
+          "ru": "Площадь (м²)"
         },
         "priceTitle": {
           "tr": "Fiyat",
           "en": "Price",
-          "ar": "السعر"
+          "ar": "السعر",
+          "de": "Preis",
+          "ru": "Цена"
         },
         "districtTitle": {
           "tr": "Semt",
           "en": "District",
-          "ar": "الحي"
+          "ar": "الحي",
+          "de": "Stadtviertel",
+          "ru": "Район"
         },
         "districtAll": {
           "tr": "Tüm semtler",
           "en": "All districts",
-          "ar": "كل الأحياء"
+          "ar": "كل الأحياء",
+          "de": "Alle Stadtteile",
+          "ru": "Все районы"
         },
         "minLabel": {
           "tr": "En az",
           "en": "Min",
-          "ar": "الحد الأدنى"
+          "ar": "الحد الأدنى",
+          "de": "Mindestens",
+          "ru": "Минимум"
         },
         "maxLabel": {
           "tr": "En çok",
           "en": "Max",
-          "ar": "الحد الأقصى"
+          "ar": "الحد الأقصى",
+          "de": "Max",
+          "ru": "Макс"
         },
         "m2Unit": {
           "tr": "m²",
           "en": "m²",
-          "ar": "م²"
+          "ar": "م²",
+          "de": "m²",
+          "ru": "m²"
         },
         "sortLabel": {
           "tr": "Sırala",
           "en": "Sort by",
-          "ar": "ترتيب حسب"
+          "ar": "ترتيب حسب",
+          "de": "Sortieren",
+          "ru": "Сортировать"
         },
         "sortDate": {
           "tr": "En yeni",
           "en": "Newest",
-          "ar": "الأحدث"
+          "ar": "الأحدث",
+          "de": "Neueste",
+          "ru": "Самые новые"
         },
         "sortPrice": {
           "tr": "Fiyat: düşükten yükseğe",
           "en": "Price: low to high",
-          "ar": "السعر: من الأقل إلى الأعلى"
+          "ar": "السعر: من الأقل إلى الأعلى",
+          "de": "Preis: aufsteigend",
+          "ru": "Цена: по возрастанию"
         },
         "sortPriceDesc": {
           "tr": "Fiyat: yüksekten düşüğe",
           "en": "Price: high to low",
-          "ar": "السعر: من الأعلى إلى الأقل"
+          "ar": "السعر: من الأعلى إلى الأقل",
+          "de": "Preis: absteigend",
+          "ru": "Цена: по убыванию"
         },
         "sortM2": {
           "tr": "Alan: büyükten küçüğe",
           "en": "Area: large to small",
-          "ar": "المساحة: من الأكبر إلى الأصغر"
+          "ar": "المساحة: من الأكبر إلى الأصغر",
+          "de": "Fläche: von groß nach klein",
+          "ru": "Площадь: от большой к малой"
         },
         "sortM2Asc": {
           "tr": "Alan: küçükten büyüğe",
           "en": "Area: small to large",
-          "ar": "المساحة: من الأصغر إلى الأكبر"
+          "ar": "المساحة: من الأصغر إلى الأكبر",
+          "de": "Fläche: von klein nach groß",
+          "ru": "Площадь: от меньшей к большей"
         },
         "resetFilters": {
           "tr": "Filtreleri temizle",
           "en": "Clear filters",
-          "ar": "مسح عوامل التصفية"
+          "ar": "مسح عوامل التصفية",
+          "de": "Filter zurücksetzen",
+          "ru": "Сбросить фильтры"
         },
         "resultCount": {
           "tr": {
@@ -289,62 +359,86 @@
         "noResultTitle": {
           "tr": "Sonuç bulunamadı",
           "en": "No results found",
-          "ar": "لم يتم العثور على نتائج"
+          "ar": "لم يتم العثور على نتائج",
+          "de": "Keine Ergebnisse gefunden",
+          "ru": "Ничего не найдено"
         },
         "noResultText": {
           "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
           "en": "Try loosening or clearing your filters.",
-          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها.",
+          "de": "Versuchen Sie, die Filter zu lockern oder zurückzusetzen.",
+          "ru": "Попробуйте ослабить или сбросить фильтры."
         },
         "pagesLabel": {
           "tr": "Sayfalama",
           "en": "Pagination",
-          "ar": "التنقل بين الصفحات"
+          "ar": "التنقل بين الصفحات",
+          "de": "Seitennavigation",
+          "ru": "Постраничная навигация"
         },
         "prevPage": {
           "tr": "Önceki sayfa",
           "en": "Previous page",
-          "ar": "الصفحة السابقة"
+          "ar": "الصفحة السابقة",
+          "de": "Vorherige Seite",
+          "ru": "Предыдущая страница"
         },
         "nextPage": {
           "tr": "Sonraki sayfa",
           "en": "Next page",
-          "ar": "الصفحة التالية"
+          "ar": "الصفحة التالية",
+          "de": "Nächste Seite",
+          "ru": "Следующая страница"
         },
         "pageN": {
           "tr": "Sayfa {n}",
           "en": "Page {n}",
-          "ar": "الصفحة {n}"
+          "ar": "الصفحة {n}",
+          "de": "Seite {n}",
+          "ru": "Страница {n}"
         },
         "permitLabel": {
           "tr": "Yetki belgesi no",
           "en": "Authorization certificate no.",
-          "ar": "رقم شهادة التفويض"
+          "ar": "رقم شهادة التفويض",
+          "de": "Zulassungsnummer",
+          "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
           "tr": "Yetki belgesi no: örnek ilan (DEMO)",
           "en": "Authorization no.: sample listing (DEMO)",
-          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
+          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
           "tr": "/ ay",
           "en": "/ month",
-          "ar": "/ شهريًا"
+          "ar": "/ شهريًا",
+          "de": "/ month",
+          "ru": "/ month"
         },
         "details": {
           "tr": "İlan detayı",
           "en": "View listing",
-          "ar": "تفاصيل الإعلان"
+          "ar": "تفاصيل الإعلان",
+          "de": "Anzeigedetails",
+          "ru": "Детали объявления"
         },
         "dateLabel": {
           "tr": "İlan tarihi",
           "en": "Listed on",
-          "ar": "تاريخ الإعلان"
+          "ar": "تاريخ الإعلان",
+          "de": "Einschaltungsdatum",
+          "ru": "Дата размещения"
         },
         "demoNote": {
           "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
           "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
-          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
         }
       },
       "version": "1.0.0",
@@ -361,27 +455,37 @@
           "daire": {
             "tr": "Daire",
             "en": "Apartment",
-            "ar": "شقة"
+            "ar": "شقة",
+            "de": "Wohnung",
+            "ru": "Квартира"
           },
           "villa": {
             "tr": "Villa",
             "en": "Villa",
-            "ar": "فيلا"
+            "ar": "فيلا",
+            "de": "Villa",
+            "ru": "Villa"
           },
           "rezidans": {
             "tr": "Rezidans",
             "en": "Residence",
-            "ar": "مجمّع سكني"
+            "ar": "مجمّع سكني",
+            "de": "Residenz",
+            "ru": "Резиденция"
           },
           "arsa": {
             "tr": "Arsa",
             "en": "Land",
-            "ar": "أرض"
+            "ar": "أرض",
+            "de": "Grundstück",
+            "ru": "Участок"
           },
           "isyeri": {
             "tr": "İşyeri",
             "en": "Commercial",
-            "ar": "محل تجاري"
+            "ar": "محل تجاري",
+            "de": "Arbeitsplatz",
+            "ru": "Место работы"
           }
         },
         "listings": [
@@ -390,7 +494,9 @@
             "title": {
               "tr": "Deniz manzaralı 3+1 daire",
               "en": "3+1 apartment with sea view",
-              "ar": "شقة 3+1 بإطلالة بحرية"
+              "ar": "شقة 3+1 بإطلالة بحرية",
+              "de": "3+1-Wohnung mit Meerblick",
+              "ru": "Квартира 3+1 с видом на море"
             },
             "deal": "sale",
             "type": "daire",
@@ -401,12 +507,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Kadıköy",
               "en": "Kadikoy",
-              "ar": "قاضي كوي"
+              "ar": "قاضي كوي",
+              "de": "Kadıköy",
+              "ru": "Кадыкёй"
             },
             "img": [],
             "permitNo": "DEMO-34-0001",
@@ -415,7 +525,9 @@
             "badge": {
               "tr": "Yeni",
               "en": "New",
-              "ar": "جديد"
+              "ar": "جديد",
+              "de": "Neu",
+              "ru": "Новинка"
             }
           },
           {
@@ -423,7 +535,9 @@
             "title": {
               "tr": "Bahçe katı 2+1 kiralık daire",
               "en": "2+1 garden-floor apartment for rent",
-              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار",
+              "de": "2+1-Mietwohnung im Gartengeschoss",
+              "ru": "Квартира 2+1 в аренду на садовом этаже"
             },
             "deal": "rent",
             "type": "daire",
@@ -434,12 +548,16 @@
             "city": {
               "tr": "Ankara",
               "en": "Ankara",
-              "ar": "أنقرة"
+              "ar": "أنقرة",
+              "de": "Ankara",
+              "ru": "Ankara"
             },
             "district": {
               "tr": "Çankaya",
               "en": "Cankaya",
-              "ar": "تشانكايا"
+              "ar": "تشانكايا",
+              "de": "Çankaya",
+              "ru": "Чанкая"
             },
             "img": [],
             "permitNo": "DEMO-06-0002",
@@ -451,7 +569,9 @@
             "title": {
               "tr": "Havuzlu müstakil villa",
               "en": "Detached villa with pool",
-              "ar": "فيلا مستقلة مع مسبح"
+              "ar": "فيلا مستقلة مع مسبح",
+              "de": "Freistehende Villa mit Pool",
+              "ru": "Отдельно стоящая вилла с бассейном"
             },
             "deal": "sale",
             "type": "villa",
@@ -462,12 +582,16 @@
             "city": {
               "tr": "Muğla",
               "en": "Mugla",
-              "ar": "موغلا"
+              "ar": "موغلا",
+              "de": "Muğla",
+              "ru": "Мугла"
             },
             "district": {
               "tr": "Bodrum",
               "en": "Bodrum",
-              "ar": "بودروم"
+              "ar": "بودروم",
+              "de": "Bodrum",
+              "ru": "Bodrum"
             },
             "img": [],
             "permitNo": "DEMO-48-0003",
@@ -479,7 +603,9 @@
             "title": {
               "tr": "Eşyalı 1+1 kiralık daire",
               "en": "Furnished 1+1 apartment for rent",
-              "ar": "شقة 1+1 مفروشة للإيجار"
+              "ar": "شقة 1+1 مفروشة للإيجار",
+              "de": "Möblierte 1+1-Wohnung zur Miete",
+              "ru": "Меблированная квартира 1+1 в аренду"
             },
             "deal": "rent",
             "type": "daire",
@@ -490,12 +616,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Karşıyaka",
               "en": "Karsiyaka",
-              "ar": "قارشيياكا"
+              "ar": "قارشيياكا",
+              "de": "Karşıyaka",
+              "ru": "Каршияка"
             },
             "img": [],
             "permitNo": "DEMO-35-0004",
@@ -507,7 +637,9 @@
             "title": {
               "tr": "İmarlı satılık arsa",
               "en": "Zoned plot for sale",
-              "ar": "أرض مخططة للبيع"
+              "ar": "أرض مخططة للبيع",
+              "de": "Baugrundstück mit Bebauungsplan zu verkaufen",
+              "ru": "Участок под застройку на продажу"
             },
             "deal": "sale",
             "type": "arsa",
@@ -518,12 +650,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Urla",
               "en": "Urla",
-              "ar": "أورلا"
+              "ar": "أورلا",
+              "de": "Urla",
+              "ru": "Urla"
             },
             "img": [],
             "permitNo": "DEMO-35-0005",
@@ -535,7 +671,9 @@
             "title": {
               "tr": "Cadde üstü kiralık dükkân",
               "en": "Street-front shop for rent",
-              "ar": "محل على الشارع الرئيسي للإيجار"
+              "ar": "محل على الشارع الرئيسي للإيجار",
+              "de": "Ladenlokal an der Hauptstraße zu vermieten",
+              "ru": "Магазин на главной улице в аренду"
             },
             "deal": "rent",
             "type": "isyeri",
@@ -546,12 +684,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Şişli",
               "en": "Sisli",
-              "ar": "شيشلي"
+              "ar": "شيشلي",
+              "de": "Şişli",
+              "ru": "Шишли"
             },
             "img": [],
             "permitNo": "DEMO-34-0006",
@@ -563,7 +705,9 @@
             "title": {
               "tr": "Site içinde 2+1 daire",
               "en": "2+1 apartment in a gated complex",
-              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر",
+              "de": "2+1 Wohnung in einer Wohnanlage",
+              "ru": "Квартира 2+1 в закрытом комплексе"
             },
             "deal": "sale",
             "type": "daire",
@@ -574,12 +718,16 @@
             "city": {
               "tr": "Bursa",
               "en": "Bursa",
-              "ar": "بورصة"
+              "ar": "بورصة",
+              "de": "Bursa",
+              "ru": "Bursa"
             },
             "district": {
               "tr": "Nilüfer",
               "en": "Nilufer",
-              "ar": "نيلوفر"
+              "ar": "نيلوفر",
+              "de": "Nilüfer",
+              "ru": "Nilüfer"
             },
             "img": [],
             "permitNo": "DEMO-16-0007",
@@ -591,7 +739,9 @@
             "title": {
               "tr": "Merkezi konumda 1+1 rezidans",
               "en": "1+1 residence in a central location",
-              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي",
+              "de": "1+1-Residenz in zentraler Lage",
+              "ru": "Резиденция 1+1 в центральном районе"
             },
             "deal": "sale",
             "type": "rezidans",
@@ -602,12 +752,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Beşiktaş",
               "en": "Besiktas",
-              "ar": "بشيكتاش"
+              "ar": "بشيكتاش",
+              "de": "Beşiktaş",
+              "ru": "Бешикташ"
             },
             "img": [],
             "permitNo": "DEMO-34-0008",
@@ -642,7 +796,9 @@
           "label": {
             "tr": "Tamamlanan Proje",
             "en": "Completed Projects",
-            "ar": "مشروع منجز"
+            "ar": "مشروع منجز",
+            "de": "Abgeschlossene Projekte",
+            "ru": "Завершённые проекты"
           },
           "icon": "task_alt"
         },
@@ -652,7 +808,9 @@
           "label": {
             "tr": "Mutlu Müşteri",
             "en": "Happy Customers",
-            "ar": "عميل سعيد"
+            "ar": "عميل سعيد",
+            "de": "Zufriedene Kunden",
+            "ru": "Довольные клиенты"
           },
           "icon": "sentiment_satisfied"
         },
@@ -662,7 +820,9 @@
           "label": {
             "tr": "Yıllık Deneyim",
             "en": "Years of Experience",
-            "ar": "سنوات من الخبرة"
+            "ar": "سنوات من الخبرة",
+            "de": "Jahre Erfahrung",
+            "ru": "Лет опыта"
           },
           "icon": "workspace_premium"
         },
@@ -672,7 +832,9 @@
           "label": {
             "tr": "Destek",
             "en": "Support",
-            "ar": "الدعم"
+            "ar": "الدعم",
+            "de": "Support",
+            "ru": "Поддержка"
           },
           "icon": "support_agent"
         }
@@ -696,17 +858,23 @@
         "badge": {
           "tr": "Ekip",
           "en": "Team",
-          "ar": "الفريق"
+          "ar": "الفريق",
+          "de": "Team",
+          "ru": "Команда"
         },
         "title": {
           "tr": "Danışmanlarımız",
           "en": "Our advisors",
-          "ar": "مستشارونا"
+          "ar": "مستشارونا",
+          "de": "Unsere Berater",
+          "ru": "Наши консультанты"
         },
         "description": {
           "tr": "Alanında deneyimli ekibimiz projelerinize değer katmak için burada.",
           "en": "Our experienced team is here to add value to your projects.",
-          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك."
+          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك.",
+          "de": "Unser erfahrenes Team ist hier, um Ihren Projekten Mehrwert zu verleihen.",
+          "ru": "Наша опытная команда готова принести пользу вашим проектам."
         },
         "accentText": "#ffffff"
       },
@@ -718,12 +886,16 @@
           "role": {
             "tr": "Kurucu / CEO",
             "en": "Founder / CEO",
-            "ar": "المؤسس / الرئيس التنفيذي"
+            "ar": "المؤسس / الرئيس التنفيذي",
+            "de": "Gründer / CEO",
+            "ru": "Основатель / CEO"
           },
           "bio": {
             "tr": "10+ yıllık sektör deneyimi ile strateji ve yönetim.",
             "en": "Strategy and management with 10+ years of industry experience.",
-            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع."
+            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع.",
+            "de": "Strategie und Management mit über 10 Jahren Branchenerfahrung.",
+            "ru": "Стратегия и управление с опытом работы в отрасли более 10 лет."
           },
           "img": ""
         },
@@ -732,12 +904,16 @@
           "role": {
             "tr": "Tasarım Direktörü",
             "en": "Design Director",
-            "ar": "مدير التصميم"
+            "ar": "مدير التصميم",
+            "de": "Design Director",
+            "ru": "Арт-директор"
           },
           "bio": {
             "tr": "Marka kimliği ve kullanıcı deneyimi tasarımı.",
             "en": "Brand identity and user experience design.",
-            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم."
+            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم.",
+            "de": "Markenidentität und Gestaltung der Nutzererfahrung.",
+            "ru": "Фирменный стиль и дизайн пользовательского опыта."
           },
           "img": ""
         },
@@ -746,12 +922,16 @@
           "role": {
             "tr": "Yazılım Geliştirici",
             "en": "Software Developer",
-            "ar": "مطوّر برمجيات"
+            "ar": "مطوّر برمجيات",
+            "de": "Softwareentwickler",
+            "ru": "Разработчик программного обеспечения"
           },
           "bio": {
             "tr": "Modern web teknolojileri ile ölçeklenebilir çözümler.",
             "en": "Scalable solutions with modern web technologies.",
-            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة."
+            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة.",
+            "de": "Skalierbare Lösungen mit modernen Webtechnologien.",
+            "ru": "Масштабируемые решения на современных веб-технологиях."
           },
           "img": ""
         }
@@ -796,7 +976,9 @@
         "name": {
           "tr": "Bize Ulaşın",
           "en": "Contact Us",
-          "ar": "تواصل معنا"
+          "ar": "تواصل معنا",
+          "de": "Kontaktieren Sie uns",
+          "ru": "Свяжитесь с нами"
         },
         "margin": "30px 0px 30px 0px",
         "linkcolor": "var(--mx-site-primary, #2563eb)",
@@ -850,33 +1032,45 @@
         "name": {
           "tr": "Hakkımızda",
           "en": "About us",
-          "ar": "من نحن"
+          "ar": "من نحن",
+          "de": "Über uns",
+          "ru": "О нас"
         },
         "description": {
           "tr": "Bu sayfa bir tema örneğidir; içerik demo üretiminde doldurulur.",
           "en": "This page is a theme sample; its content is filled in during demo production.",
-          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي."
+          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي.",
+          "de": "Diese Seite ist ein Theme-Beispiel; der Inhalt wird bei der Demo-Erstellung befüllt.",
+          "ru": "Эта страница — пример темы; содержание заполняется при создании демо."
         },
         "name2": {
           "tr": "Vizyonumuz",
           "en": "Our Vision",
-          "ar": "رؤيتنا"
+          "ar": "رؤيتنا",
+          "de": "Unsere Vision",
+          "ru": "Наше видение"
         },
         "spot2": {
           "tr": "Sektörümüzde yenilikçi yaklaşımlarla öncü olmak.",
           "en": "To lead our industry with innovative approaches.",
-          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة."
+          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة.",
+          "de": "In unserer Branche mit innovativen Ansätzen führend zu sein.",
+          "ru": "Быть лидером в нашей отрасли благодаря инновационным подходам."
         },
         "icon2": "visibility",
         "name3": {
           "tr": "Misyonumuz",
           "en": "Our Mission",
-          "ar": "مهمتنا"
+          "ar": "مهمتنا",
+          "de": "Unsere Mission",
+          "ru": "Наша миссия"
         },
         "spot3": {
           "tr": "İhtiyaç duyulan çözümleri hızlı ve şeffaf sunmak.",
           "en": "Deliver needed solutions quickly and transparently.",
-          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية."
+          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية.",
+          "de": "Die benötigten Lösungen schnell und transparent bereitstellen.",
+          "ru": "Быстро и прозрачно предлагать необходимые решения."
         },
         "icon3": "flag",
         "img": "index.jpg",
@@ -887,7 +1081,9 @@
         "title": {
           "tr": "Kurumsal",
           "en": "Corporate",
-          "ar": "المؤسسة"
+          "ar": "المؤسسة",
+          "de": "Über uns",
+          "ru": "О нас"
         },
         "stil": ""
       },
@@ -917,127 +1113,177 @@
         "title": {
           "tr": "Emlak İlanları",
           "en": "Property Listings",
-          "ar": "إعلانات العقارات"
+          "ar": "إعلانات العقارات",
+          "de": "Immobilienangebote",
+          "ru": "Объявления о недвижимости"
         },
         "subtitle": {
           "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
           "en": "Filter, sort and compare properties for sale and for rent.",
-          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها.",
+          "de": "Objekte zum Kauf und zur Miete filtern, sortieren und vergleichen.",
+          "ru": "Фильтруйте, сортируйте и сравнивайте объекты на продажу и в аренду."
         },
         "searchLabel": {
           "tr": "İlan ara",
           "en": "Search listings",
-          "ar": "ابحث في الإعلانات"
+          "ar": "ابحث في الإعلانات",
+          "de": "Inserate suchen",
+          "ru": "Искать объявления"
         },
         "searchPlaceholder": {
           "tr": "Semt veya ilan başlığı…",
           "en": "District or listing title…",
-          "ar": "الحي أو عنوان الإعلان…"
+          "ar": "الحي أو عنوان الإعلان…",
+          "de": "Stadtteil oder Anzeigentitel…",
+          "ru": "Район или заголовок объявления…"
         },
         "dealGroupLabel": {
           "tr": "İşlem türü",
           "en": "Deal type",
-          "ar": "نوع الصفقة"
+          "ar": "نوع الصفقة",
+          "de": "Transaktionstyp",
+          "ru": "Тип сделки"
         },
         "dealAll": {
           "tr": "Tümü",
           "en": "All",
-          "ar": "الكل"
+          "ar": "الكل",
+          "de": "Alle",
+          "ru": "Все"
         },
         "dealSale": {
           "tr": "Satılık",
           "en": "For sale",
-          "ar": "للبيع"
+          "ar": "للبيع",
+          "de": "Zu verkaufen",
+          "ru": "Продам"
         },
         "dealRent": {
           "tr": "Kiralık",
           "en": "For rent",
-          "ar": "للإيجار"
+          "ar": "للإيجار",
+          "de": "Zu vermieten",
+          "ru": "Аренда"
         },
         "filtersTitle": {
           "tr": "Filtreler",
           "en": "Filters",
-          "ar": "التصفية"
+          "ar": "التصفية",
+          "de": "Filter",
+          "ru": "Фильтры"
         },
         "typeTitle": {
           "tr": "Emlak türü",
           "en": "Property type",
-          "ar": "نوع العقار"
+          "ar": "نوع العقار",
+          "de": "Eigentumsart",
+          "ru": "Тип недвижимости"
         },
         "roomsTitle": {
           "tr": "Oda sayısı",
           "en": "Rooms",
-          "ar": "عدد الغرف"
+          "ar": "عدد الغرف",
+          "de": "Zimmerzahl",
+          "ru": "Количество комнат"
         },
         "m2Title": {
           "tr": "Alan (m²)",
           "en": "Area (m²)",
-          "ar": "المساحة (م²)"
+          "ar": "المساحة (م²)",
+          "de": "Fläche (m²)",
+          "ru": "Площадь (м²)"
         },
         "priceTitle": {
           "tr": "Fiyat",
           "en": "Price",
-          "ar": "السعر"
+          "ar": "السعر",
+          "de": "Preis",
+          "ru": "Цена"
         },
         "districtTitle": {
           "tr": "Semt",
           "en": "District",
-          "ar": "الحي"
+          "ar": "الحي",
+          "de": "Stadtviertel",
+          "ru": "Район"
         },
         "districtAll": {
           "tr": "Tüm semtler",
           "en": "All districts",
-          "ar": "كل الأحياء"
+          "ar": "كل الأحياء",
+          "de": "Alle Stadtteile",
+          "ru": "Все районы"
         },
         "minLabel": {
           "tr": "En az",
           "en": "Min",
-          "ar": "الحد الأدنى"
+          "ar": "الحد الأدنى",
+          "de": "Mindestens",
+          "ru": "Минимум"
         },
         "maxLabel": {
           "tr": "En çok",
           "en": "Max",
-          "ar": "الحد الأقصى"
+          "ar": "الحد الأقصى",
+          "de": "Max",
+          "ru": "Макс"
         },
         "m2Unit": {
           "tr": "m²",
           "en": "m²",
-          "ar": "م²"
+          "ar": "م²",
+          "de": "m²",
+          "ru": "m²"
         },
         "sortLabel": {
           "tr": "Sırala",
           "en": "Sort by",
-          "ar": "ترتيب حسب"
+          "ar": "ترتيب حسب",
+          "de": "Sortieren",
+          "ru": "Сортировать"
         },
         "sortDate": {
           "tr": "En yeni",
           "en": "Newest",
-          "ar": "الأحدث"
+          "ar": "الأحدث",
+          "de": "Neueste",
+          "ru": "Самые новые"
         },
         "sortPrice": {
           "tr": "Fiyat: düşükten yükseğe",
           "en": "Price: low to high",
-          "ar": "السعر: من الأقل إلى الأعلى"
+          "ar": "السعر: من الأقل إلى الأعلى",
+          "de": "Preis: aufsteigend",
+          "ru": "Цена: по возрастанию"
         },
         "sortPriceDesc": {
           "tr": "Fiyat: yüksekten düşüğe",
           "en": "Price: high to low",
-          "ar": "السعر: من الأعلى إلى الأقل"
+          "ar": "السعر: من الأعلى إلى الأقل",
+          "de": "Preis: absteigend",
+          "ru": "Цена: по убыванию"
         },
         "sortM2": {
           "tr": "Alan: büyükten küçüğe",
           "en": "Area: large to small",
-          "ar": "المساحة: من الأكبر إلى الأصغر"
+          "ar": "المساحة: من الأكبر إلى الأصغر",
+          "de": "Fläche: von groß nach klein",
+          "ru": "Площадь: от большой к малой"
         },
         "sortM2Asc": {
           "tr": "Alan: küçükten büyüğe",
           "en": "Area: small to large",
-          "ar": "المساحة: من الأصغر إلى الأكبر"
+          "ar": "المساحة: من الأصغر إلى الأكبر",
+          "de": "Fläche: von klein nach groß",
+          "ru": "Площадь: от меньшей к большей"
         },
         "resetFilters": {
           "tr": "Filtreleri temizle",
           "en": "Clear filters",
-          "ar": "مسح عوامل التصفية"
+          "ar": "مسح عوامل التصفية",
+          "de": "Filter zurücksetzen",
+          "ru": "Сбросить фильтры"
         },
         "resultCount": {
           "tr": {
@@ -1077,62 +1323,86 @@
         "noResultTitle": {
           "tr": "Sonuç bulunamadı",
           "en": "No results found",
-          "ar": "لم يتم العثور على نتائج"
+          "ar": "لم يتم العثور على نتائج",
+          "de": "Keine Ergebnisse gefunden",
+          "ru": "Ничего не найдено"
         },
         "noResultText": {
           "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
           "en": "Try loosening or clearing your filters.",
-          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها.",
+          "de": "Versuchen Sie, die Filter zu lockern oder zurückzusetzen.",
+          "ru": "Попробуйте ослабить или сбросить фильтры."
         },
         "pagesLabel": {
           "tr": "Sayfalama",
           "en": "Pagination",
-          "ar": "التنقل بين الصفحات"
+          "ar": "التنقل بين الصفحات",
+          "de": "Seitennavigation",
+          "ru": "Постраничная навигация"
         },
         "prevPage": {
           "tr": "Önceki sayfa",
           "en": "Previous page",
-          "ar": "الصفحة السابقة"
+          "ar": "الصفحة السابقة",
+          "de": "Vorherige Seite",
+          "ru": "Предыдущая страница"
         },
         "nextPage": {
           "tr": "Sonraki sayfa",
           "en": "Next page",
-          "ar": "الصفحة التالية"
+          "ar": "الصفحة التالية",
+          "de": "Nächste Seite",
+          "ru": "Следующая страница"
         },
         "pageN": {
           "tr": "Sayfa {n}",
           "en": "Page {n}",
-          "ar": "الصفحة {n}"
+          "ar": "الصفحة {n}",
+          "de": "Seite {n}",
+          "ru": "Страница {n}"
         },
         "permitLabel": {
           "tr": "Yetki belgesi no",
           "en": "Authorization certificate no.",
-          "ar": "رقم شهادة التفويض"
+          "ar": "رقم شهادة التفويض",
+          "de": "Zulassungsnummer",
+          "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
           "tr": "Yetki belgesi no: örnek ilan (DEMO)",
           "en": "Authorization no.: sample listing (DEMO)",
-          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
+          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
           "tr": "/ ay",
           "en": "/ month",
-          "ar": "/ شهريًا"
+          "ar": "/ شهريًا",
+          "de": "/ month",
+          "ru": "/ month"
         },
         "details": {
           "tr": "İlan detayı",
           "en": "View listing",
-          "ar": "تفاصيل الإعلان"
+          "ar": "تفاصيل الإعلان",
+          "de": "Anzeigedetails",
+          "ru": "Детали объявления"
         },
         "dateLabel": {
           "tr": "İlan tarihi",
           "en": "Listed on",
-          "ar": "تاريخ الإعلان"
+          "ar": "تاريخ الإعلان",
+          "de": "Einschaltungsdatum",
+          "ru": "Дата размещения"
         },
         "demoNote": {
           "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
           "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
-          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
         }
       },
       "version": "1.0.0",
@@ -1149,27 +1419,37 @@
           "daire": {
             "tr": "Daire",
             "en": "Apartment",
-            "ar": "شقة"
+            "ar": "شقة",
+            "de": "Wohnung",
+            "ru": "Квартира"
           },
           "villa": {
             "tr": "Villa",
             "en": "Villa",
-            "ar": "فيلا"
+            "ar": "فيلا",
+            "de": "Villa",
+            "ru": "Villa"
           },
           "rezidans": {
             "tr": "Rezidans",
             "en": "Residence",
-            "ar": "مجمّع سكني"
+            "ar": "مجمّع سكني",
+            "de": "Residenz",
+            "ru": "Резиденция"
           },
           "arsa": {
             "tr": "Arsa",
             "en": "Land",
-            "ar": "أرض"
+            "ar": "أرض",
+            "de": "Grundstück",
+            "ru": "Участок"
           },
           "isyeri": {
             "tr": "İşyeri",
             "en": "Commercial",
-            "ar": "محل تجاري"
+            "ar": "محل تجاري",
+            "de": "Arbeitsplatz",
+            "ru": "Место работы"
           }
         },
         "listings": [
@@ -1178,7 +1458,9 @@
             "title": {
               "tr": "Deniz manzaralı 3+1 daire",
               "en": "3+1 apartment with sea view",
-              "ar": "شقة 3+1 بإطلالة بحرية"
+              "ar": "شقة 3+1 بإطلالة بحرية",
+              "de": "3+1-Wohnung mit Meerblick",
+              "ru": "Квартира 3+1 с видом на море"
             },
             "deal": "sale",
             "type": "daire",
@@ -1189,12 +1471,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Kadıköy",
               "en": "Kadikoy",
-              "ar": "قاضي كوي"
+              "ar": "قاضي كوي",
+              "de": "Kadıköy",
+              "ru": "Кадыкёй"
             },
             "img": [],
             "permitNo": "DEMO-34-0001",
@@ -1203,7 +1489,9 @@
             "badge": {
               "tr": "Yeni",
               "en": "New",
-              "ar": "جديد"
+              "ar": "جديد",
+              "de": "Neu",
+              "ru": "Новинка"
             }
           },
           {
@@ -1211,7 +1499,9 @@
             "title": {
               "tr": "Bahçe katı 2+1 kiralık daire",
               "en": "2+1 garden-floor apartment for rent",
-              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار",
+              "de": "2+1-Mietwohnung im Gartengeschoss",
+              "ru": "Квартира 2+1 в аренду на садовом этаже"
             },
             "deal": "rent",
             "type": "daire",
@@ -1222,12 +1512,16 @@
             "city": {
               "tr": "Ankara",
               "en": "Ankara",
-              "ar": "أنقرة"
+              "ar": "أنقرة",
+              "de": "Ankara",
+              "ru": "Ankara"
             },
             "district": {
               "tr": "Çankaya",
               "en": "Cankaya",
-              "ar": "تشانكايا"
+              "ar": "تشانكايا",
+              "de": "Çankaya",
+              "ru": "Чанкая"
             },
             "img": [],
             "permitNo": "DEMO-06-0002",
@@ -1239,7 +1533,9 @@
             "title": {
               "tr": "Havuzlu müstakil villa",
               "en": "Detached villa with pool",
-              "ar": "فيلا مستقلة مع مسبح"
+              "ar": "فيلا مستقلة مع مسبح",
+              "de": "Freistehende Villa mit Pool",
+              "ru": "Отдельно стоящая вилла с бассейном"
             },
             "deal": "sale",
             "type": "villa",
@@ -1250,12 +1546,16 @@
             "city": {
               "tr": "Muğla",
               "en": "Mugla",
-              "ar": "موغلا"
+              "ar": "موغلا",
+              "de": "Muğla",
+              "ru": "Мугла"
             },
             "district": {
               "tr": "Bodrum",
               "en": "Bodrum",
-              "ar": "بودروم"
+              "ar": "بودروم",
+              "de": "Bodrum",
+              "ru": "Bodrum"
             },
             "img": [],
             "permitNo": "DEMO-48-0003",
@@ -1267,7 +1567,9 @@
             "title": {
               "tr": "Eşyalı 1+1 kiralık daire",
               "en": "Furnished 1+1 apartment for rent",
-              "ar": "شقة 1+1 مفروشة للإيجار"
+              "ar": "شقة 1+1 مفروشة للإيجار",
+              "de": "Möblierte 1+1-Wohnung zur Miete",
+              "ru": "Меблированная квартира 1+1 в аренду"
             },
             "deal": "rent",
             "type": "daire",
@@ -1278,12 +1580,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Karşıyaka",
               "en": "Karsiyaka",
-              "ar": "قارشيياكا"
+              "ar": "قارشيياكا",
+              "de": "Karşıyaka",
+              "ru": "Каршияка"
             },
             "img": [],
             "permitNo": "DEMO-35-0004",
@@ -1295,7 +1601,9 @@
             "title": {
               "tr": "İmarlı satılık arsa",
               "en": "Zoned plot for sale",
-              "ar": "أرض مخططة للبيع"
+              "ar": "أرض مخططة للبيع",
+              "de": "Baugrundstück mit Bebauungsplan zu verkaufen",
+              "ru": "Участок под застройку на продажу"
             },
             "deal": "sale",
             "type": "arsa",
@@ -1306,12 +1614,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Urla",
               "en": "Urla",
-              "ar": "أورلا"
+              "ar": "أورلا",
+              "de": "Urla",
+              "ru": "Urla"
             },
             "img": [],
             "permitNo": "DEMO-35-0005",
@@ -1323,7 +1635,9 @@
             "title": {
               "tr": "Cadde üstü kiralık dükkân",
               "en": "Street-front shop for rent",
-              "ar": "محل على الشارع الرئيسي للإيجار"
+              "ar": "محل على الشارع الرئيسي للإيجار",
+              "de": "Ladenlokal an der Hauptstraße zu vermieten",
+              "ru": "Магазин на главной улице в аренду"
             },
             "deal": "rent",
             "type": "isyeri",
@@ -1334,12 +1648,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Şişli",
               "en": "Sisli",
-              "ar": "شيشلي"
+              "ar": "شيشلي",
+              "de": "Şişli",
+              "ru": "Шишли"
             },
             "img": [],
             "permitNo": "DEMO-34-0006",
@@ -1351,7 +1669,9 @@
             "title": {
               "tr": "Site içinde 2+1 daire",
               "en": "2+1 apartment in a gated complex",
-              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر",
+              "de": "2+1 Wohnung in einer Wohnanlage",
+              "ru": "Квартира 2+1 в закрытом комплексе"
             },
             "deal": "sale",
             "type": "daire",
@@ -1362,12 +1682,16 @@
             "city": {
               "tr": "Bursa",
               "en": "Bursa",
-              "ar": "بورصة"
+              "ar": "بورصة",
+              "de": "Bursa",
+              "ru": "Bursa"
             },
             "district": {
               "tr": "Nilüfer",
               "en": "Nilufer",
-              "ar": "نيلوفر"
+              "ar": "نيلوفر",
+              "de": "Nilüfer",
+              "ru": "Nilüfer"
             },
             "img": [],
             "permitNo": "DEMO-16-0007",
@@ -1379,7 +1703,9 @@
             "title": {
               "tr": "Merkezi konumda 1+1 rezidans",
               "en": "1+1 residence in a central location",
-              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي",
+              "de": "1+1-Residenz in zentraler Lage",
+              "ru": "Резиденция 1+1 в центральном районе"
             },
             "deal": "sale",
             "type": "rezidans",
@@ -1390,12 +1716,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Beşiktaş",
               "en": "Besiktas",
-              "ar": "بشيكتاش"
+              "ar": "بشيكتاش",
+              "de": "Beşiktaş",
+              "ru": "Бешикташ"
             },
             "img": [],
             "permitNo": "DEMO-34-0008",
@@ -1424,22 +1754,30 @@
         "text": {
           "tr": "Bu demo {brand} tarafından hazırlanmıştır —",
           "en": "This demo was prepared by {brand} —",
-          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —"
+          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —",
+          "de": "Diese Demo wurde von {brand} erstellt —",
+          "ru": "Это демо подготовлено компанией {brand} —"
         },
         "ctaText": {
           "tr": "Bu temayı iste",
           "en": "Get this theme",
-          "ar": "اطلب هذا القالب"
+          "ar": "اطلب هذا القالب",
+          "de": "Dieses Thema anfordern",
+          "ru": "Заказать эту тему"
         },
         "newTabText": {
           "tr": "(yeni sekmede açılır)",
           "en": "(opens in a new tab)",
-          "ar": "(يفتح في علامة تبويب جديدة)"
+          "ar": "(يفتح في علامة تبويب جديدة)",
+          "de": "(öffnet in einem neuen Tab)",
+          "ru": "(открывается в новой вкладке)"
         },
         "ariaLabel": {
           "tr": "Demo bilgisi",
           "en": "Demo credit",
-          "ar": "معلومات العرض التجريبي"
+          "ar": "معلومات العرض التجريبي",
+          "de": "Demo-Hinweis",
+          "ru": "Демо-информация"
         }
       },
       "veri": {
@@ -1479,7 +1817,9 @@
         "cta_ad": {
           "tr": "Numara sor",
           "en": "Ask a size",
-          "ar": "اسأل عن مقاس"
+          "ar": "اسأل عن مقاس",
+          "de": "Größe fragen",
+          "ru": "Спросить размер"
         },
         "cta_url": "teklif-al",
         "tel": "+90 342 052 37 37",
@@ -1502,7 +1842,9 @@
         "cta": {
           "tr": "Numara sor",
           "en": "Ask a size",
-          "ar": "اسأل عن مقاس"
+          "ar": "اسأل عن مقاس",
+          "de": "Größe fragen",
+          "ru": "Спросить размер"
         }
       },
       "data": [],
@@ -1543,17 +1885,23 @@
         "ust": {
           "tr": "Hikâyeler",
           "en": "Stories",
-          "ar": "القصص"
+          "ar": "القصص",
+          "de": "Geschichten",
+          "ru": "Истории"
         },
         "baslik": {
           "tr": "Konuklarımız ilk haftayı anlatıyor",
           "en": "Guests tell us about their first week",
-          "ar": "زبائننا يحكون عن أسبوعهم الأول"
+          "ar": "زبائننا يحكون عن أسبوعهم الأول",
+          "de": "Unsere Gäste erzählen von ihrer ersten Woche",
+          "ru": "Наши гости рассказывают о своей первой неделе"
         },
         "metin": {
           "tr": "Ekranın sağına dokunun, sıradaki hikâyeye geçin. Kurgusal demo yorumlar.",
           "en": "Tap the right of the screen for the next story. Fictional demo reviews.",
-          "ar": "المس يسار الشاشة للانتقال إلى القصة التالية. آراء تجريبية افتراضية."
+          "ar": "المس يسار الشاشة للانتقال إلى القصة التالية. آراء تجريبية افتراضية.",
+          "de": "Tippen Sie rechts auf den Bildschirm, um zur nächsten Geschichte zu springen. Fiktive Demo-Bewertungen.",
+          "ru": "Нажмите на правую часть экрана, чтобы перейти к следующей истории. Вымышленные демонстрационные отзывы."
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
         "text": "var(--mx-site-text, #111318)",
@@ -1571,17 +1919,23 @@
         "badge": {
           "tr": "Hikâyeler",
           "en": "Stories",
-          "ar": "القصص"
+          "ar": "القصص",
+          "de": "Geschichten",
+          "ru": "Истории"
         },
         "title": {
           "tr": "Konuklarımız ilk haftayı anlatıyor",
           "en": "Guests tell us about their first week",
-          "ar": "زبائننا يحكون عن أسبوعهم الأول"
+          "ar": "زبائننا يحكون عن أسبوعهم الأول",
+          "de": "Unsere Gäste erzählen von ihrer ersten Woche",
+          "ru": "Наши гости рассказывают о своей первой неделе"
         },
         "description": {
           "tr": "Kurgusal demo yorumlar.",
           "en": "Fictional demo reviews.",
-          "ar": "آراء تجريبية افتراضية."
+          "ar": "آراء تجريبية افتراضية.",
+          "de": "Fiktive Demo-Bewertungen.",
+          "ru": "Вымышленные демо-отзывы."
         }
       },
       "data": [
@@ -1590,23 +1944,31 @@
           "unvan": {
             "tr": "Loafer · 38",
             "en": "Loafers · 38",
-            "ar": "لوفر · 38"
+            "ar": "لوفر · 38",
+            "de": "Loafer · 38",
+            "ru": "Лоферы · 38"
           },
           "puan": 5,
           "tarih": {
             "tr": "3 Kasım 2026",
             "en": "3 November 2026",
-            "ar": "3 نوفمبر 2026"
+            "ar": "3 نوفمبر 2026",
+            "de": "3. November 2026",
+            "ru": "3 ноября 2026"
           },
           "kaynak": {
             "tr": "Mağaza",
             "en": "In store",
-            "ar": "في المتجر"
+            "ar": "في المتجر",
+            "de": "Filiale",
+            "ru": "Магазин"
           },
           "metin": {
             "tr": "Keten gömleğimi götürdüm, destede taba loaferı gösterdiler. Bir haftadır her gün onu giyiyorum.",
             "en": "I brought my linen shirt and they showed me tan loafers from the deck. I have worn them every day for a week.",
-            "ar": "أحضرت قميص الكتان فأروني لوفر بنيًا من المجموعة. أرتديه كل يوم منذ أسبوع."
+            "ar": "أحضرت قميص الكتان فأروني لوفر بنيًا من المجموعة. أرتديه كل يوم منذ أسبوع.",
+            "de": "Ich habe mein Leinenhemd mitgebracht, und sie haben mir Loafer in Tan-Farbe aus dem Deck gezeigt. Seit einer Woche trage ich sie jeden Tag.",
+            "ru": "Я принес свою льняную рубашку, и мне показали лоферы цвета тан из коллекции. Я ношу их каждый день уже неделю."
           }
         },
         {
@@ -1614,23 +1976,31 @@
           "unvan": {
             "tr": "Sneaker · 43",
             "en": "Trainers · 43",
-            "ar": "حذاء رياضي · 43"
+            "ar": "حذاء رياضي · 43",
+            "de": "Sneaker · 43",
+            "ru": "Кроссовки · 43"
           },
           "puan": 4,
           "tarih": {
             "tr": "21 Ekim 2026",
             "en": "21 October 2026",
-            "ar": "21 أكتوبر 2026"
+            "ar": "21 أكتوبر 2026",
+            "de": "21. Oktober 2026",
+            "ru": "21 октября 2026"
           },
           "kaynak": {
             "tr": "WhatsApp",
             "en": "WhatsApp",
-            "ar": "واتساب"
+            "ar": "واتساب",
+            "de": "WhatsApp",
+            "ru": "WhatsApp"
           },
           "metin": {
             "tr": "Önce 44 aldım, büyük geldi; fişle ertesi gün 43’e değiştirdiler. Örgü yan kısım ilk gün biraz sıktı.",
             "en": "I first took a 44, it was big; with the receipt they swapped it for a 43 the next day. The knit side felt a bit tight on day one.",
-            "ar": "أخذت أولًا مقاس 44 فكان كبيرًا؛ فاستبدلوه بمقاس 43 في اليوم التالي بالإيصال. ضغط الجانب المحبوك قليلًا في اليوم الأول."
+            "ar": "أخذت أولًا مقاس 44 فكان كبيرًا؛ فاستبدلوه بمقاس 43 في اليوم التالي بالإيصال. ضغط الجانب المحبوك قليلًا في اليوم الأول.",
+            "de": "Ich habe zuerst eine 44 genommen, sie war groß; mit dem Beleg haben sie sie am nächsten Tag gegen eine 43 getauscht. Die Strickseite fühlte sich am ersten Tag etwas eng an.",
+            "ru": "Сначала я взял 44-й размер, он был великоват; по чеку на следующий день обменяли на 43-й. Трикотажная часть в первый день немного давила."
           }
         },
         {
@@ -1638,23 +2008,31 @@
           "unvan": {
             "tr": "Babet · 37",
             "en": "Flats · 37",
-            "ar": "باليرينا · 37"
+            "ar": "باليرينا · 37",
+            "de": "Ballerina · 37",
+            "ru": "Балетки · 37"
           },
           "puan": 5,
           "tarih": {
             "tr": "9 Ekim 2026",
             "en": "9 October 2026",
-            "ar": "9 أكتوبر 2026"
+            "ar": "9 أكتوبر 2026",
+            "de": "9. Oktober 2026",
+            "ru": "9 октября 2026"
           },
           "kaynak": {
             "tr": "Mağaza",
             "en": "In store",
-            "ar": "في المتجر"
+            "ar": "في المتجر",
+            "de": "Filiale",
+            "ru": "Магазин"
           },
           "metin": {
             "tr": "Numara kartım sayesinde ikinci gelişimde hiç denemeden doğru kalıbı buldular.",
             "en": "Thanks to my size card, on my second visit they found the right last without a fitting.",
-            "ar": "بفضل بطاقة مقاسي وجدوا القالب الصحيح في زيارتي الثانية من دون تجربة."
+            "ar": "بفضل بطاقة مقاسي وجدوا القالب الصحيح في زيارتي الثانية من دون تجربة.",
+            "de": "Dank meiner Größenkarte fanden sie beim zweiten Besuch die richtige Form ohne Anprobe.",
+            "ru": "Благодаря моей карточке с размером при втором визите они подобрали правильную колодку без примерки."
           }
         },
         {
@@ -1662,23 +2040,31 @@
           "unvan": {
             "tr": "Bot · 42",
             "en": "Boots · 42",
-            "ar": "بوت · 42"
+            "ar": "بوت · 42",
+            "de": "Stiefel · 42",
+            "ru": "Ботинки · 42"
           },
           "puan": 4,
           "tarih": {
             "tr": "27 Eylül 2026",
             "en": "27 September 2026",
-            "ar": "27 سبتمبر 2026"
+            "ar": "27 سبتمبر 2026",
+            "de": "27. September 2026",
+            "ru": "27 сентября 2026"
           },
           "kaynak": {
             "tr": "E-posta",
             "en": "E-mail",
-            "ar": "البريد"
+            "ar": "البريد",
+            "de": "E-Mail",
+            "ru": "Эл. почта"
           },
           "metin": {
             "tr": "Kraft kutuda plastik yoktu, bağcık yedeği de içindeydi. Süet için bakım spreyini ayrıca almak gerekiyor.",
             "en": "The kraft box had no plastic and a spare lace inside. You need to buy the suede spray separately.",
-            "ar": "لم يكن في علبة الكرافت بلاستيك، وكان فيها رباط احتياطي. يلزم شراء بخاخ العناية بالشامواه على حدة."
+            "ar": "لم يكن في علبة الكرافت بلاستيك، وكان فيها رباط احتياطي. يلزم شراء بخاخ العناية بالشامواه على حدة.",
+            "de": "In der Kraftschachtel war kein Plastik, Ersatzschnürsenkel lagen auch dabei. Das Pflegespray für Veloursleder muss man separat kaufen.",
+            "ru": "В крафтовой коробке не было пластика, запасные шнурки лежали внутри. Спрей для ухода за замшей нужно покупать отдельно."
           }
         }
       ],
@@ -1727,17 +2113,23 @@
         "ust": {
           "tr": "Taban kesiti",
           "en": "Sole cross-section",
-          "ar": "مقطع النعل"
+          "ar": "مقطع النعل",
+          "de": "Bodenquerschnitt",
+          "ru": "Разрез пола"
         },
         "baslik": {
           "tr": "Bir şehir sneaker’ının beş katmanı",
           "en": "Five layers of a city trainer",
-          "ar": "خمس طبقات في حذاء المدينة الرياضي"
+          "ar": "خمس طبقات في حذاء المدينة الرياضي",
+          "de": "Fünf Schichten eines City-Sneakers",
+          "ru": "Пять слоёв городского кроссовка"
         },
         "metin": {
           "tr": "Katmanın üzerine gelin; malzemesi ve neden orada olduğu açılsın. Değerler örnek modele aittir. İçerik kurgusaldır; görseller temsilîdir.",
           "en": "Hover over a layer to see its material and why it is there. Values belong to a sample model. Content is fictional; images are representative.",
-          "ar": "مرّر فوق الطبقة لترى مادتها وسبب وجودها. القيم لموديل نموذجي. المحتوى افتراضي والصور تمثيلية."
+          "ar": "مرّر فوق الطبقة لترى مادتها وسبب وجودها. القيم لموديل نموذجي. المحتوى افتراضي والصور تمثيلية.",
+          "de": "Fahren Sie mit der Maus über eine Schicht, um Material und Zweck zu sehen. Die Werte gehören zu einem Beispielmuster. Inhalt ist fiktiv; Bilder sind repräsentativ.",
+          "ru": "Наведите курсор на слой, чтобы увидеть материал и его назначение. Значения принадлежат образцовой модели. Контент вымышлен; изображения иллюстративны."
         },
         "img": "",
         "bg": "var(--mx-site-surface, #f6f7f9)",
@@ -1755,22 +2147,30 @@
         "eyebrow": {
           "tr": "Taban kesiti",
           "en": "Sole cross-section",
-          "ar": "مقطع النعل"
+          "ar": "مقطع النعل",
+          "de": "Bodenquerschnitt",
+          "ru": "Разрез пола"
         },
         "title": {
           "tr": "Bir şehir sneaker’ının beş katmanı",
           "en": "Five layers of a city trainer",
-          "ar": "خمس طبقات في حذاء المدينة الرياضي"
+          "ar": "خمس طبقات في حذاء المدينة الرياضي",
+          "de": "Fünf Schichten eines City-Sneakers",
+          "ru": "Пять слоёв городского кроссовка"
         },
         "description": {
           "tr": "İçerik kurgusaldır; görseller temsilîdir.",
           "en": "Content is fictional; images are representative.",
-          "ar": "المحتوى افتراضي والصور تمثيلية."
+          "ar": "المحتوى افتراضي والصور تمثيلية.",
+          "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
+          "ru": "Контент вымышленный; изображения иллюстративные."
         },
         "ctaLabel": {
           "tr": "Modelleri gör",
           "en": "See the models",
-          "ar": "شاهد الموديلات"
+          "ar": "شاهد الموديلات",
+          "de": "Modelle ansehen",
+          "ru": "Посмотреть модели"
         },
         "ctaUrl": "hizmetler"
       },
@@ -1780,12 +2180,16 @@
           "baslik": {
             "tr": "Saya · nubuk ve örgü",
             "en": "Upper · nubuck and knit",
-            "ar": "الوجه · نوبوك ونسيج محبوك"
+            "ar": "الوجه · نوبوك ونسيج محبوك",
+            "de": "Schaft · Nubuk und Strick",
+            "ru": "Верх · нубук и трикотаж"
           },
           "metin": {
             "tr": "Burunda nubuk, yanlarda geri dönüştürülmüş iplikten örgü; gün boyu yumuşar.",
             "en": "Nubuck at the toe, recycled-yarn knit on the sides; it softens through the day.",
-            "ar": "نوبوك عند المقدمة ونسيج من خيوط معاد تدويرها على الجانبين؛ يلين خلال اليوم."
+            "ar": "نوبوك عند المقدمة ونسيج من خيوط معاد تدويرها على الجانبين؛ يلين خلال اليوم.",
+            "de": "Nubuk an der Spitze, an den Seiten Strick aus recyceltem Garn; wird im Laufe des Tages weicher.",
+            "ru": "Нубук на носке, по бокам трикотаж из переработанной пряжи; в течение дня становится мягче."
           }
         },
         {
@@ -1793,12 +2197,16 @@
           "baslik": {
             "tr": "Astar · pamuk",
             "en": "Lining · cotton",
-            "ar": "البطانة · قطن"
+            "ar": "البطانة · قطن",
+            "de": "Futter · Baumwolle",
+            "ru": "Подкладка · хлопок"
           },
           "metin": {
             "tr": "Nefes alan pamuk astar; topuk bölümü dikişsiz.",
             "en": "Breathable cotton lining; seamless at the heel.",
-            "ar": "بطانة قطنية تسمح بمرور الهواء؛ بلا خياطة عند الكعب."
+            "ar": "بطانة قطنية تسمح بمرور الهواء؛ بلا خياطة عند الكعب.",
+            "de": "Atmungsaktive Baumwollfütterung; nahtlos im Fersenbereich.",
+            "ru": "Дышащая хлопковая подкладка; без швов в области пятки."
           }
         },
         {
@@ -1806,12 +2214,16 @@
           "baslik": {
             "tr": "İç taban · mantar",
             "en": "Insole · cork",
-            "ar": "النعل الداخلي · فلين"
+            "ar": "النعل الداخلي · فلين",
+            "de": "Innensohle · Kork",
+            "ru": "Стелька · пробка"
           },
           "metin": {
             "tr": "Çıkarılabilir; kendi iç tabanınızı takmak isterseniz yer açılır.",
             "en": "Removable, so there is room if you prefer your own insole.",
-            "ar": "قابل للنزع؛ فيتسع المكان إن أردت استخدام نعلك الداخلي الخاص."
+            "ar": "قابل للنزع؛ فيتسع المكان إن أردت استخدام نعلك الداخلي الخاص.",
+            "de": "Herausnehmbar; Platz für Ihre eigene Einlegesohle, falls gewünscht.",
+            "ru": "Съёмная; освободит место, если захотите вставить свою стельку."
           }
         },
         {
@@ -1819,12 +2231,16 @@
           "baslik": {
             "tr": "Ara taban · EVA",
             "en": "Midsole · EVA",
-            "ar": "النعل الأوسط · EVA"
+            "ar": "النعل الأوسط · EVA",
+            "de": "Zwischensohle · EVA",
+            "ru": "Подошва · EVA"
           },
           "metin": {
             "tr": "Hafif köpük; çift başına yaklaşık 290 gram (42 numara, örnek).",
             "en": "Light foam; about 290 grams per shoe (size 42, sample).",
-            "ar": "رغوة خفيفة؛ نحو 290 غرامًا للفردة (مقاس 42، مثال)."
+            "ar": "رغوة خفيفة؛ نحو 290 غرامًا للفردة (مقاس 42، مثال).",
+            "de": "Leichter Schaumstoff; ca. 290 Gramm pro Schuh (Größe 42, Beispiel).",
+            "ru": "Легкий пеноматериал; около 290 граммов на одну обувь (42 размер, пример)."
           }
         },
         {
@@ -1832,12 +2248,16 @@
           "baslik": {
             "tr": "Dış taban · kauçuk",
             "en": "Outsole · rubber",
-            "ar": "النعل الخارجي · مطاط"
+            "ar": "النعل الخارجي · مطاط",
+            "de": "Außensohle · Gummi",
+            "ru": "Внешняя подошва · резина"
           },
           "metin": {
             "tr": "Tırtıklı desen; kaldırım taşında kavrar, aşınınca mağazada değerlendirilir.",
             "en": "A ribbed pattern that grips paving stones; worn soles are assessed in store.",
-            "ar": "نقشة مضلعة تثبت على حجارة الأرصفة؛ ويُقيَّم النعل البالي في المتجر."
+            "ar": "نقشة مضلعة تثبت على حجارة الأرصفة؛ ويُقيَّم النعل البالي في المتجر.",
+            "de": "Geriffeltes Muster; greift auf Pflastersteinen, abgenutzte Sohlen werden im Geschäft bewertet.",
+            "ru": "Рифленый рисунок; цепляется за брусчатку, изношенные подошвы оцениваются в магазине."
           }
         }
       ],
@@ -1883,24 +2303,32 @@
         "ust": {
           "tr": "Sorular",
           "en": "Questions",
-          "ar": "الأسئلة"
+          "ar": "الأسئلة",
+          "de": "FAQ",
+          "ru": "FAQ"
         },
         "baslik": {
           "tr": "Kutuyu açmadan önce",
           "en": "Before you open the box",
-          "ar": "قبل أن تفتح العلبة"
+          "ar": "قبل أن تفتح العلبة",
+          "de": "Bevor Sie die Box öffnen",
+          "ru": "Перед тем как открыть коробку"
         },
         "metin": {
           "tr": "Bir karoya dokunun; yanıt pencerede açılır.",
           "en": "Tap a tile; the answer opens in a window.",
-          "ar": "المس أي مربع؛ يُفتح الجواب في نافذة."
+          "ar": "المس أي مربع؛ يُفتح الجواب في نافذة.",
+          "de": "Tippen Sie auf eine Kachel; die Antwort öffnet sich im Fenster.",
+          "ru": "Нажмите на плитку — ответ откроется в окне."
         },
         "tekAcik": "",
         "ilkAcik": "",
         "cta_ad": {
           "tr": "Numara sor",
           "en": "Ask a size",
-          "ar": "اسأل عن مقاس"
+          "ar": "اسأل عن مقاس",
+          "de": "Größe fragen",
+          "ru": "Спросить размер"
         },
         "cta_url": "teklif-al",
         "bg": "var(--mx-site-surface, #f6f7f9)",
@@ -1916,24 +2344,32 @@
         "kapatAd": {
           "tr": "Kapat",
           "en": "Close",
-          "ar": "إغلاق"
+          "ar": "إغلاق",
+          "de": "Schließen",
+          "ru": "Закрыть"
         },
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
         "color": "var(--mx-site-text, #111318)",
         "badge": {
           "tr": "Sorular",
           "en": "Questions",
-          "ar": "الأسئلة"
+          "ar": "الأسئلة",
+          "de": "FAQ",
+          "ru": "FAQ"
         },
         "title": {
           "tr": "Kutuyu açmadan önce",
           "en": "Before you open the box",
-          "ar": "قبل أن تفتح العلبة"
+          "ar": "قبل أن تفتح العلبة",
+          "de": "Bevor Sie die Box öffnen",
+          "ru": "Перед тем как открыть коробку"
         },
         "description": {
           "tr": "Bir karoya dokunun; yanıt pencerede açılır.",
           "en": "Tap a tile; the answer opens in a window.",
-          "ar": "المس أي مربع؛ يُفتح الجواب في نافذة."
+          "ar": "المس أي مربع؛ يُفتح الجواب في نافذة.",
+          "de": "Tippen Sie auf eine Kachel; die Antwort öffnet sich im Fenster.",
+          "ru": "Нажмите на плитку — ответ откроется в окне."
         }
       },
       "data": [
@@ -1942,12 +2378,16 @@
           "soru": {
             "tr": "Numara değişimi var mı?",
             "en": "Can I exchange the size?",
-            "ar": "هل يمكن استبدال المقاس؟"
+            "ar": "هل يمكن استبدال المقاس؟",
+            "de": "Ist ein Größenwechsel möglich?",
+            "ru": "Можно ли обменять размер?"
           },
           "cevap": {
             "tr": "Giyilmemiş çift, kutusu ve fişiyle 14 gün içinde başka numarayla değişir (demo koşul).",
             "en": "An unworn pair with its box and receipt can be swapped for another size within 14 days (demo terms).",
-            "ar": "يُستبدل الزوج غير الملبوس بعلبته وإيصاله بمقاس آخر خلال 14 يومًا (شروط تجريبية)."
+            "ar": "يُستبدل الزوج غير الملبوس بعلبته وإيصاله بمقاس آخر خلال 14 يومًا (شروط تجريبية).",
+            "de": "Ungetragenes Paar mit Schachtel und Kassenbon kann innerhalb von 14 Tagen gegen eine andere Größe getauscht werden (Demo-Bedingungen).",
+            "ru": "Не носившуюся пару в коробке с чеком можно обменять на другой размер в течение 14 дней (условия демо)."
           }
         },
         {
@@ -1955,12 +2395,16 @@
           "soru": {
             "tr": "Numara kartı nedir?",
             "en": "What is the size card?",
-            "ar": "ما بطاقة المقاس؟"
+            "ar": "ما بطاقة المقاس؟",
+            "de": "Was ist die Größentabelle?",
+            "ru": "Что такое размерная сетка?"
           },
           "cevap": {
             "tr": "İlk denemede numaranızı ve kalıp notunuzu kaydettiğimiz kısa bir not. Bugün WhatsApp’ta tutulur; uygulama kurgusaldır.",
             "en": "A short note of your size and last from your first fitting. Today it is kept on WhatsApp; the app is fictional.",
-            "ar": "ملاحظة قصيرة بمقاسك وقالبك من أول تجربة. تُحفظ اليوم عبر واتساب؛ والتطبيق افتراضي."
+            "ar": "ملاحظة قصيرة بمقاسك وقالبك من أول تجربة. تُحفظ اليوم عبر واتساب؛ والتطبيق افتراضي.",
+            "de": "Eine kurze Notiz mit Ihrer Größe und der Passform-Anmerkung aus der ersten Anprobe. Heute wird sie in WhatsApp gespeichert; die App ist fiktiv.",
+            "ru": "Короткая заметка с вашим размером и примечанием о посадке с первой примерки. Сегодня она хранится в WhatsApp; приложение вымышленное."
           }
         },
         {
@@ -1968,12 +2412,16 @@
           "soru": {
             "tr": "Kombin destesi nasıl çalışır?",
             "en": "How does the outfit deck work?",
-            "ar": "كيف تعمل مجموعة الإطلالات؟"
+            "ar": "كيف تعمل مجموعة الإطلالات؟",
+            "de": "Wie funktioniert das Outfit-Deck?",
+            "ru": "Как работает колода образов?"
           },
           "cevap": {
             "tr": "Her kart bir kombin; altında ona uyan ayakkabıyı yazarız. Kendi kıyafetinizi getirirseniz birlikte deneriz.",
             "en": "Each card is an outfit with the matching shoe written below. Bring your own clothes and we try them together.",
-            "ar": "كل بطاقة إطلالة نكتب تحتها الحذاء المناسب. أحضر ملابسك ونجرّبها معًا."
+            "ar": "كل بطاقة إطلالة نكتب تحتها الحذاء المناسب. أحضر ملابسك ونجرّبها معًا.",
+            "de": "Jede Karte ist ein Outfit; darunter notieren wir das passende Schuhwerk. Bringen Sie Ihre eigene Kleidung mit, und wir probieren sie gemeinsam an.",
+            "ru": "Каждая карточка — это образ; ниже мы указываем подходящую обувь. Принесите свою одежду, и мы примерим её вместе."
           }
         },
         {
@@ -1981,12 +2429,16 @@
           "soru": {
             "tr": "İç taban çıkıyor mu?",
             "en": "Is the insole removable?",
-            "ar": "هل النعل الداخلي قابل للنزع؟"
+            "ar": "هل النعل الداخلي قابل للنزع؟",
+            "de": "Ist die Einlegesohle herausnehmbar?",
+            "ru": "Съёмная ли стелька?"
           },
           "cevap": {
             "tr": "Sneaker ve bot modellerinde evet. Ayak sağlığıyla ilgili bir ihtiyaçta uzmanınıza danışın; biz tıbbi öneri vermeyiz.",
             "en": "Yes, on trainers and boots. For any foot-health need, ask your specialist; we do not give medical advice.",
-            "ar": "نعم في الأحذية الرياضية والبوت. لأي حاجة تتعلق بصحة القدم استشر مختصك؛ نحن لا نقدم نصائح طبية."
+            "ar": "نعم في الأحذية الرياضية والبوت. لأي حاجة تتعلق بصحة القدم استشر مختصك؛ نحن لا نقدم نصائح طبية.",
+            "de": "Bei Sneakern und Stiefeln ja. Bei Fragen zur Fußgesundheit wenden Sie sich an Ihre Fachperson; wir geben keine medizinischen Empfehlungen.",
+            "ru": "Для кроссовок и ботинок — да. При вопросах о здоровье стоп обратитесь к специалисту; мы не даём медицинских рекомендаций."
           }
         },
         {
@@ -1994,12 +2446,16 @@
           "soru": {
             "tr": "Yağmurda giyilir mi?",
             "en": "Can I wear them in the rain?",
-            "ar": "هل يمكن ارتداؤها تحت المطر؟"
+            "ar": "هل يمكن ارتداؤها تحت المطر؟",
+            "de": "Kann man sie bei Regen tragen?",
+            "ru": "Можно ли носить их в дождь?"
           },
           "cevap": {
             "tr": "Kauçuk taban ıslak taşta kavrar; nubuk ve süet için koruyucu sprey öneririz.",
             "en": "The rubber sole grips wet stone; we recommend a protective spray for nubuck and suede.",
-            "ar": "النعل المطاطي يثبت على الحجر المبتل؛ وننصح ببخاخ واقٍ للنوبوك والشامواه."
+            "ar": "النعل المطاطي يثبت على الحجر المبتل؛ وننصح ببخاخ واقٍ للنوبوك والشامواه.",
+            "de": "Die Gummisohle greift auf nassem Stein; für Nubuk und Veloursleder empfehlen wir Schutzspray.",
+            "ru": "Резиновая подошва держится на мокром камне; для нубука и замши рекомендуем защитный спрей."
           }
         },
         {
@@ -2007,12 +2463,16 @@
           "soru": {
             "tr": "Paket plastik içeriyor mu?",
             "en": "Does the packaging contain plastic?",
-            "ar": "هل في التغليف بلاستيك؟"
+            "ar": "هل في التغليف بلاستيك؟",
+            "de": "Enthält die Verpackung Plastik?",
+            "ru": "Содержит ли упаковка пластик?"
           },
           "cevap": {
             "tr": "Hayır; kraft kutu, kâğıt dolgu ve pamuk bağcık yedeği.",
             "en": "No: a kraft box, paper filling and a spare cotton lace.",
-            "ar": "لا: علبة كرافت وحشوة ورقية ورباط قطني احتياطي."
+            "ar": "لا: علبة كرافت وحشوة ورقية ورباط قطني احتياطي.",
+            "de": "Nein; Kraftkarton, Papierfüllung und Ersatz-Baumwollschnur.",
+            "ru": "Нет; коробка из крафт-картона, бумажная набивка и запасная хлопковая лента."
           }
         }
       ],
@@ -2056,22 +2516,30 @@
         "ust": {
           "tr": "Numara sor",
           "en": "Ask a size",
-          "ar": "اسأل عن مقاس"
+          "ar": "اسأل عن مقاس",
+          "de": "Größe fragen",
+          "ru": "Спросить размер"
         },
         "baslik": {
           "tr": "Numaranızı nasıl soralım?",
           "en": "How shall we answer about your size?",
-          "ar": "كيف نجيبك عن مقاسك؟"
+          "ar": "كيف نجيبك عن مقاسك؟",
+          "de": "Wie sollen wir nach Ihrer Nummer fragen?",
+          "ru": "Как нам спросить ваш номер?"
         },
         "metin": {
           "tr": "Kanalı seçin: WhatsApp’ta yanıt aynı gün, e-postada en geç ertesi gün. Bu form demodur; veri saklanmaz.",
           "en": "Pick a channel: same-day reply on WhatsApp, next day at the latest by e-mail. This form is a demo; no data is stored.",
-          "ar": "اختر القناة: الرد عبر واتساب في اليوم نفسه، وعبر البريد في اليوم التالي على الأكثر. هذا النموذج تجريبي؛ لا تُحفظ أي بيانات."
+          "ar": "اختر القناة: الرد عبر واتساب في اليوم نفسه، وعبر البريد في اليوم التالي على الأكثر. هذا النموذج تجريبي؛ لا تُحفظ أي بيانات.",
+          "de": "Kanal wählen: Antwort am selben Tag auf WhatsApp, per E-Mail spätestens am nächsten Tag. Dieses Formular ist eine Demo; es werden keine Daten gespeichert.",
+          "ru": "Выберите канал: ответ в тот же день в WhatsApp, по электронной почте не позднее следующего дня. Эта форма является демо; данные не сохраняются."
         },
         "adres": {
           "tr": "Üniversite Bulvarı No: 27, Karataş, Şehitkamil, Gaziantep (kurgusal adres)",
           "en": "27 Universite Boulevard, Karatas, Sehitkamil, Gaziantep (fictional address)",
-          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)",
+          "de": "Universität Boulevard Nr. 27, Karataş, Şehitkamil, Gaziantep (fiktive Adresse)",
+          "ru": "Университетский бульвар, 27, Караташ, Шехиткаль, Газиантеп (вымышленный адрес)"
         },
         "telefon": "+90 342 052 37 37",
         "eposta": "numara@adimlik.example",
@@ -2079,14 +2547,18 @@
         "saat": {
           "tr": "Her gün 10:00 – 21:00",
           "en": "Daily 10:00 – 21:00",
-          "ar": "يوميًا 10:00 – 21:00"
+          "ar": "يوميًا 10:00 – 21:00",
+          "de": "Täglich 10:00 – 21:00",
+          "ru": "Ежедневно 10:00 – 21:00"
         },
         "haritaUrl": "https://www.google.com/maps/search/?api=1&query=Universite%20Bulvari%2C%20Sehitkamil%2C%20Gaziantep",
         "haritaGomme": "",
         "waMesaj": {
           "tr": "Merhaba Adımlık, bir modelin numarasını sormak istiyorum.",
           "en": "Hello Adimlik, I would like to ask about a size for a model.",
-          "ar": "مرحبًا أديملك، أودّ السؤال عن مقاس أحد الموديلات."
+          "ar": "مرحبًا أديملك، أودّ السؤال عن مقاس أحد الموديلات.",
+          "de": "Hallo Adımlık, ich möchte nach der Größe eines Modells fragen.",
+          "ru": "Здравствуйте, Adımlık, я хотел бы уточнить размер модели."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -2104,40 +2576,54 @@
         "address": {
           "tr": "Üniversite Bulvarı No: 27, Karataş, Şehitkamil, Gaziantep (kurgusal adres)",
           "en": "27 Universite Boulevard, Karatas, Sehitkamil, Gaziantep (fictional address)",
-          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)",
+          "de": "Universität Boulevard Nr. 27, Karataş, Şehitkamil, Gaziantep (fiktive Adresse)",
+          "ru": "Университетский бульвар, 27, Караташ, Шехиткаль, Газиантеп (вымышленный адрес)"
         },
         "phone": "+90 342 052 37 37",
         "email": "numara@adimlik.example",
         "hours": {
           "tr": "Her gün 10:00 – 21:00",
           "en": "Daily 10:00 – 21:00",
-          "ar": "يوميًا 10:00 – 21:00"
+          "ar": "يوميًا 10:00 – 21:00",
+          "de": "Täglich 10:00 – 21:00",
+          "ru": "Ежедневно 10:00 – 21:00"
         },
         "social": [],
         "title": {
           "tr": "Numaranızı nasıl soralım?",
           "en": "How shall we answer about your size?",
-          "ar": "كيف نجيبك عن مقاسك؟"
+          "ar": "كيف نجيبك عن مقاسك؟",
+          "de": "Wie sollen wir nach Ihrer Nummer fragen?",
+          "ru": "Как нам спросить ваш номер?"
         },
         "description": {
           "tr": "İçerik kurgusaldır; görseller temsilîdir.",
           "en": "Content is fictional; images are representative.",
-          "ar": "المحتوى افتراضي والصور تمثيلية."
+          "ar": "المحتوى افتراضي والصور تمثيلية.",
+          "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
+          "ru": "Контент вымышленный; изображения иллюстративные."
         },
         "panelTitle": {
           "tr": "Adımlık",
           "en": "Adimlik",
-          "ar": "أديملك"
+          "ar": "أديملك",
+          "de": "Schrittmaß",
+          "ru": "Шаг"
         },
         "panelText": {
           "tr": "İçerik kurgusaldır; görseller temsilîdir.",
           "en": "Content is fictional; images are representative.",
-          "ar": "المحتوى افتراضي والصور تمثيلية."
+          "ar": "المحتوى افتراضي والصور تمثيلية.",
+          "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
+          "ru": "Контент вымышленный; изображения иллюстративные."
         },
         "formTitle": {
           "tr": "Numara sorusu",
           "en": "Size question",
-          "ar": "سؤال عن المقاس"
+          "ar": "سؤال عن المقاس",
+          "de": "Größenfrage",
+          "ru": "Вопрос о размере"
         },
         "subjects": [
           {
@@ -2145,7 +2631,9 @@
             "name": {
               "tr": "Numara sorusu",
               "en": "Size question",
-              "ar": "سؤال عن المقاس"
+              "ar": "سؤال عن المقاس",
+              "de": "Größenfrage",
+              "ru": "Вопрос о размере"
             }
           },
           {
@@ -2153,7 +2641,9 @@
             "name": {
               "tr": "Numara değişimi",
               "en": "Size exchange",
-              "ar": "استبدال المقاس"
+              "ar": "استبدال المقاس",
+              "de": "Größentausch",
+              "ru": "Обмен размера"
             }
           },
           {
@@ -2161,7 +2651,9 @@
             "name": {
               "tr": "Kombin önerisi",
               "en": "Outfit advice",
-              "ar": "نصيحة إطلالة"
+              "ar": "نصيحة إطلالة",
+              "de": "Outfit-Vorschlag",
+              "ru": "Совет по образу"
             }
           },
           {
@@ -2169,19 +2661,25 @@
             "name": {
               "tr": "Diğer",
               "en": "Other",
-              "ar": "أخرى"
+              "ar": "أخرى",
+              "de": "Sonstiges",
+              "ru": "Другое"
             }
           }
         ],
         "kvkkText": {
           "tr": "Kişisel verilerimin bu talebin yanıtlanması amacıyla işlenmesine ilişkin aydınlatma metnini okudum.",
           "en": "I have read the privacy notice on how my personal data is processed to answer this request.",
-          "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على هذا الطلب."
+          "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على هذا الطلب.",
+          "de": "Ich habe die Datenschutzerklärung zur Verarbeitung meiner personenbezogenen Daten zur Beantwortung dieser Anfrage gelesen.",
+          "ru": "Я ознакомился(лась) с уведомлением о конфиденциальности об обработке моих персональных данных для ответа на этот запрос."
         },
         "kvkkLinkText": {
           "tr": "Aydınlatma metni",
           "en": "Privacy notice",
-          "ar": "إشعار الخصوصية"
+          "ar": "إشعار الخصوصية",
+          "de": "Datenschutzhinweis",
+          "ru": "Информация об обработке данных"
         },
         "kvkkHref": "kisiselveriler"
       },
@@ -2224,68 +2722,92 @@
         "ust": {
           "tr": "Numara kartı",
           "en": "Size card",
-          "ar": "بطاقة المقاس"
+          "ar": "بطاقة المقاس",
+          "de": "Nummernkarte",
+          "ru": "Карточка с номером"
         },
         "baslik": {
           "tr": "Numara kartınız cebinizde",
           "en": "Your size card in your pocket",
-          "ar": "بطاقة مقاسك في جيبك"
+          "ar": "بطاقة مقاسك في جيبك",
+          "de": "Ihre Nummernkarte in der Tasche",
+          "ru": "Ваша карта с номером всегда при вас"
         },
         "metin": {
           "tr": "İlk denemede numaranızı, kalıp notunuzu ve beğendiğiniz kombinleri kartınıza yazarız; bir sonraki gelişte kasada adınızı söylemeniz yeter. Uygulama kurgusaldır; kart bugün WhatsApp’ta tutulur.",
           "en": "At your first fitting we note your size, last and favourite outfits on your card; next time just give your name at the till. The app is fictional; today the card lives on WhatsApp.",
-          "ar": "في أول تجربة نكتب على بطاقتك مقاسك وملاحظة القالب والإطلالات التي أعجبتك؛ وفي الزيارة التالية يكفي أن تذكر اسمك عند الصندوق. التطبيق افتراضي؛ والبطاقة اليوم عبر واتساب."
+          "ar": "في أول تجربة نكتب على بطاقتك مقاسك وملاحظة القالب والإطلالات التي أعجبتك؛ وفي الزيارة التالية يكفي أن تذكر اسمك عند الصندوق. التطبيق افتراضي؛ والبطاقة اليوم عبر واتساب.",
+          "de": "Bei der ersten Anprobe notieren wir Größe, Passform und Lieblingsoutfits auf Ihrer Karte; beim nächsten Besuch genügt Ihr Name an der Kasse. Die App ist fiktiv; heute wird die Karte per WhatsApp geführt.",
+          "ru": "При первой примерке мы записываем ваш размер, посадку и любимые образы на карту; в следующий раз достаточно назвать имя на кассе. Приложение вымышленное; пока карта ведется в WhatsApp."
         },
         "btn1Text": {
           "tr": "Kartımı aç",
           "en": "Open my card",
-          "ar": "افتح بطاقتي"
+          "ar": "افتح بطاقتي",
+          "de": "Öffne meine Karte",
+          "ru": "Открой мою карту"
         },
         "btn1Url": "teklif-al",
         "btn2Text": {
           "tr": "Modeller",
           "en": "Models",
-          "ar": "الموديلات"
+          "ar": "الموديلات",
+          "de": "Modelle",
+          "ru": "Модели"
         },
         "btn2Url": "hizmetler",
         "img": "/img/moda-kategori-3.webp",
         "alt": {
           "tr": "Pencere önündeki rafta pudra çanta ve krem eşarp",
           "en": "A blush bag and a cream scarf on a shelf by the window",
-          "ar": "حقيبة وردية ووشاح كريمي على رف قرب النافذة"
+          "ar": "حقيبة وردية ووشاح كريمي على رف قرب النافذة",
+          "de": "Puderfarbene Tasche und cremefarbenes Tuch auf dem Regal am Fenster",
+          "ru": "Пудровая сумка и кремовый шарф на полке у окна"
         },
         "ikon": "smartphone",
         "not": {
           "tr": "Kurgusal uygulama; mağaza bağlantısı yoktur (demo).",
           "en": "Fictional app; no store link (demo).",
-          "ar": "تطبيق افتراضي؛ لا يوجد رابط متجر (تجريبي)."
+          "ar": "تطبيق افتراضي؛ لا يوجد رابط متجر (تجريبي).",
+          "de": "Fiktive App; es gibt keine Store-Verknüpfung (Demo).",
+          "ru": "Условное приложение; ссылки на магазин приложений нет (демо)."
         },
         "number": "903420523737",
         "numberText": "+90 342 052 37 37",
         "waLabel": {
           "tr": "WhatsApp’tan yaz",
           "en": "Write on WhatsApp",
-          "ar": "راسلنا عبر واتساب"
+          "ar": "راسلنا عبر واتساب",
+          "de": "Per WhatsApp schreiben",
+          "ru": "Написать в WhatsApp"
         },
         "waTitle": {
           "tr": "WhatsApp",
           "en": "WhatsApp",
-          "ar": "واتساب"
+          "ar": "واتساب",
+          "de": "WhatsApp",
+          "ru": "WhatsApp"
         },
         "waMessage": {
           "tr": "Merhaba Adımlık, bir modelin numarasını sormak istiyorum.",
           "en": "Hello Adimlik, I would like to ask about a size for a model.",
-          "ar": "مرحبًا أديملك، أودّ السؤال عن مقاس أحد الموديلات."
+          "ar": "مرحبًا أديملك، أودّ السؤال عن مقاس أحد الموديلات.",
+          "de": "Hallo Adımlık, ich möchte nach der Größe eines Modells fragen.",
+          "ru": "Здравствуйте, Adımlık, я хотел бы уточнить размер модели."
         },
         "hours": {
           "tr": "Her gün 10:00 – 21:00",
           "en": "Daily 10:00 – 21:00",
-          "ar": "يوميًا 10:00 – 21:00"
+          "ar": "يوميًا 10:00 – 21:00",
+          "de": "Täglich 10:00 – 21:00",
+          "ru": "Ежедневно 10:00 – 21:00"
         },
         "hoursLabel": {
           "tr": "Mağaza saatleri",
           "en": "Store hours",
-          "ar": "ساعات المتجر"
+          "ar": "ساعات المتجر",
+          "de": "Ladenöffnungszeiten",
+          "ru": "Часы работы магазина"
         },
         "bg": "var(--mx-site-text, #111318)",
         "yaziRenk": "var(--mx-site-bg, #ffffff)",
@@ -2304,7 +2826,9 @@
         "magazaUst": {
           "tr": "Yakında",
           "en": "Coming soon",
-          "ar": "قريبًا"
+          "ar": "قريبًا",
+          "de": "Demnächst",
+          "ru": "Скоро"
         },
         "puan": "",
         "puanAd": "",
@@ -2314,22 +2838,30 @@
         "title": {
           "tr": "Numara kartınız cebinizde",
           "en": "Your size card in your pocket",
-          "ar": "بطاقة مقاسك في جيبك"
+          "ar": "بطاقة مقاسك في جيبك",
+          "de": "Ihre Nummernkarte in der Tasche",
+          "ru": "Ваша карта с номером всегда при вас"
         },
         "btn1Label": {
           "tr": "Numara sor",
           "en": "Ask a size",
-          "ar": "اسأل عن مقاس"
+          "ar": "اسأل عن مقاس",
+          "de": "Größe fragen",
+          "ru": "Спросить размер"
         },
         "btn2Label": {
           "tr": "Modeller",
           "en": "Models",
-          "ar": "الموديلات"
+          "ar": "الموديلات",
+          "de": "Modelle",
+          "ru": "Модели"
         },
         "description": {
           "tr": "İçerik kurgusaldır; görseller temsilîdir.",
           "en": "Content is fictional; images are representative.",
-          "ar": "المحتوى افتراضي والصور تمثيلية."
+          "ar": "المحتوى افتراضي والصور تمثيلية.",
+          "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
+          "ru": "Контент вымышленный; изображения иллюстративные."
         }
       },
       "data": [
@@ -2338,12 +2870,16 @@
           "baslik": {
             "tr": "Numara ve kalıp notu",
             "en": "Size and last note",
-            "ar": "المقاس وملاحظة القالب"
+            "ar": "المقاس وملاحظة القالب",
+            "de": "Größe und Schnittnotiz",
+            "ru": "Размер и заметка о лекале"
           },
           "aciklama": {
             "tr": "İlk denemede yazılır.",
             "en": "Written at the first fitting.",
-            "ar": "تُكتب في أول تجربة."
+            "ar": "تُكتب في أول تجربة.",
+            "de": "Wird beim ersten Versuch geschrieben.",
+            "ru": "Пишется с первой попытки."
           }
         },
         {
@@ -2351,12 +2887,16 @@
           "baslik": {
             "tr": "Kaydettiğiniz kombinler",
             "en": "Your saved outfits",
-            "ar": "إطلالاتك المحفوظة"
+            "ar": "إطلالاتك المحفوظة",
+            "de": "Ihre gespeicherten Outfits",
+            "ru": "Ваши сохранённые образы"
           },
           "aciklama": {
             "tr": "Desteden seçtikleriniz.",
             "en": "The ones you picked from the deck.",
-            "ar": "ما اخترته من المجموعة."
+            "ar": "ما اخترته من المجموعة.",
+            "de": "Ihre Auswahl aus dem Stapel.",
+            "ru": "Ваш выбор из колоды."
           }
         },
         {
@@ -2364,12 +2904,16 @@
           "baslik": {
             "tr": "Değişim fişi",
             "en": "Exchange receipt",
-            "ar": "إيصال الاستبدال"
+            "ar": "إيصال الاستبدال",
+            "de": "Umtauschbeleg",
+            "ru": "Чек на обмен"
           },
           "aciklama": {
             "tr": "14 gün boyunca kartta.",
             "en": "On the card for 14 days.",
-            "ar": "على البطاقة لمدة 14 يومًا."
+            "ar": "على البطاقة لمدة 14 يومًا.",
+            "de": "14 Tage lang auf der Karte.",
+            "ru": "14 дней на карточке."
           }
         }
       ],
@@ -2414,19 +2958,25 @@
         "hakkinda": {
           "tr": "Karataş’ta şehir ayakkabısı mağazası: kombin destesi, beş katmanlı taban, numara kartı. Kurgusal demo.",
           "en": "A city-shoe store in Karatas: outfit deck, five-layer sole, size card. Fictional demo.",
-          "ar": "متجر أحذية للمدينة في كاراتاش: مجموعة إطلالات ونعل من خمس طبقات وبطاقة مقاس. عرض تجريبي افتراضي."
+          "ar": "متجر أحذية للمدينة في كاراتاش: مجموعة إطلالات ونعل من خمس طبقات وبطاقة مقاس. عرض تجريبي افتراضي.",
+          "de": "Stadtschuhgeschäft in Karataş: Outfit-Kartenstapel, fünfschichtige Sohle, Größenkarte. Fiktive Demo.",
+          "ru": "Магазин городской обуви в Караташе: колода образов, пятислойная подошва, карточка размеров. Условная демонстрация."
         },
         "tel": "+90 342 052 37 37",
         "eposta": "numara@adimlik.example",
         "adres": {
           "tr": "Üniversite Bulvarı No: 27, Karataş, Şehitkamil, Gaziantep (kurgusal adres)",
           "en": "27 Universite Boulevard, Karatas, Sehitkamil, Gaziantep (fictional address)",
-          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)",
+          "de": "Universität Boulevard Nr. 27, Karataş, Şehitkamil, Gaziantep (fiktive Adresse)",
+          "ru": "Университетский бульвар, 27, Караташ, Шехиткаль, Газиантеп (вымышленный адрес)"
         },
         "cta_ad": {
           "tr": "Numara sor",
           "en": "Ask a size",
-          "ar": "اسأل عن مقاس"
+          "ar": "اسأل عن مقاس",
+          "de": "Größe fragen",
+          "ru": "Спросить размер"
         },
         "cta_url": "teklif-al",
         "rightsText": "",
@@ -2450,12 +3000,16 @@
         "about": {
           "tr": "Karataş’ta şehir ayakkabısı mağazası: kombin destesi, beş katmanlı taban, numara kartı. Kurgusal demo.",
           "en": "A city-shoe store in Karatas: outfit deck, five-layer sole, size card. Fictional demo.",
-          "ar": "متجر أحذية للمدينة في كاراتاش: مجموعة إطلالات ونعل من خمس طبقات وبطاقة مقاس. عرض تجريبي افتراضي."
+          "ar": "متجر أحذية للمدينة في كاراتاش: مجموعة إطلالات ونعل من خمس طبقات وبطاقة مقاس. عرض تجريبي افتراضي.",
+          "de": "Stadtschuhgeschäft in Karataş: Outfit-Kartenstapel, fünfschichtige Sohle, Größenkarte. Fiktive Demo.",
+          "ru": "Магазин городской обуви в Караташе: колода образов, пятислойная подошва, карточка размеров. Условная демонстрация."
         },
         "address": {
           "tr": "Üniversite Bulvarı No: 27, Karataş, Şehitkamil, Gaziantep (kurgusal adres)",
           "en": "27 Universite Boulevard, Karatas, Sehitkamil, Gaziantep (fictional address)",
-          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+          "ar": "جادة الجامعة رقم 27، كاراتاش، شهيد كامل، غازي عنتاب (عنوان افتراضي)",
+          "de": "Universität Boulevard Nr. 27, Karataş, Şehitkamil, Gaziantep (fiktive Adresse)",
+          "ru": "Университетский бульвар, 27, Караташ, Шехиткаль, Газиантеп (вымышленный адрес)"
         },
         "phone": "+90 342 052 37 37",
         "email": "numara@adimlik.example",
@@ -2465,7 +3019,9 @@
             "name": {
               "tr": "KVKK",
               "en": "Privacy (KVKK)",
-              "ar": "حماية البيانات"
+              "ar": "حماية البيانات",
+              "de": "Datenschutz (KVKK)",
+              "ru": "Закон о защите данных (KVKK)"
             },
             "href": "kisiselveriler"
           },
@@ -2473,7 +3029,9 @@
             "name": {
               "tr": "Gizlilik",
               "en": "Privacy policy",
-              "ar": "سياسة الخصوصية"
+              "ar": "سياسة الخصوصية",
+              "de": "Datenschutz",
+              "ru": "Конфиденциальность"
             },
             "href": "gizlilikpolitikasi"
           },
@@ -2481,7 +3039,9 @@
             "name": {
               "tr": "Yasal uyarı",
               "en": "Legal notice",
-              "ar": "إشعار قانوني"
+              "ar": "إشعار قانوني",
+              "de": "Rechtlicher Hinweis",
+              "ru": "Правовое уведомление"
             },
             "href": "yasaluyari"
           }
@@ -2489,24 +3049,32 @@
         "nlTitle": {
           "tr": "Haberdar olun",
           "en": "Stay informed",
-          "ar": "ابقَ على اطلاع"
+          "ar": "ابقَ على اطلاع",
+          "de": "Bleiben Sie informiert",
+          "ru": "Будьте в курсе"
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
           "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
-          "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+          "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
+          "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
+          "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
         },
         "nlKvkk": {
           "tr": "E-postanız yalnızca duyuru göndermek için kullanılır; dilediğiniz an listeden çıkabilirsiniz.",
           "en": "Your e-mail is used only to send announcements; you can leave the list at any time.",
-          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت."
+          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت.",
+          "de": "Ihre E-Mail-Adresse wird nur für den Versand von Ankündigungen verwendet; Sie können sich jederzeit abmelden.",
+          "ru": "Ваш e-mail используется только для рассылки объявлений; вы можете отписаться в любой момент."
         },
         "services": [
           {
             "name": {
               "tr": "Kombin destesi",
               "en": "Outfit deck",
-              "ar": "مجموعة الإطلالات"
+              "ar": "مجموعة الإطلالات",
+              "de": "Outfit-Deck",
+              "ru": "Колода образов"
             },
             "href": "hizmetler"
           },
@@ -2514,7 +3082,9 @@
             "name": {
               "tr": "Hikâyemiz",
               "en": "Our story",
-              "ar": "قصتنا"
+              "ar": "قصتنا",
+              "de": "Unsere Geschichte",
+              "ru": "Наша история"
             },
             "href": "hakkimizda"
           },
@@ -2522,7 +3092,9 @@
             "name": {
               "tr": "Sorular",
               "en": "Questions",
-              "ar": "الأسئلة"
+              "ar": "الأسئلة",
+              "de": "FAQ",
+              "ru": "FAQ"
             },
             "href": "sorular"
           },
@@ -2530,7 +3102,9 @@
             "name": {
               "tr": "Konum",
               "en": "Location",
-              "ar": "الموقع"
+              "ar": "الموقع",
+              "de": "Standort",
+              "ru": "Местоположение"
             },
             "href": "iletisim"
           }
@@ -2540,7 +3114,9 @@
             "days": {
               "tr": "Her gün",
               "en": "Daily",
-              "ar": "يوميًا"
+              "ar": "يوميًا",
+              "de": "Täglich",
+              "ru": "Ежедневно"
             },
             "time": "10:00 – 21:00"
           },
@@ -2548,7 +3124,9 @@
             "days": {
               "tr": "Bayram günleri",
               "en": "Public holidays",
-              "ar": "أيام الأعياد"
+              "ar": "أيام الأعياد",
+              "de": "Feiertage",
+              "ru": "Праздничные дни"
             },
             "time": "12:00 – 19:00"
           }
@@ -2556,12 +3134,16 @@
         "title_services": {
           "tr": "Hızlı bağlantılar",
           "en": "Quick links",
-          "ar": "روابط سريعة"
+          "ar": "روابط سريعة",
+          "de": "Schnellzugriff",
+          "ru": "Быстрые ссылки"
         },
         "title_hours": {
           "tr": "Mağaza saatleri",
           "en": "Store hours",
-          "ar": "ساعات المتجر"
+          "ar": "ساعات المتجر",
+          "de": "Ladenöffnungszeiten",
+          "ru": "Часы работы магазина"
         }
       },
       "data": [],
@@ -2610,22 +3192,30 @@
         "ust": {
           "tr": "Adımlık · şehir ayakkabısı · Gaziantep",
           "en": "Adimlik · city shoes · Gaziantep",
-          "ar": "أديملك · أحذية المدينة · غازي عنتاب"
+          "ar": "أديملك · أحذية المدينة · غازي عنتاب",
+          "de": "Adımlık · Stadtschuhe · Gaziantep",
+          "ru": "Adımlık · городская обувь · Газиантеп"
         },
         "baslik": {
           "tr": "Kombini seçin, ayakkabısı bizden",
           "en": "Pick the outfit, we bring the shoes",
-          "ar": "اختر الإطلالة ونحن نختار الحذاء"
+          "ar": "اختر الإطلالة ونحن نختار الحذاء",
+          "de": "Wählen Sie das Outfit, wir bringen die Schuhe",
+          "ru": "Выбирайте образ, обувь мы привезем"
         },
         "metin": {
           "tr": "Kartı sürükleyip atın ya da oklara dokunun: her kombinin altında ona uyan sneaker, loafer, babet ya da bot yazılı. İçerik kurgusaldır; görseller temsilîdir.",
           "en": "Swipe a card away or tap the arrows: each outfit names the trainer, loafer, flat or boot that suits it. Content is fictional; images are representative.",
-          "ar": "اسحب البطاقة أو المس الأسهم: تحت كل إطلالة اسم الحذاء الرياضي أو اللوفر أو الباليرينا أو البوت الذي يناسبها. المحتوى افتراضي والصور تمثيلية."
+          "ar": "اسحب البطاقة أو المس الأسهم: تحت كل إطلالة اسم الحذاء الرياضي أو اللوفر أو الباليرينا أو البوت الذي يناسبها. المحتوى افتراضي والصور تمثيلية.",
+          "de": "Karte wegschwippen oder auf die Pfeile tippen: unter jedem Outfit steht der passende Sneaker, Loafer, Ballerina oder Stiefel. Inhalt ist fiktiv; Bilder sind repräsentativ.",
+          "ru": "Смахните карточку или нажмите на стрелки: под каждым образом указан подходящий сникер, лофер, балетка или ботинок. Контент вымышленный; изображения иллюстративные."
         },
         "tumu": {
           "tr": "Tümü",
           "en": "All",
-          "ar": "الكل"
+          "ar": "الكل",
+          "de": "Alle",
+          "ru": "Все"
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
         "text": "var(--mx-site-text, #111318)",
@@ -2645,7 +3235,9 @@
             "name": {
               "tr": "Şehir",
               "en": "City",
-              "ar": "المدينة"
+              "ar": "المدينة",
+              "de": "Stadt",
+              "ru": "Город"
             }
           },
           {
@@ -2653,7 +3245,9 @@
             "name": {
               "tr": "Ofis",
               "en": "Office",
-              "ar": "المكتب"
+              "ar": "المكتب",
+              "de": "Büro",
+              "ru": "Офис"
             }
           },
           {
@@ -2661,7 +3255,9 @@
             "name": {
               "tr": "Davet",
               "en": "Occasion",
-              "ar": "المناسبات"
+              "ar": "المناسبات",
+              "de": "Einladung",
+              "ru": "Приглашение"
             }
           }
         ]
@@ -2673,17 +3269,23 @@
           "baslik": {
             "tr": "Kaban + kot · krem sneaker",
             "en": "Coat + denim · cream trainers",
-            "ar": "معطف + جينز · حذاء رياضي كريمي"
+            "ar": "معطف + جينز · حذاء رياضي كريمي",
+            "de": "Mantel + Jeans · cremefarbene Sneaker",
+            "ru": "Пальто + джинсы · кремовые кроссовки"
           },
           "alt": {
             "tr": "Askıda krem yün kaban ve kot ceket",
             "en": "A cream wool coat and a denim jacket on hangers",
-            "ar": "معطف صوفي كريمي وجاكيت جينز على علاقات"
+            "ar": "معطف صوفي كريمي وجاكيت جينز على علاقات",
+            "de": "Cremefarbener Wollmantel und Jeansjacke auf dem Bügel",
+            "ru": "Кремовое шерстяное пальто и джинсовая куртка на вешалке"
           },
           "metin": {
             "tr": "Örgü yanlı krem sneaker; kauçuk taban.",
             "en": "Cream trainers with knit sides; rubber sole.",
-            "ar": "حذاء رياضي كريمي بجوانب محبوكة؛ نعل مطاطي."
+            "ar": "حذاء رياضي كريمي بجوانب محبوكة؛ نعل مطاطي.",
+            "de": "Cremefarbener Sneaker mit Strickseiten; Gummisohle.",
+            "ru": "Кремовые кроссовки с вязаными боковинами; резиновая подошва."
           }
         },
         {
@@ -2692,17 +3294,23 @@
           "baslik": {
             "tr": "Keten + etek · taba loafer",
             "en": "Linen + skirt · tan loafers",
-            "ar": "كتان + تنورة · لوفر بني فاتح"
+            "ar": "كتان + تنورة · لوفر بني فاتح",
+            "de": "Leinen + Rock · braune Loafer",
+            "ru": "Лён + юбка · коричневые лоферы"
           },
           "alt": {
             "tr": "Askıda keten gömlek ve pudra etek",
             "en": "A linen shirt and a blush skirt on hangers",
-            "ar": "قميص كتان وتنورة وردية على علاقات"
+            "ar": "قميص كتان وتنورة وردية على علاقات",
+            "de": "Leinenhemd und pudriger Rock auf dem Bügel",
+            "ru": "Льняная рубашка и пудровая юбка на вешалке"
           },
           "metin": {
             "tr": "Yumuşak burunlu taba loafer; mantar iç taban.",
             "en": "Soft-toe tan loafers; cork insole.",
-            "ar": "لوفر بني فاتح بمقدمة لينة؛ نعل داخلي من الفلين."
+            "ar": "لوفر بني فاتح بمقدمة لينة؛ نعل داخلي من الفلين.",
+            "de": "Loafer mit weichem Zehenbereich; Korksohle.",
+            "ru": "Лоферы с мягким мыском; пробковая стелька."
           }
         },
         {
@@ -2711,17 +3319,23 @@
           "baslik": {
             "tr": "Gül kurusu elbise · bilekten bağlı babet",
             "en": "Dusty rose dress · ankle-strap flats",
-            "ar": "فستان وردي داكن · باليرينا بحزام الكاحل"
+            "ar": "فستان وردي داكن · باليرينا بحزام الكاحل",
+            "de": "Kleid in Altrosa · Ballerinas mit Knöchelriemen",
+            "ru": "Платье цвета пыльной розы · балетки с ремешком на щиколотке"
           },
           "alt": {
             "tr": "Açık zeminde gül kurusu kısa kollu elbise",
             "en": "A short-sleeved dusty rose dress on a light background",
-            "ar": "فستان وردي داكن بأكمام قصيرة على خلفية فاتحة"
+            "ar": "فستان وردي داكن بأكمام قصيرة على خلفية فاتحة",
+            "de": "Kurzärmeliges rosenholzfarbenes Kleid auf hellem Boden",
+            "ru": "Платье цвета сухой розы с короткими рукавами на светлом полу"
           },
           "metin": {
             "tr": "Saten bağcıklı babet; 1 cm topuk.",
             "en": "Flats with satin ties; 1 cm heel.",
-            "ar": "باليرينا بأربطة ساتان؛ كعب 1 سم."
+            "ar": "باليرينا بأربطة ساتان؛ كعب 1 سم.",
+            "de": "Ballerina mit Satinschnürung; 1 cm Absatz.",
+            "ru": "Балетки с сатиновой шнуровкой; каблук 1 см."
           }
         },
         {
@@ -2730,17 +3344,23 @@
           "baslik": {
             "tr": "Pudra palto · süet bot",
             "en": "Blush coat · suede boots",
-            "ar": "معطف وردي · بوت شامواه"
+            "ar": "معطف وردي · بوت شامواه",
+            "de": "Puderfarbener Mantel · Wildlederstiefel",
+            "ru": "Пудровое пальто · замшевые ботинки"
           },
           "alt": {
             "tr": "Açık zeminde pudra renkli kruvaze palto",
             "en": "A blush double-breasted coat on a light background",
-            "ar": "معطف وردي مزدوج الصدر على خلفية فاتحة"
+            "ar": "معطف وردي مزدوج الصدر على خلفية فاتحة",
+            "de": "Puderfarbener Zweireiher-Mantel vor hellem Hintergrund",
+            "ru": "Пудровое двубортное пальто на светлом фоне"
           },
           "metin": {
             "tr": "Bileği kısa süet bot; tırtıklı taban.",
             "en": "Short suede ankle boots; ribbed sole.",
-            "ar": "بوت شامواه قصير عند الكاحل؛ نعل مضلع."
+            "ar": "بوت شامواه قصير عند الكاحل؛ نعل مضلع.",
+            "de": "Kurze Veloursstiefel; profilierte Sohle.",
+            "ru": "Короткие замшевые ботинки; рифлёная подошва."
           }
         },
         {
@@ -2749,17 +3369,23 @@
           "baslik": {
             "tr": "Pembe kot ceket · beyaz sneaker",
             "en": "Pink denim jacket · white trainers",
-            "ar": "جاكيت جينز وردي · حذاء رياضي أبيض"
+            "ar": "جاكيت جينز وردي · حذاء رياضي أبيض",
+            "de": "Rosa Jeansjacke · weiße Sneaker",
+            "ru": "Розовая джинсовая куртка · белые кеды"
           },
           "alt": {
             "tr": "Açık zeminde pembe kot ceket",
             "en": "A pink denim jacket on a light background",
-            "ar": "جاكيت جينز وردي على خلفية فاتحة"
+            "ar": "جاكيت جينز وردي على خلفية فاتحة",
+            "de": "Rosa Jeansjacke auf hellem Hintergrund",
+            "ru": "Розовая джинсовая куртка на светлом фоне"
           },
           "metin": {
             "tr": "Deri beyaz sneaker; yedek bağcık kutuda.",
             "en": "White leather trainers; spare laces in the box.",
-            "ar": "حذاء رياضي أبيض من الجلد؛ رباط احتياطي في العلبة."
+            "ar": "حذاء رياضي أبيض من الجلد؛ رباط احتياطي في العلبة.",
+            "de": "Weiße Ledersneaker; Ersatzschnürsenkel in der Box.",
+            "ru": "Белые кожаные кроссовки; запасные шнурки в коробке."
           }
         },
         {
@@ -2768,17 +3394,23 @@
           "baslik": {
             "tr": "Krem gömlek · makosen",
             "en": "Cream shirt · moccasins",
-            "ar": "قميص كريمي · موكاسان"
+            "ar": "قميص كريمي · موكاسان",
+            "de": "Cremefarbenes Hemd · Mokassin",
+            "ru": "Кремовая рубашка · мокасины"
           },
           "alt": {
             "tr": "Askıda dokulu krem gömlek",
             "en": "A textured cream shirt on a hanger",
-            "ar": "قميص كريمي محبب على علاقة"
+            "ar": "قميص كريمي محبب على علاقة",
+            "de": "Strukturiertes cremefarbenes Hemd auf einem Bügel",
+            "ru": "Текстурированная кремовая рубашка на вешалке"
           },
           "metin": {
             "tr": "El dikişli makosen; esnek taban.",
             "en": "Hand-stitched moccasins; flexible sole.",
-            "ar": "موكاسان مخيط يدويًا؛ نعل مرن."
+            "ar": "موكاسان مخيط يدويًا؛ نعل مرن.",
+            "de": "Handgenähter Mokassin; flexible Sohle.",
+            "ru": "Мокасин ручной работы; гибкая подошва."
           }
         },
         {
@@ -2787,17 +3419,23 @@
           "baslik": {
             "tr": "Taba çanta · aynı tonda loafer",
             "en": "Tan bag · loafers in the same tone",
-            "ar": "حقيبة بنية فاتحة · لوفر بالدرجة نفسها"
+            "ar": "حقيبة بنية فاتحة · لوفر بالدرجة نفسها",
+            "de": "Tasche in Tan · Loafer in derselben Ton",
+            "ru": "Сумка цвета тан · лоферы в том же тоне"
           },
           "alt": {
             "tr": "Açık zeminde taba renkli deri omuz çantası",
             "en": "A tan leather shoulder bag on a light background",
-            "ar": "حقيبة كتف جلدية بنية فاتحة على خلفية فاتحة"
+            "ar": "حقيبة كتف جلدية بنية فاتحة على خلفية فاتحة",
+            "de": "Tabakfarbene Leder-Umhängetasche auf hellem Boden",
+            "ru": "Кожаная сумка через плечо цвета табака на светлом полу"
           },
           "metin": {
             "tr": "Çanta ve loafer aynı deri tonunda.",
             "en": "Bag and loafers in the same leather tone.",
-            "ar": "الحقيبة واللوفر بدرجة الجلد نفسها."
+            "ar": "الحقيبة واللوفر بدرجة الجلد نفسها.",
+            "de": "Tasche und Loafer im gleichen Ledertonton.",
+            "ru": "Сумка и лоферы в одном тоне кожи."
           }
         }
       ],
@@ -2845,17 +3483,23 @@
         "ust": {
           "tr": "Hikâyemiz",
           "en": "Our story",
-          "ar": "قصتنا"
+          "ar": "قصتنا",
+          "de": "Unsere Geschichte",
+          "ru": "Наша история"
         },
         "baslik": {
           "tr": "Bir tezgâhtan bir mağazaya",
           "en": "From one counter to one store",
-          "ar": "من طاولة واحدة إلى متجر"
+          "ar": "من طاولة واحدة إلى متجر",
+          "de": "Von einem Stand zu einem Geschäft",
+          "ru": "От одного прилавка к магазину"
         },
         "metin": {
           "tr": "Kareler kendiliğinden ilerler; halkaya dokunup atlayın ya da durdurun. İçerik kurgusaldır; görseller temsilîdir.",
           "en": "Frames move on by themselves; tap a ring to jump or pause. Content is fictional; images are representative.",
-          "ar": "تتقدم اللقطات تلقائيًا؛ المس دائرة للانتقال أو الإيقاف. المحتوى افتراضي والصور تمثيلية."
+          "ar": "تتقدم اللقطات تلقائيًا؛ المس دائرة للانتقال أو الإيقاف. المحتوى افتراضي والصور تمثيلية.",
+          "de": "Die Bilder laufen automatisch; tippen Sie auf den Ring, um zu springen oder zu pausieren. Der Inhalt ist fiktiv; die Bilder sind repräsentativ.",
+          "ru": "Кадровые слайды переключаются автоматически; коснитесь кольца, чтобы перейти или поставить на паузу. Контент вымышленный; изображения носят иллюстративный характер."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -2878,12 +3522,16 @@
           "baslik": {
             "tr": "Bir tezgâh, bir kalıp",
             "en": "One counter, one last",
-            "ar": "طاولة واحدة وقالب واحد"
+            "ar": "طاولة واحدة وقالب واحد",
+            "de": "Eine Theke, ein letzter",
+            "ru": "Одна стойка, один последний"
           },
           "metin": {
             "tr": "Üniversite Bulvarı’nda küçük bir tezgâhta ilk babet kalıbı çizildi.",
             "en": "The first flat last was drawn at a small counter on Universite Boulevard.",
-            "ar": "رُسم أول قالب باليرينا على طاولة صغيرة في جادة الجامعة."
+            "ar": "رُسم أول قالب باليرينا على طاولة صغيرة في جادة الجامعة.",
+            "de": "Die erste flache Sohlenform wurde an einem kleinen Tresen an der Universitätsallee gezeichnet.",
+            "ru": "Первая плоская колодка была нарисована на небольшой стойке на бульваре Университета."
           }
         },
         {
@@ -2893,12 +3541,16 @@
           "baslik": {
             "tr": "Mağaza açıldı",
             "en": "The store opened",
-            "ar": "افتتاح المتجر"
+            "ar": "افتتاح المتجر",
+            "de": "Der Laden wurde eröffnet",
+            "ru": "Магазин открылся"
           },
           "metin": {
             "tr": "Kıyafet askısı ayakkabı rafının yanına kondu; kombinle deneme başladı.",
             "en": "A clothes rail went up beside the shoe shelf, and outfit fittings began.",
-            "ar": "وُضعت علّاقة ملابس بجانب رف الأحذية، وبدأت التجربة مع الإطلالة."
+            "ar": "وُضعت علّاقة ملابس بجانب رف الأحذية، وبدأت التجربة مع الإطلالة.",
+            "de": "Der Kleiderständer wurde neben das Schuhregal gestellt; die Anproben mit Outfit haben begonnen.",
+            "ru": "Вешалка для одежды поставлена рядом с обувной полкой; началась примерка с готовыми образами."
           }
         },
         {
@@ -2908,12 +3560,16 @@
           "baslik": {
             "tr": "Kombin destesi",
             "en": "The outfit deck",
-            "ar": "مجموعة الإطلالات"
+            "ar": "مجموعة الإطلالات",
+            "de": "Outfit-Deck",
+            "ru": "Колода образов"
           },
           "metin": {
             "tr": "Her sezon yedi kartlık deste: her kartta bir kombin, altında bir ayakkabı.",
             "en": "A seven-card deck each season: one outfit per card and a shoe beneath it.",
-            "ar": "مجموعة من سبع بطاقات كل موسم: إطلالة في كل بطاقة وتحتها حذاء."
+            "ar": "مجموعة من سبع بطاقات كل موسم: إطلالة في كل بطاقة وتحتها حذاء.",
+            "de": "Jede Saison ein Deck aus sieben Karten: auf jeder Karte ein Outfit, darunter ein Schuh.",
+            "ru": "Каждый сезон колода из семи карт: на каждой карте один образ, под ним туфли."
           }
         },
         {
@@ -2923,12 +3579,16 @@
           "baslik": {
             "tr": "Plastiksiz kutu",
             "en": "Plastic-free box",
-            "ar": "علبة بلا بلاستيك"
+            "ar": "علبة بلا بلاستيك",
+            "de": "Plastikfreie Box",
+            "ru": "Коробка без пластика"
           },
           "metin": {
             "tr": "Kraft kutu, kâğıt dolgu ve pamuk bağcık yedeği.",
             "en": "A kraft box, paper filling and a spare cotton lace.",
-            "ar": "علبة كرافت وحشوة ورقية ورباط قطني احتياطي."
+            "ar": "علبة كرافت وحشوة ورقية ورباط قطني احتياطي.",
+            "de": "Kraftschachtel, Papierpolsterung und Ersatzschnürsenkel aus Baumwolle.",
+            "ru": "Крафтовая коробка, бумажный наполнитель и запасные хлопковые шнурки."
           }
         },
         {
@@ -2938,12 +3598,16 @@
           "baslik": {
             "tr": "Numara kartı",
             "en": "The size card",
-            "ar": "بطاقة المقاس"
+            "ar": "بطاقة المقاس",
+            "de": "Nummernkarte",
+            "ru": "Карточка с номером"
           },
           "metin": {
             "tr": "Numaranız ve kalıp notunuz kartta; uygulama kurgusaldır.",
             "en": "Your size and last note on a card; the app is fictional.",
-            "ar": "مقاسك وملاحظة القالب على بطاقة؛ والتطبيق افتراضي."
+            "ar": "مقاسك وملاحظة القالب على بطاقة؛ والتطبيق افتراضي.",
+            "de": "Ihre Nummer und Ihre Formnotiz stehen auf der Karte; die Anwendung ist fiktiv.",
+            "ru": "Ваш номер и заметка о форме указаны на карточке; приложение вымышленное."
           }
         }
       ],
