@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Наши гости рассказывают о своей первой неделе"
         },
         "metin": {
-          "tr": "Ekranın sağına dokunun, sıradaki hikâyeye geçin. Kurgusal demo yorumlar.",
+          "tr": "Ekranın sağına dokunun, sıradaki hikâyeye geçin..",
           "en": "Tap the right of the screen for the next story. Fictional demo reviews.",
           "ar": "المس يسار الشاشة للانتقال إلى القصة التالية. آراء تجريبية افتراضية.",
           "de": "Tippen Sie rechts auf den Bildschirm, um zur nächsten Geschichte zu springen. Fiktive Demo-Bewertungen.",
@@ -1931,7 +1931,7 @@
           "ru": "Наши гости рассказывают о своей первой неделе"
         },
         "description": {
-          "tr": "Kurgusal demo yorumlar.",
+          "tr": ".",
           "en": "Fictional demo reviews.",
           "ar": "آراء تجريبية افتراضية.",
           "de": "Fiktive Demo-Bewertungen.",
@@ -2125,7 +2125,7 @@
           "ru": "Пять слоёв городского кроссовка"
         },
         "metin": {
-          "tr": "Katmanın üzerine gelin; malzemesi ve neden orada olduğu açılsın. Değerler örnek modele aittir. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Katmanın üzerine gelin; malzemesi ve neden orada olduğu açılsın. Değerler örnek modele aittir.",
           "en": "Hover over a layer to see its material and why it is there. Values belong to a sample model. Content is fictional; images are representative.",
           "ar": "مرّر فوق الطبقة لترى مادتها وسبب وجودها. القيم لموديل نموذجي. المحتوى افتراضي والصور تمثيلية.",
           "de": "Fahren Sie mit der Maus über eine Schicht, um Material und Zweck zu sehen. Die Werte gehören zu einem Beispielmuster. Inhalt ist fiktiv; Bilder sind repräsentativ.",
@@ -2159,7 +2159,7 @@
           "ru": "Пять слоёв городского кроссовка"
         },
         "description": {
-          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content is fictional; images are representative.",
           "ar": "المحتوى افتراضي والصور تمثيلية.",
           "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
@@ -2598,7 +2598,7 @@
           "ru": "Как нам спросить ваш номер?"
         },
         "description": {
-          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content is fictional; images are representative.",
           "ar": "المحتوى افتراضي والصور تمثيلية.",
           "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
@@ -2612,7 +2612,7 @@
           "ru": "Шаг"
         },
         "panelText": {
-          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content is fictional; images are representative.",
           "ar": "المحتوى افتراضي والصور تمثيلية.",
           "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
@@ -2766,10 +2766,10 @@
         },
         "ikon": "smartphone",
         "not": {
-          "tr": "Kurgusal uygulama; mağaza bağlantısı yoktur (demo).",
-          "en": "Fictional app; no store link (demo).",
+          "tr": "Kurgusal uygulama; mağaza bağlantısı yoktur.",
+          "en": "Fictional app; no store link.",
           "ar": "تطبيق افتراضي؛ لا يوجد رابط متجر (تجريبي).",
-          "de": "Fiktive App; es gibt keine Store-Verknüpfung (Demo).",
+          "de": "Fiktive App; es gibt keine Store-Verknüpfung.",
           "ru": "Условное приложение; ссылки на магазин приложений нет (демо)."
         },
         "number": "903420523737",
@@ -2857,7 +2857,7 @@
           "ru": "Модели"
         },
         "description": {
-          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content is fictional; images are representative.",
           "ar": "المحتوى افتراضي والصور تمثيلية.",
           "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
@@ -2956,7 +2956,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Karataş’ta şehir ayakkabısı mağazası: kombin destesi, beş katmanlı taban, numara kartı. Kurgusal demo.",
+          "tr": "Karataş’ta şehir ayakkabısı mağazası: kombin destesi, beş katmanlı taban, numara kartı..",
           "en": "A city-shoe store in Karatas: outfit deck, five-layer sole, size card. Fictional demo.",
           "ar": "متجر أحذية للمدينة في كاراتاش: مجموعة إطلالات ونعل من خمس طبقات وبطاقة مقاس. عرض تجريبي افتراضي.",
           "de": "Stadtschuhgeschäft in Karataş: Outfit-Kartenstapel, fünfschichtige Sohle, Größenkarte. Fiktive Demo.",
@@ -2998,7 +2998,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "Karataş’ta şehir ayakkabısı mağazası: kombin destesi, beş katmanlı taban, numara kartı. Kurgusal demo.",
+          "tr": "Karataş’ta şehir ayakkabısı mağazası: kombin destesi, beş katmanlı taban, numara kartı..",
           "en": "A city-shoe store in Karatas: outfit deck, five-layer sole, size card. Fictional demo.",
           "ar": "متجر أحذية للمدينة في كاراتاش: مجموعة إطلالات ونعل من خمس طبقات وبطاقة مقاس. عرض تجريبي افتراضي.",
           "de": "Stadtschuhgeschäft in Karataş: Outfit-Kartenstapel, fünfschichtige Sohle, Größenkarte. Fiktive Demo.",
@@ -3055,7 +3055,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3204,7 +3204,7 @@
           "ru": "Выбирайте образ, обувь мы привезем"
         },
         "metin": {
-          "tr": "Kartı sürükleyip atın ya da oklara dokunun: her kombinin altında ona uyan sneaker, loafer, babet ya da bot yazılı. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Kartı sürükleyip atın ya da oklara dokunun: her kombinin altında ona uyan sneaker, loafer, babet ya da bot yazılı.",
           "en": "Swipe a card away or tap the arrows: each outfit names the trainer, loafer, flat or boot that suits it. Content is fictional; images are representative.",
           "ar": "اسحب البطاقة أو المس الأسهم: تحت كل إطلالة اسم الحذاء الرياضي أو اللوفر أو الباليرينا أو البوت الذي يناسبها. المحتوى افتراضي والصور تمثيلية.",
           "de": "Karte wegschwippen oder auf die Pfeile tippen: unter jedem Outfit steht der passende Sneaker, Loafer, Ballerina oder Stiefel. Inhalt ist fiktiv; Bilder sind repräsentativ.",
@@ -3495,7 +3495,7 @@
           "ru": "От одного прилавка к магазину"
         },
         "metin": {
-          "tr": "Kareler kendiliğinden ilerler; halkaya dokunup atlayın ya da durdurun. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Kareler kendiliğinden ilerler; halkaya dokunup atlayın ya da durdurun.",
           "en": "Frames move on by themselves; tap a ring to jump or pause. Content is fictional; images are representative.",
           "ar": "تتقدم اللقطات تلقائيًا؛ المس دائرة للانتقال أو الإيقاف. المحتوى افتراضي والصور تمثيلية.",
           "de": "Die Bilder laufen automatisch; tippen Sie auf den Ring, um zu springen oder zu pausieren. Der Inhalt ist fiktiv; die Bilder sind repräsentativ.",
